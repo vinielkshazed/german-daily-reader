@@ -1,7 +1,207 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T01:05:54+08:00",
+  "updated_at": "2026-11-29T23:56:37+08:00",
   "items": [
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "fetched_at": "2026-11-29T23:56:37+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Mitarbeiter von der Firma Amazon streiken am Black Friday",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-mittel-deutschland-streik-vor-amazon-black-friday-100.html",
+      "published": "2026-11-27T15:34:43Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/11/27/mdrde-c533e17f-1154-49b4-a1a8-7d7cc3386167.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Amazon ist eine große Firma. Bei Amazon können die Menschen viele Sachen im Internet kaufen. Zum Beispiel: • Kleidung, • Bücher • und Elektro-Geräte.",
+        "Am Freitag machen viele Firmen eine besondere Aktion. Die Aktion heißt: Black Friday. Das wird so ausgesprochen: bleck fraideij. Das ist englische Sprache. Es bedeutet: Schwarzer Freitag.",
+        "Den Black Friday gibt es schon lange in dem Land USA. Dort beginnt an diesem Tag die Zeit: In der viele Menschen Weihnachts-Geschenke kaufen. Denn am Black Friday verkaufen viele Firmen ihre Sachen billiger. Deshalb kaufen an diesem Tag besonders viele Menschen ein.",
+        "Die Mitarbeiter von Amazon sollen streiken",
+        "Die Gewerkschaft Verdi hat die Mitarbeiter zum Streik aufgerufen. Das bedeutet: Die Gewerkschaft will: Die Mitarbeiter sollen für eine bestimmte Zeit nicht arbeiten. Damit sollen die Mitarbeiter zeigen: Sie wollen bessere Regeln für ihre Arbeit.",
+        "Die Gewerkschaft Verdi fordert schon seit dem Jahr 2013: Es soll einen Tarif-Vertrag bei Amazon geben. Denn in einem Tarif-Vertrag stehen wichtige Regeln. Zum Beispiel: • Wie viel Geld die Mitarbeiter für ihre Arbeit bekommen. • Und wie lange die Mitarbeiter arbeiten müssen. Die Firma muss sich dann an diese Regeln halten.",
+        "Wie viel Geld die Mitarbeiter bei Amazon bekommen",
+        "Wenn Menschen bei Amazon neu anfangen zu arbeiten: Dann bekommen sie ungefähr 16 Euro und 66 Cent für 1 Stunde Arbeit.",
+        "Außerdem gibt es bei Amazon viele Saison-Arbeiter. Das bedeutet: Sie arbeiten nur für eine bestimmte Zeit bei Amazon. Zum Beispiel: Vor Weihnachten.",
+        "In Deutschland sind das ungefähr 13 Tausend Menschen. Denn vor Weihnachten kaufen besonders viele Menschen Sachen bei Amazon. Die Saison-Arbeiter helfen dann dabei: Dass die Menschen ihre Sachen noch vor Weihnachten bekommen.",
+        "Verdi hat am Black Friday elf Amazon-Standorte bestreikt, um einen Tarifvertrag für die Beschäftigten durchzusetzen. In Gera wurde der Streik jedoch wegen zu geringer Beteiligung abgebrochen."
+      ],
+      "sentence": "Wenn Menschen bei Amazon neu anfangen zu arbeiten: Dann bekommen sie ungefähr 16 Euro und 66 Cent für 1 Stunde Arbeit.",
+      "sentence_meta": {
+        "paragraph_index": 7,
+        "word_count": 21,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Wenn",
+          "lemma": "wenn",
+          "pos": "连词（从属）",
+          "meaning": "当……的时候"
+        },
+        {
+          "word": "Menschen",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性）",
+          "meaning": "人们"
+        },
+        {
+          "word": "bei",
+          "lemma": "bei",
+          "pos": "介词（+三格）",
+          "meaning": "在……处"
+        },
+        {
+          "word": "Amazon",
+          "lemma": "Amazon",
+          "pos": "专有名词",
+          "meaning": "亚马逊"
+        },
+        {
+          "word": "neu",
+          "lemma": "neu",
+          "pos": "形容词",
+          "meaning": "新地"
+        },
+        {
+          "word": "anfangen",
+          "lemma": "anfangen",
+          "pos": "动词",
+          "meaning": "开始"
+        },
+        {
+          "word": "zu",
+          "lemma": "zu",
+          "pos": "小品词",
+          "meaning": "与不定式连用"
+        },
+        {
+          "word": "arbeiten",
+          "lemma": "arbeiten",
+          "pos": "动词",
+          "meaning": "工作"
+        },
+        {
+          "word": "Dann",
+          "lemma": "dann",
+          "pos": "副词",
+          "meaning": "那么"
+        },
+        {
+          "word": "bekommen",
+          "lemma": "bekommen",
+          "pos": "动词",
+          "meaning": "得到"
+        },
+        {
+          "word": "sie",
+          "lemma": "sie",
+          "pos": "代词（复数）",
+          "meaning": "他们"
+        },
+        {
+          "word": "ungefähr",
+          "lemma": "ungefähr",
+          "pos": "副词",
+          "meaning": "大约"
+        },
+        {
+          "word": "16",
+          "lemma": "sechzehn",
+          "pos": "数词",
+          "meaning": "十六"
+        },
+        {
+          "word": "Euro",
+          "lemma": "der Euro",
+          "pos": "名词（阳性）",
+          "meaning": "欧元"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "和"
+        },
+        {
+          "word": "66",
+          "lemma": "sechsundsechzig",
+          "pos": "数词",
+          "meaning": "六十六"
+        },
+        {
+          "word": "Cent",
+          "lemma": "der Cent",
+          "pos": "名词（阳性）",
+          "meaning": "欧分"
+        },
+        {
+          "word": "für",
+          "lemma": "für",
+          "pos": "介词（+四格）",
+          "meaning": "为了/针对"
+        },
+        {
+          "word": "1",
+          "lemma": "eins",
+          "pos": "数词",
+          "meaning": "一"
+        },
+        {
+          "word": "Stunde",
+          "lemma": "die Stunde",
+          "pos": "名词（阴性）",
+          "meaning": "小时"
+        },
+        {
+          "word": "Arbeit",
+          "lemma": "die Arbeit",
+          "pos": "名词（阴性）",
+          "meaning": "工作"
+        }
+      ],
+      "reference_translation": "当人们开始在亚马逊工作时，他们每小时大约能得到16欧元66欧分。",
+      "grammar_notes": {
+        "skeleton": "Menschen fangen an (主语 + 变位动词), sie bekommen Geld (主语 + 变位动词 + 宾语)",
+        "structure": [
+          {
+            "text": "Wenn Menschen bei Amazon neu anfangen zu arbeiten",
+            "type": "从属从句",
+            "explanation": "由wenn引导的时间状语从句，动词anfangen位于句末。"
+          },
+          {
+            "text": "Dann bekommen sie ungefähr 16 Euro und 66 Cent für 1 Stunde Arbeit",
+            "type": "主句",
+            "explanation": "主句紧跟从句，动词bekommen位于第二位，Dann作为连接副词占据第一位。"
+          }
+        ],
+        "points": [
+          {
+            "title": "Wenn引导的时间从句",
+            "explanation": "Wenn引导从句时，从句动词需置于句末。本句中anfangen作为变位动词位于从句末尾。"
+          },
+          {
+            "title": "zu + 不定式结构",
+            "explanation": "anfangen zu arbeiten 构成不定式短语，zu 放在不定式 arbeiten 前面，表示动作的目的或内容。"
+          },
+          {
+            "title": "V2语序（动词第二位）",
+            "explanation": "在主句中，Dann占据第一位，变位动词bekommen必须紧随其后占据第二位，主语sie则位于动词之后。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-11-29T23:57:18+08:00"
+      }
+    },
     {
       "id": "2026-11-28",
       "date": "2026-11-28",
