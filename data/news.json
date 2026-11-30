@@ -1,7 +1,210 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T23:56:37+08:00",
+  "updated_at": "2026-12-01T03:51:07+08:00",
   "items": [
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:51:07+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Durch die Pflege-Reform bekommen viele Menschen große Probleme",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-deutschland-pflegereform-probleme-100.html",
+      "published": "2026-11-30T15:27:26Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/11/30/mdrde-d6958d6a-ee74-4d29-8b18-a3893bff8622.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Im Land Deutschland brauchen viele Menschen Hilfe im Alltag. Zum Beispiel: • beim Waschen, • beim Anziehen, • beim Einkaufen • oder beim Sauber-Machen von der Wohnung. Das bedeutet: • Die Menschen brauchen Hilfe bei der Pflege. • Und sie brauchen Hilfe im Alltag.",
+        "Dafür können die Menschen Geld von der Pflege-Versicherung bekommen. Zum Beispiel 131 Euro im Monat. Mit diesem Geld können sie bestimmte Hilfen bezahlen. Das Geld heißt in schwerer Sprache: Entlastungs-Betrag.",
+        "Zum Beispiel können die Menschen damit einen Pflege-Dienst bezahlen. Die Mitarbeiter vom Pflege-Dienst kommen zu den Menschen nach Hause. Und sie helfen ihnen bei verschiedenen Sachen.",
+        "Die Bundes-Regierung will die Regeln für die Pflege ändern",
+        "Die Bundes-Regierung hat einen Plan für ein neues Gesetz gemacht. Der Plan heißt: Pflege-Reform. Das bedeutet: Die Politiker wollen die Regeln für die Pflege ändern. Zum Beispiel: Wie Menschen mit Pflege-Bedarf in Zukunft Hilfe bekommen sollen.",
+        "Aber durch die Pflege-Reform sollen viele Menschen vielleicht weniger Hilfe bekommen. Denn den Entlastungs-Betrag soll es nicht mehr geben.",
+        "Manche Menschen können dann aber anderes Geld bekommen. Aber für dieses Geld gibt es besondere Regeln. Zum Beispiel: Die Menschen dürfen das Geld nur für bestimmte Hilfen im Alltag benutzen. Und die Hilfen dürfen nicht von einem Pflege-Dienst gemacht werden.",
+        "Diese Hilfen im Alltag müssen zum Beispiel: • Nachbarschafts-Helfer, • ehren-amtliche Helfer • oder Helfer für ältere Menschen machen. Deshalb müssen sich viele Menschen vielleicht bald andere Hilfe suchen. Das kann für viele Menschen sehr schwierig werden.",
+        "Viele Menschen machen sich große Sorgen",
+        "• Verschiedene Vereine • und Pflege-Dienste finden die neuen Regeln schlecht. Sie sagen: Viele Menschen brauchen die Hilfe von den Pflege-Diensten. Und auch ihre Familien brauchen diese Hilfe.",
+        "Denn oft kümmern sich die Familien selbst um Menschen mit Pflege-Bedarf. Zum Beispiel: • Kinder kümmern sich um ihre alten Eltern. • Oder der Ehe-Mann kümmert sich um seine kranke Frau.",
+        "Wenn es weniger Hilfe von den Pflege-Diensten gibt: Dann müssen die Familien vielleicht noch mehr selbst machen.",
+        "Auch viele Mitarbeiter könnten ihre Arbeit verlieren",
+        "Die Pflege-Dienste machen sich große Sorgen. Denn sie bekommen vielleicht weniger Geld für ihre Arbeit. Deshalb müssen vielleicht viele Pflege-Dienste Mitarbeiter entlassen. Das bedeutet: Die Mitarbeiter haben dann keinen Arbeits-Platz mehr.",
+        "In ganz Deutschland könnten ungefähr 50 Tausend Mitarbeiter ihre Arbeit verlieren.",
+        "Außerdem könnten mindestens 350 Tausend Menschen weniger Hilfe bekommen",
+        "Das soll schon ab dem 1. Januar vom Jahr 2027 so sein.",
+        "Am 11. Dezember soll entschieden werden",
+        "Am 11. Dezember soll der Bundestag über das neue Gesetz entscheiden.",
+        "Die Politiker müssen entscheiden: • Soll es die neuen Regeln für die Pflege geben? • Oder sollen die Regeln so bleiben, wie sie jetzt sind? Damit viele Menschen auch weiter gute Hilfe im Alltag bekommen können.",
+        "Der Pflege-Entlastungsbetrag von 131 Euro im Monat steht zur Debatte. Die geplante Pflegereform sorgt für Kritik: Sozialverbände warnen vor weniger Alltagshilfe und mehr Belastung für Angehörige."
+      ],
+      "sentence": "Die Politiker müssen entscheiden: • Soll es die neuen Regeln für die Pflege geben? • Oder sollen die Regeln so bleiben, wie sie jetzt sind?",
+      "sentence_meta": {
+        "paragraph_index": 19,
+        "word_count": 23,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Die",
+          "lemma": "der",
+          "pos": "冠词（阴性·复数·主格）",
+          "meaning": "定冠词，表特指"
+        },
+        {
+          "word": "Politiker",
+          "lemma": "der Politiker",
+          "pos": "名词（阳性·复数）",
+          "meaning": "政治家，政客"
+        },
+        {
+          "word": "müssen",
+          "lemma": "müssen",
+          "pos": "情态动词",
+          "meaning": "必须"
+        },
+        {
+          "word": "entscheiden",
+          "lemma": "entscheiden",
+          "pos": "动词（不定式）",
+          "meaning": "决定"
+        },
+        {
+          "word": "Soll",
+          "lemma": "sollen",
+          "pos": "情态动词",
+          "meaning": "应该，将要"
+        },
+        {
+          "word": "es",
+          "lemma": "es",
+          "pos": "代词（无人称主语）",
+          "meaning": "它（此处引出存在句）"
+        },
+        {
+          "word": "neuen",
+          "lemma": "neu",
+          "pos": "形容词",
+          "meaning": "新的"
+        },
+        {
+          "word": "Regeln",
+          "lemma": "die Regel",
+          "pos": "名词（阴性·复数）",
+          "meaning": "规则"
+        },
+        {
+          "word": "für",
+          "lemma": "für",
+          "pos": "介词（+四格）",
+          "meaning": "为了，针对"
+        },
+        {
+          "word": "Pflege",
+          "lemma": "die Pflege",
+          "pos": "名词（阴性·单数）",
+          "meaning": "护理"
+        },
+        {
+          "word": "geben",
+          "lemma": "geben",
+          "pos": "动词（不定式）",
+          "meaning": "存在，给予"
+        },
+        {
+          "word": "Oder",
+          "lemma": "oder",
+          "pos": "连词",
+          "meaning": "或者"
+        },
+        {
+          "word": "sollen",
+          "lemma": "sollen",
+          "pos": "情态动词",
+          "meaning": "应该"
+        },
+        {
+          "word": "so",
+          "lemma": "so",
+          "pos": "副词",
+          "meaning": "如此，这样"
+        },
+        {
+          "word": "bleiben",
+          "lemma": "bleiben",
+          "pos": "动词（不定式）",
+          "meaning": "保持，留下"
+        },
+        {
+          "word": "wie",
+          "lemma": "wie",
+          "pos": "连词",
+          "meaning": "如同"
+        },
+        {
+          "word": "sie",
+          "lemma": "sie",
+          "pos": "代词（复数）",
+          "meaning": "它们（指代规则）"
+        },
+        {
+          "word": "jetzt",
+          "lemma": "jetzt",
+          "pos": "副词",
+          "meaning": "现在"
+        },
+        {
+          "word": "sind",
+          "lemma": "sein",
+          "pos": "动词（变位）",
+          "meaning": "是"
+        }
+      ],
+      "reference_translation": "政治家们必须做出决定：是应该出台新的护理规则？还是应该让规则保持现状？",
+      "grammar_notes": {
+        "skeleton": "Die Politiker (主语) müssen (变位动词) entscheiden (核心动词).",
+        "structure": [
+          {
+            "text": "Die Politiker müssen entscheiden:",
+            "type": "主句",
+            "explanation": "陈述句语序，动词müssen位于第二位。"
+          },
+          {
+            "text": "Soll es die neuen Regeln für die Pflege geben?",
+            "type": "疑问从句（作为宾语）",
+            "explanation": "动词提前的疑问句，用作宾语从句，探讨存在性。"
+          },
+          {
+            "text": "Oder sollen die Regeln so bleiben, wie sie jetzt sind?",
+            "type": "疑问从句（并列）",
+            "explanation": "由oder连接的第二个疑问句，包含wie引导的比较从句。"
+          }
+        ],
+        "points": [
+          {
+            "title": "情态动词的用法",
+            "explanation": "müssen表示客观必要性，sollen在疑问句中常用于征求意见或探讨计划。"
+          },
+          {
+            "title": "es geben 结构",
+            "explanation": "固定搭配，意为“存在”，es作为形式主语，Regeln是逻辑主语（四格）。"
+          },
+          {
+            "title": "wie 引导的比较从句",
+            "explanation": "wie在此处表示方式的比较，连接从句说明规则保持的状态。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-01T03:51:32+08:00"
+      }
+    },
     {
       "id": "2026-11-29",
       "date": "2026-11-29",
