@@ -1,7 +1,195 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T03:51:07+08:00",
+  "updated_at": "2026-12-02T11:49:19+08:00",
   "items": [
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:49:19+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Für Menschen mit Grund-Sicherung soll es nicht mehr Geld geben",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-deutschland-haushalt-grundsicherung-einfrieren-kritik-sozialverbaende-100.html",
+      "published": "2026-12-01T15:10:52Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/01/mdrde-247e2c2b-47dc-43c6-951c-7b7534077ac4.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Viele Menschen bekommen Geld vom Staat. Damit sie wichtige Sachen bezahlen können. Zum Beispiel: • Essen, • Kleidung • und Energie. Dieses Geld heißt: Grund-Sicherung.",
+        "Früher hieß das Geld Bürger-Geld. Aber seit Juli vom Jahr 2026 heißt es Grund-Sicherungs-Geld.",
+        "1 Mensch bekommt die Grund-Sicherung zum Beispiel: • Wenn er keine Arbeit hat. • Und wenn er nicht genug Geld zum Leben hat. Ein Mensch ohne Partner bekommt jetzt 563 Euro im Monat. Dazu kann er noch Geld für seine Wohnung bekommen.",
+        "Das bedeutet: Menschen mit Grund-Sicherung sollen nicht mehr Geld bekommen.",
+        "Letzte Woche hat die Bundes-Regierung über Geld gesprochen. Und sie hat einen Plan gemacht. In dem Plan steht: Wofür der Staat im Jahr 2027 Geld ausgeben will.",
+        "Die Bundes-Regierung hat dann entschieden: Bis zum Sommer vom Jahr 2028 soll die Grund-Sicherung nicht erhöht werden. Das bedeutet: Die Menschen sollen nicht mehr Geld bekommen.",
+        "Aber viele wichtige Sachen sind viel teurer geworden. Zum Beispiel: • Lebensmittel • und Strom. Das bedeutet: Die Menschen brauchen mehr Geld, damit sie diese Sachen kaufen können.",
+        "Die Politiker haben jedes Jahr geprüft: Wie viel Geld die Menschen zum Leben brauchen. Dann haben sie entschieden: Ob die Menschen mehr Geld bekommen sollen.",
+        "Aber jetzt will die Bundes-Regierung das ändern. Die Menschen sollen erstmal nicht mehr Geld bekommen. Auch dann nicht, wenn: • das Essen • und andere wichtige Sachen immer teurer werden.",
+        "Es gibt verschiedene Sozial-Verbände im Land Deutschland. Diese Sozial-Verbände machen sich für Menschen stark: Die Hilfe vom Staat brauchen. Die Sozial-Verbände finden den Plan von der Bundes-Regierung schlecht.",
+        "Verena Bentele ist die Chefin vom Sozial-Verband VdK. Sie hat gesagt: Die Politiker sollen darauf achten: Wie viel Geld die Menschen wirklich zum Leben brauchen. Aber die Bundes-Regierung will jetzt selbst bestimmen: Wie viel Geld die Menschen bekommen. Dabei achtet die Bundes-Regierung nicht darauf: Dass wichtige Sachen immer mehr Geld kosten.",
+        "Auch Michael Richter findet den Plan schlecht. Er ist der Chef vom Paritätischen Wohlfahrts-Verband im Bundes-Land Sachsen. Michael Richter hat gesagt: Menschen finden nicht schneller eine Arbeit: Wenn sie weniger Geld vom Staat bekommen.",
+        "Außerdem werden viele Sachen immer teurer. Aber die Menschen bekommen nicht mehr Geld. Deshalb können sie sich vielleicht wichtige Sachen nicht mehr kaufen. Michael Richter denkt: Deshalb werden vielleicht noch mehr Menschen arm.",
+        "Die Grundsicherung soll bis 2028 nicht mehr steigen. Das soll mehr Menschen in Arbeit bringen. Sozialverbände halten das für wirkungslos und gefährlich."
+      ],
+      "sentence": "1 Mensch bekommt die Grund-Sicherung zum Beispiel: • Wenn er keine Arbeit hat. • Und wenn er nicht genug Geld zum Leben hat.",
+      "sentence_meta": {
+        "paragraph_index": 2,
+        "word_count": 21,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "1",
+          "lemma": "eins",
+          "pos": "数词",
+          "meaning": "一"
+        },
+        {
+          "word": "Mensch",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性）",
+          "meaning": "人"
+        },
+        {
+          "word": "bekommt",
+          "lemma": "bekommen",
+          "pos": "动词",
+          "meaning": "得到"
+        },
+        {
+          "word": "die",
+          "lemma": "die",
+          "pos": "冠词（阴性·单数·宾格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Grund-Sicherung",
+          "lemma": "die Grundsicherung",
+          "pos": "名词（阴性）",
+          "meaning": "基本保障金"
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词（+三格）",
+          "meaning": "例如（固定搭配）"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性）",
+          "meaning": "例子"
+        },
+        {
+          "word": "Wenn",
+          "lemma": "wenn",
+          "pos": "连词（从属）",
+          "meaning": "如果/当……时"
+        },
+        {
+          "word": "er",
+          "lemma": "er",
+          "pos": "代词（第三人称阳性）",
+          "meaning": "他"
+        },
+        {
+          "word": "keine",
+          "lemma": "kein",
+          "pos": "代词（否定）",
+          "meaning": "没有"
+        },
+        {
+          "word": "Arbeit",
+          "lemma": "die Arbeit",
+          "pos": "名词（阴性）",
+          "meaning": "工作"
+        },
+        {
+          "word": "hat",
+          "lemma": "haben",
+          "pos": "动词",
+          "meaning": "有"
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "和"
+        },
+        {
+          "word": "nicht",
+          "lemma": "nicht",
+          "pos": "副词",
+          "meaning": "不"
+        },
+        {
+          "word": "genug",
+          "lemma": "genug",
+          "pos": "形容词/副词",
+          "meaning": "足够的"
+        },
+        {
+          "word": "Geld",
+          "lemma": "das Geld",
+          "pos": "名词（中性）",
+          "meaning": "钱"
+        },
+        {
+          "word": "Leben",
+          "lemma": "das Leben",
+          "pos": "名词（中性）",
+          "meaning": "生活"
+        }
+      ],
+      "reference_translation": "一个人在例如以下情况下会获得基本保障金：当他没有工作时，或者当他没有足够的生活费时。",
+      "grammar_notes": {
+        "skeleton": "1 Mensch (主语) bekommt (谓语) die Grund-Sicherung (宾语).",
+        "structure": [
+          {
+            "text": "1 Mensch bekommt die Grund-Sicherung zum Beispiel:",
+            "type": "主句",
+            "explanation": "陈述句结构，动词位于第二位。"
+          },
+          {
+            "text": "Wenn er keine Arbeit hat.",
+            "type": "从句（条件从句）",
+            "explanation": "由wenn引导，动词hat置于句末。"
+          },
+          {
+            "text": "Und wenn er nicht genug Geld zum Leben hat.",
+            "type": "从句（条件从句）",
+            "explanation": "并列的条件从句，同样遵循动词后置原则。"
+          }
+        ],
+        "points": [
+          {
+            "title": "动词第二位原则",
+            "explanation": "在德语陈述句中，变位动词必须位于句子的第二位（1 Mensch bekommt...）。"
+          },
+          {
+            "title": "从句动词后置",
+            "explanation": "由wenn引导的从句中，变位动词（hat）必须位于从句的末尾。"
+          },
+          {
+            "title": "易读德语连字符",
+            "explanation": "Grund-Sicherung 是为了方便阅读而添加的连字符，标准德语拼写为 Grundsicherung。"
+          },
+          {
+            "title": "介词短语 zum Leben",
+            "explanation": "zu + dem 缩合为 zum，用于表示目的或用途，意为“用于生活”。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-02T11:51:00+08:00"
+      }
+    },
     {
       "id": "2026-12-01",
       "date": "2026-12-01",
