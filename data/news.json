@@ -1,7 +1,197 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T11:49:19+08:00",
+  "updated_at": "2026-12-03T16:32:33+08:00",
   "items": [
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "fetched_at": "2026-12-03T16:32:33+08:00",
+      "source": {
+        "id": "nachrichtenleicht",
+        "name": "nachrichtenleicht.de (Deutschlandfunk)",
+        "level": "Einfache Sprache",
+        "homepage": "https://www.nachrichtenleicht.de/"
+      },
+      "title": "Gericht verurteilt Russland wegen Entführung ukrainischer Kinder Die Halb-Insel Krim gehört eigentlich zu dem Land Ukraine. Vor 12 Jahren hat Russland die Krim überfallen und besetzt. Außerdem hat Russland ukrainische Kinder entführt. Für die Entführungen soll Russland jetzt Strafe zahlen. Hören 01:14 Hören 01:14",
+      "url": "https://www.nachrichtenleicht.de/urteil-russland-krim-100.html",
+      "published": "",
+      "audio": {
+        "url": "https://podcast-mp3.dradio.de/podcast/2026/12/02/gericht_verurteilt_russland_wegen_entfuehrung_ukrainischer_dlf_20261202_0759_0e8d6e9b.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Ukraine Die Ukraine ist ein Land in Ost-Europa. Die Ukraine gehörte früher zu dem Land Sowjet-Union. Die Ukraine ist fast doppelt so groß wie Deutschland, aber es leben viel weniger Menschen dort. Viele von ihnen sprechen Ukrainisch und Russisch. Die Haupt-Stadt heißt Kiew. Ein Nachbar-Land von der Ukraine ist Russland. Russland möchte Teile von der Ukraine haben. Darum gibt es seit 2014 Kämpfe um diese Teile: zum Beispiel um die Halb-Insel Krim oder den Osten von der Ukraine. Im Jahr 2022 hat Russland dann die ganze Ukraine angegriffen. Seitdem ist Krieg in dem Land.",
+        "Krim Die Krim ist eine Halb-Insel im Schwarzen Meer. Um die Krim gibt es Streit zwischen den Ländern Russland und Ukraine. Früher war die Krim ein Teil von der Ukraine. Dann sind russische Soldaten auf die Krim gekommen. Später gab es eine Volks-Abstimmung und einen Vertrag. Russland sagt jetzt: Die Krim gehört zu uns. Andere Länder sagen aber: Russland hat die Krim besetzt und das war nicht erlaubt."
+      ],
+      "sentence": "Darum gibt es seit 2014 Kämpfe um diese Teile: zum Beispiel um die Halb-Insel Krim oder den Osten von der Ukraine.",
+      "sentence_meta": {
+        "paragraph_index": 0,
+        "word_count": 21,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Darum",
+          "lemma": "darum",
+          "pos": "副词",
+          "meaning": "因此"
+        },
+        {
+          "word": "gibt",
+          "lemma": "geben",
+          "pos": "动词",
+          "meaning": "存在"
+        },
+        {
+          "word": "es",
+          "lemma": "es",
+          "pos": "代词（非人称主语）",
+          "meaning": "（虚指）"
+        },
+        {
+          "word": "seit",
+          "lemma": "seit",
+          "pos": "介词（+三格）",
+          "meaning": "自...以来"
+        },
+        {
+          "word": "2014",
+          "lemma": "2014",
+          "pos": "数词",
+          "meaning": "2014年"
+        },
+        {
+          "word": "Kämpfe",
+          "lemma": "der Kampf",
+          "pos": "名词（阳性）",
+          "meaning": "战斗"
+        },
+        {
+          "word": "um",
+          "lemma": "um",
+          "pos": "介词（+四格）",
+          "meaning": "关于，围绕"
+        },
+        {
+          "word": "diese",
+          "lemma": "dieser",
+          "pos": "代词（指示代词）",
+          "meaning": "这些"
+        },
+        {
+          "word": "Teile",
+          "lemma": "der Teil",
+          "pos": "名词（阳性）",
+          "meaning": "部分"
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词（+三格）",
+          "meaning": "例如"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性）",
+          "meaning": "例子"
+        },
+        {
+          "word": "die",
+          "lemma": "die",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "Halb-Insel",
+          "lemma": "die Halbinsel",
+          "pos": "名词（阴性）",
+          "meaning": "半岛"
+        },
+        {
+          "word": "Krim",
+          "lemma": "die Krim",
+          "pos": "专有名词",
+          "meaning": "克里米亚"
+        },
+        {
+          "word": "oder",
+          "lemma": "oder",
+          "pos": "连词",
+          "meaning": "或者"
+        },
+        {
+          "word": "den",
+          "lemma": "der",
+          "pos": "冠词（阳性·四格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Osten",
+          "lemma": "der Osten",
+          "pos": "名词（阳性）",
+          "meaning": "东部"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "的"
+        },
+        {
+          "word": "der",
+          "lemma": "die",
+          "pos": "冠词（阴性·三格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Ukraine",
+          "lemma": "die Ukraine",
+          "pos": "专有名词",
+          "meaning": "乌克兰"
+        }
+      ],
+      "reference_translation": "因此，自2014年以来，围绕这些地区一直存在战斗，例如围绕克里米亚半岛或乌克兰东部地区。",
+      "grammar_notes": {
+        "skeleton": "Es gibt Kämpfe (主语 + 动词 + 宾语)",
+        "structure": [
+          {
+            "text": "Darum gibt es seit 2014 Kämpfe",
+            "type": "主句",
+            "explanation": "句子核心，Darum置于句首强调因果关系，动词gibt位于第二位。"
+          },
+          {
+            "text": "um diese Teile:",
+            "type": "介词短语",
+            "explanation": "um + 四格，修饰Kämpfe，说明战斗的对象。"
+          },
+          {
+            "text": "zum Beispiel um die Halb-Insel Krim oder den Osten von der Ukraine.",
+            "type": "插入语/补充说明",
+            "explanation": "对Teile的具体列举，使用um引导的介词短语进行并列说明。"
+          }
+        ],
+        "points": [
+          {
+            "title": "Es gibt 结构",
+            "explanation": "这是德语中表达“存在”的标准句式，es是形式主语，动词gibt始终与后面的名词（Kämpfe）数保持一致。"
+          },
+          {
+            "title": "介词支配（Präpositionalgefüge）",
+            "explanation": "本句展示了um+四格（表示目标/对象）和von+三格（表示所属关系）的用法，是德语语法的基础。"
+          },
+          {
+            "title": "时间状语的位置",
+            "explanation": "seit 2014 表示从过去持续至今的时间，在德语中通常紧跟在动词之后，体现了时间状语在句中的典型位置。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-03T16:32:53+08:00"
+      }
+    },
     {
       "id": "2026-12-02",
       "date": "2026-12-02",
