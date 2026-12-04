@@ -1,7 +1,190 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:32:33+08:00",
+  "updated_at": "2026-12-04T23:33:41+08:00",
   "items": [
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "fetched_at": "2026-12-04T23:33:41+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Unsere Tipps für das Wochen-Ende",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-wochenendtipps-saalfeld-halberstadt-feen-grotten-100.html",
+      "published": "2026-12-04T15:02:43Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/04/mdrde-9a443f6e-fac0-4c92-81ae-44ee027a12e9.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Weihnachts-Markt in den Feen-Grotten in der Stadt Saalfeld",
+        "In der Stadt Saalfeld gibt es die Feen - Grotten. Das sind besondere Höhlen unter der Erde. Dort können die Menschen schöne bunte Steine sehen.",
+        "Jetzt gibt es an den Feen-Grotten einen besonderen Weihnachts-Markt. Der Weihnachts-Markt heißt Grotten-Advent. Der Weihnachts-Markt ist etwas Besonderes. Denn er ist: • über der Erde • und unter der Erde.",
+        "Das gibt es auf dem Weihnachts-Markt",
+        "Über der Erde gibt es viele Buden. Dort können die Besucher Weihnachts-Geschenke kaufen. Und leckeres Essen genießen.",
+        "Es gibt auch viel Musik und schöne Lichter.",
+        "Und für Kinder gibt es besondere Angebote. Zum Beispiel: 1 Karussell. Und sie können mit andren Kindern gemeinsames Basteln.",
+        "Außerdem gibt es eine Feuer-Show. Dabei zeigen Menschen besondere Kunst-Stücke mit Feuer.",
+        "Auch in den Höhlen gibt es Musik",
+        "Die Besucher können auch in die Feen-Grotten gehen. Dort gibt es Führungen mit Musik. Dabei gehen die Besucher durch die Höhlen. Und sie können die bunten Steine ansehen.",
+        "Weihnachts-Stimmung in den Spiegels-Bergen bei der Stadt Halberstadt",
+        "Am Sonntag gibt es eine besondere Veranstaltung in den Spiegels-Bergen. Die Spiegels-Berge sind ein großer Park bei der Stadt Halberstadt.",
+        "Die Veranstaltung heißt: Advent in den Bergen.",
+        "Die Besucher können durch den Park spazieren gehen. Dabei können sie die Natur im Winter genießen. Und sich auf Weihnachten freuen. Für den Spaziergang im Park müssen die Menschen kein Geld bezahlen.",
+        "Das Figuren-Theater in der Stadt Chemnitz wird 75 Jahre alt",
+        "In der Stadt Chemnitz gibt es ein Figuren-Theater. Dort spielen Menschen mit Puppen verschiedene Theater-Stücke. Die Puppen erzählen dabei viele Geschichten.",
+        "Am 3. Dezember im Jahr 1951 war die 1. Theater-Vorstellung von dem Figuren-Theater. Das bedeutet: Das Figuren-Theater wird jetzt 75 Jahre alt. In der Zeit hat es mehr als 350 verschiedene Theater-Stücke gezeigt.",
+        "Am Freitag sind alle Menschen zum Feiern eingeladen. Die Feier heißt: Hoch die Tassen! Bei der Feier gibt es Musik. Und die Schauspieler zeigen ein kleines Theater-Stück. Außerdem wird gezeigt: Was das Figuren-Theater in den 75 Jahren alles erlebt hat.",
+        "Sie haben noch keine Pläne fürs Wochenende? In Leipzig wartet der Kleine Prinz, in Halberstadt lockt der Advent in den Bergen und in Thüringen gibt’s Film, Feengrotten und Weihnachtszauber. Unsere Tipps im Überblick!",
+        "Das Figurentheater Chemnitz wird 75 Jahre alt und feiert das mit einer Festwoche. Da dürfen Groß und Klein hinter die Kulissen schauen."
+      ],
+      "sentence": "In Leipzig wartet der Kleine Prinz, in Halberstadt lockt der Advent in den Bergen und in Thüringen gibt’s Film, Feengrotten und Weihnachtszauber.",
+      "sentence_meta": {
+        "paragraph_index": 18,
+        "word_count": 22,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "In",
+          "lemma": "in",
+          "pos": "介词（+三/四格）",
+          "meaning": ""
+        },
+        {
+          "word": "Leipzig",
+          "lemma": "Leipzig",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "wartet",
+          "lemma": "warten",
+          "pos": "动词（可能）",
+          "meaning": ""
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "Kleine",
+          "lemma": "Kleiner",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Prinz",
+          "lemma": "Prinz",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Halberstadt",
+          "lemma": "Halberstadt",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "lockt",
+          "lemma": "locken",
+          "pos": "动词（可能）",
+          "meaning": ""
+        },
+        {
+          "word": "Advent",
+          "lemma": "Advent",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "den",
+          "lemma": "den",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "Bergen",
+          "lemma": "Bergen",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": ""
+        },
+        {
+          "word": "Thüringen",
+          "lemma": "Thüringen",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "gibt’s",
+          "lemma": "gibt’s",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Film",
+          "lemma": "Film",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Feengrotten",
+          "lemma": "Feengrotte",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Weihnachtszauber",
+          "lemma": "Weihnachtszauber",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        }
+      ],
+      "reference_translation": "（暂无自动译文，请点击单词查词典，或使用第三步 AI 批改。）",
+      "grammar_notes": {
+        "skeleton": "（自动规则模式无法可靠识别主干，请参考下方结构拆分，或使用“第三步 AI 深度批改”。）",
+        "structure": [
+          {
+            "text": "In Leipzig wartet der Kleine Prinz",
+            "type": "主句（或主句开头）",
+            "explanation": "陈述句中变位动词位于第二位。"
+          },
+          {
+            "text": "in Halberstadt lockt der Advent in den Bergen und in Thüringen gibt’s Film",
+            "type": "补充/插入成分",
+            "explanation": "请结合上下文判断其修饰对象。"
+          },
+          {
+            "text": "Feengrotten und Weihnachtszauber",
+            "type": "补充/插入成分",
+            "explanation": "请结合上下文判断其修饰对象。"
+          }
+        ],
+        "points": [
+          {
+            "title": "动词第二位原则",
+            "explanation": "德语陈述句中变位动词固定位于第二位，第一位可以是主语、时间状语或其他成分。"
+          }
+        ],
+        "note": "⚠️ 本条解析由规则 + 免费机器翻译自动生成，仅供参考。"
+      },
+      "analysis": {
+        "engine": "fallback",
+        "generated_at": "2026-12-04T23:33:59+08:00"
+      }
+    },
     {
       "id": "2026-12-03",
       "date": "2026-12-03",
