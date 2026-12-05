@@ -1,7 +1,196 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T23:33:41+08:00",
+  "updated_at": "2026-12-06T00:00:23+08:00",
   "items": [
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:00:23+08:00",
+      "source": {
+        "id": "nachrichtenleicht",
+        "name": "nachrichtenleicht.de (Deutschlandfunk)",
+        "level": "Einfache Sprache",
+        "homepage": "https://www.nachrichtenleicht.de/"
+      },
+      "title": "Neben der deutschen Botschaft in Kiew ist eine russische Drohne explodiert Der Krieg von Russland gegen das Land Ukraine dauert schon fast 5 Jahre. Russische Drohnen greifen fast täglich die Haupt-Stadt Kiew an. Eine Drohne ist gestern neben der deutschen Botschaft explodiert. Die Bundes-Regierung macht sich Sorgen. Hören 01:05 Hören 01:05",
+      "url": "https://www.nachrichtenleicht.de/eine-russische-drohne-ist-neben-der-deutschen-botschaft-in-kiew-explodiert-100.html",
+      "published": "",
+      "audio": {
+        "url": "https://podcast-mp3.dradio.de/podcast/2026/12/04/neben_der_deutschen_botschaft_in_kiew_ist_eine_russische_dlf_20261204_0752_b9d39d97.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Ukraine Die Ukraine ist ein Land in Ost-Europa. Die Ukraine gehörte früher zu dem Land Sowjet-Union. Die Ukraine ist fast doppelt so groß wie Deutschland, aber es leben viel weniger Menschen dort. Viele von ihnen sprechen Ukrainisch und Russisch. Die Haupt-Stadt heißt Kiew. Ein Nachbar-Land von der Ukraine ist Russland. Russland möchte Teile von der Ukraine haben. Darum gibt es seit 2014 Kämpfe um diese Teile: zum Beispiel um die Halb-Insel Krim oder den Osten von der Ukraine. Im Jahr 2022 hat Russland dann die ganze Ukraine angegriffen. Seitdem ist Krieg in dem Land.",
+        "Russland Russland ist ein sehr großes Land. Es ist eines der mächtigsten Länder der Welt. Der größte Teil von Russland gehört zu Asien. Der kleinere Teil liegt in Europa. Die Haupt-Stadt von Russland ist Moskau."
+      ],
+      "sentence": "Darum gibt es seit 2014 Kämpfe um diese Teile: zum Beispiel um die Halb-Insel Krim oder den Osten von der Ukraine.",
+      "sentence_meta": {
+        "paragraph_index": 0,
+        "word_count": 21,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Darum",
+          "lemma": "darum",
+          "pos": "副词（代副词）",
+          "meaning": "因此，所以"
+        },
+        {
+          "word": "gibt",
+          "lemma": "geben",
+          "pos": "动词（第三人称单数）",
+          "meaning": "有，存在"
+        },
+        {
+          "word": "es",
+          "lemma": "es",
+          "pos": "代词（非人称形式主语）",
+          "meaning": "形式主语（不译）"
+        },
+        {
+          "word": "seit",
+          "lemma": "seit",
+          "pos": "介词（+三格）",
+          "meaning": "自……以来"
+        },
+        {
+          "word": "2014",
+          "lemma": "2014",
+          "pos": "数词",
+          "meaning": "2014年"
+        },
+        {
+          "word": "Kämpfe",
+          "lemma": "der Kampf",
+          "pos": "名词（阳性复数四格）",
+          "meaning": "战斗，冲突"
+        },
+        {
+          "word": "um",
+          "lemma": "um",
+          "pos": "介词（+四格）",
+          "meaning": "为了，围绕"
+        },
+        {
+          "word": "diese",
+          "lemma": "dieser",
+          "pos": "指示代词/限定词（复数四格）",
+          "meaning": "这些"
+        },
+        {
+          "word": "Teile",
+          "lemma": "der Teil",
+          "pos": "名词（阳性复数四格）",
+          "meaning": "部分，地区"
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词与冠词缩合（+三格）",
+          "meaning": "作为，例如"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性单数三格）",
+          "meaning": "例子（zum Beispiel例如）"
+        },
+        {
+          "word": "die",
+          "lemma": "der/die/das",
+          "pos": "定冠词（阴性单数四格）",
+          "meaning": "这（个）"
+        },
+        {
+          "word": "Halb-Insel",
+          "lemma": "die Halbinsel",
+          "pos": "名词（阴性单数四格）",
+          "meaning": "半岛"
+        },
+        {
+          "word": "Krim",
+          "lemma": "die Krim",
+          "pos": "专有名词（阴性）",
+          "meaning": "克里米亚"
+        },
+        {
+          "word": "oder",
+          "lemma": "oder",
+          "pos": "连词（并列）",
+          "meaning": "或者"
+        },
+        {
+          "word": "den",
+          "lemma": "der/die/das",
+          "pos": "定冠词（阳性单数四格）",
+          "meaning": "这（个）"
+        },
+        {
+          "word": "Osten",
+          "lemma": "der Osten",
+          "pos": "名词（阳性单数四格）",
+          "meaning": "东部"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "……的（所属关系）"
+        },
+        {
+          "word": "der",
+          "lemma": "der/die/das",
+          "pos": "定冠词（阴性单数三格）",
+          "meaning": "这（个）"
+        },
+        {
+          "word": "Ukraine",
+          "lemma": "die Ukraine",
+          "pos": "专有名词（阴性）",
+          "meaning": "乌克兰"
+        }
+      ],
+      "reference_translation": "因此，自2014年以来就围绕着这些地区爆发了冲突：例如围绕着克里米亚半岛或者乌克兰东部。",
+      "grammar_notes": {
+        "skeleton": "Darum gibt (谓语动词) es (形式主语) Kämpfe (宾语/逻辑主语)",
+        "structure": [
+          {
+            "text": "Darum gibt es seit 2014 Kämpfe um diese Teile:",
+            "type": "主句",
+            "explanation": "陈述句倒装语序。代副词Darum置于句首占第一位，变位动词gibt占第二位，形式主语es紧随其后；seit 2014为时间状语，um diese Teile为介词补足语。"
+          },
+          {
+            "text": "zum Beispiel um die Halb-Insel Krim oder den Osten von der Ukraine.",
+            "type": "后置补充说明（介词短语并列结构）",
+            "explanation": "冒号后的补充说明，zum Beispiel（例如）后由并列连词oder连接了两个平行的介词短语（um die Halb-Insel Krim 与 [um] den Osten von der Ukraine），对前面的diese Teile进行具体列举。"
+          }
+        ],
+        "points": [
+          {
+            "title": "固定句型：es gibt + 第四格",
+            "explanation": "es gibt 表示“有、存在”，es 为非人称形式主语，后面的名词充当第四格宾语（逻辑上的存在物），无论名词是单数还是复数，谓语动词均保持单数 gibt。句中接复数名词 Kämpfe。"
+          },
+          {
+            "title": "介词支配：seit（+三格）与 um（+四格）",
+            "explanation": "介词 seit 严格要求接第三格，后接年份数字 2014；介词 um 严格要求接第四格，句中 um diese Teile、um die Halb-Insel Krim 以及 um den Osten 均为第四格形式。"
+          },
+          {
+            "title": "带定冠词的国家专有名词",
+            "explanation": "绝大多数国家名在德语中为中性且不带冠词，但部分国名有固定阴性定冠词，如 die Ukraine。在介词 von 后变为第三格 der Ukraine；同样，克里米亚作为地区名也固定带阴性冠词 die Krim。"
+          },
+          {
+            "title": "易读德语（Leichte Sprache）中的连字符",
+            "explanation": "新闻中出现的 Halb-Insel 属于易读德语的典型排印特征，用连字符拆分复合词以降低阅读难度；其标准德语拼写为合成词 die Halbinsel。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-06T00:02:37+08:00"
+      }
+    },
     {
       "id": "2026-12-04",
       "date": "2026-12-04",
