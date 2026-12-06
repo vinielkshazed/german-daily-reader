@@ -1,7 +1,266 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T00:00:23+08:00",
+  "updated_at": "2026-12-07T00:03:30+08:00",
   "items": [
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "fetched_at": "2026-12-07T00:03:30+08:00",
+      "source": {
+        "id": "dw_langsam",
+        "name": "DW · Langsam gesprochene Nachrichten",
+        "level": "Langsam gesprochen (B2)",
+        "homepage": "https://learngerman.dw.com/de/langsam-gesprochene-nachrichten/s-60040332"
+      },
+      "title": "05.12.2026 – Langsam Gesprochene Nachrichten",
+      "url": "https://learngerman.dw.com/de/05-12-2026-langsam-gesprochene-nachrichten/a-80148266?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+      "published": "Sat, 5 Dec 2026 10:36:00 GMT",
+      "audio": {
+        "url": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/10B3EAF8_2-podcast-2288-80148266.mp3",
+        "mime": "audio/mpeg",
+        "duration": "09:14"
+      },
+      "paragraphs": [
+        "Bundespräsident Frank-Walter Steinmeier reist letztmals in seiner Amtszeit in den Nahen Osten. Zunächst wird Steinmeier im Golf-Emirat Katar erwartet, anschließend will er bis Montag Israel und Jordanien besuchen. Es sei eine „Abschieds- und Vermächtnisreise“, erklärte das Bundespräsidialamt. Die Nahost-Region habe den Präsidenten, aber auch die Arbeit von Steinmeier als Außenminister über mehr als zwei Jahrzehnte geprägt. Vor allem wolle sich der Bundespräsident von seinem israelischen Amtskollegen und Freund Izchak Herzog verabschieden, hieß es aus Berlin. Zuvor steht in Katar eine Rede beim Doha-Forum auf Steinmeiers Programm. Zum Abschluss seiner Reise will er in Jordanien an einer internationalen Konferenz zum Völkerrecht teilnehmen.",
+        "Das Direktorium des Karlspreises gibt an diesem Samstag bekannt, wer 2027 die renommierte Auszeichnung erhält. Sie wird seit 1950 für Verdienste um Europa und die europäische Einigung vergeben. In diesem Jahr ging sie an den ehemaligen Präsidenten der Europäischen Zentralbank, Mario Draghi. Zu den prominentesten Preisträgern zählen der verstorbene Papst Franziskus, Frankreichs Präsident Emmanuel Macron, der frühere US-Präsident Bill Clinton und der erste deutsche Bundeskanzler Konrad Adenauer. Seit 2025 ist die Auszeichnung mit einem Preisgeld von einer Million Euro verbunden, gestiftet von einem Aachener Ehepaar. Das Geld soll proeuropäischen Projekten zugutekommen.",
+        "US-Präsident Donald Trump hat den US-Botschafter bei den Vereinten Nationen, Mike Waltz, zu seinem neuen Pressesprecher ernannt. „Mike war in jeglicher Hinsicht herausragend, und ich habe keinerlei Zweifel, dass er ein wirklich großartiger Pressesprecher sein wird“, erklärte Trump in seinem Online-Dienst Truth Social. Das Weiße Haus war seit dem 16. Oktober ohne Pressesprecher, nachdem Katie Zacharia die Position nach weniger als einer Woche im Amt hatte aufgeben müssen. Zacharias Vorgängerin Karoline Leavitt hatte Mitte August aus familiären Gründen ihren Rücktritt bekannt gegeben.",
+        "Im westafrikanischen Gambia sind die Bürger an diesem Samstag aufgerufen, ihren künftigen Präsidenten zu bestimmen. Amtsinhaber Adama Barrow bewirbt sich nach zehn Jahren an der Staatsspitze um eine dritte Amtszeit. Zu seinen wichtigsten Herausforderern zählen Oppositionsführer Ousainou Darboe und der Bürgermeister der Großgemeinde Kanifing, Talib Bensouda. Der Wahlkampf war von Unzufriedenheit mit der wirtschaftlichen und politischen Entwicklung des Landes geprägt. Zu den zentralen Themen zählten Korruption, zunehmende Kriminalität, hohe Arbeitslosigkeit und steigende Lebenshaltungskosten. Zugleich kann Barrow auf eine weitgehend friedliche Regierungszeit verweisen, in der Meinungsfreiheit und Menschenrechte gewahrt blieben. Zudem wurden mehrere Infrastrukturprojekte vorangetrieben.",
+        "Die Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen hat Geber dazu aufgerufen, ihr drei Milliarden US-Dollar für das kommende Jahr zur Verfügung zu stellen. Damit solle 80 Millionen Menschen in 54 Ländern und Gebieten geholfen werden, teilte die FAO mit Sitz in Rom mit. Ziel sei es, Menschen in Krisengebieten dabei zu unterstützen, Nahrungsmittel selbst produzieren zu können. Das sei ein vergleichsweise kostengünstiger Weg, Hunger zu bekämpfen und die Abhängigkeit von humanitärer Hilfe zu reduzieren. Mit Unterstützung von Partnern habe man in den vergangenen drei Jahren bereits mehr als 135 Millionen Menschen direkt unterstützt, gab die UN-Sonderorganisation bekannt.",
+        "Der für Hits wie „Ein bisschen Frieden“ und „Fiesta Mexicana“ bekannte Schlagerkomponist Ralph Siegel ist im Alter von 81 Jahren verstorben. Kulturstaatsminister Wolfram Weimer und Bayerns Ministerpräsident Markus Söder (CSU) kondolierten. „Ralph Siegel hat Melodien geschaffen, die zum musikalischen Gedächtnis unseres Landes gehören. Als Komponist, Produzent und Verleger hat er die deutsche Unterhaltungsmusik über Jahrzehnte geprägt wie nur wenige“, schrieb Weimer auf der Online-Plattform X. Söder würdigte den Gestorbenen als „König des Schlagers und Mr. Eurovision“."
+      ],
+      "sentence": "Als Komponist, Produzent und Verleger hat er die deutsche Unterhaltungsmusik über Jahrzehnte geprägt wie nur wenige“, schrieb Weimer auf der Online-Plattform X. Söder würdigte den Gestorbenen als „König des Schlagers und Mr.",
+      "sentence_meta": {
+        "paragraph_index": 5,
+        "word_count": 32,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Als",
+          "lemma": "als",
+          "pos": "连词",
+          "meaning": "作为"
+        },
+        {
+          "word": "Komponist",
+          "lemma": "der Komponist",
+          "pos": "名词（阳性）",
+          "meaning": "作曲家"
+        },
+        {
+          "word": "Produzent",
+          "lemma": "der Produzent",
+          "pos": "名词（阳性）",
+          "meaning": "制作人"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "和"
+        },
+        {
+          "word": "Verleger",
+          "lemma": "der Verleger",
+          "pos": "名词（阳性）",
+          "meaning": "出版商"
+        },
+        {
+          "word": "hat",
+          "lemma": "haben",
+          "pos": "助动词",
+          "meaning": "有（构成完成时）"
+        },
+        {
+          "word": "er",
+          "lemma": "er",
+          "pos": "代词（第三人称单数）",
+          "meaning": "他"
+        },
+        {
+          "word": "die",
+          "lemma": "der",
+          "pos": "冠词（阴性·宾格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "deutsche",
+          "lemma": "deutsch",
+          "pos": "形容词",
+          "meaning": "德国的"
+        },
+        {
+          "word": "Unterhaltungsmusik",
+          "lemma": "die Unterhaltungsmusik",
+          "pos": "名词（阴性）",
+          "meaning": "娱乐音乐"
+        },
+        {
+          "word": "über",
+          "lemma": "über",
+          "pos": "介词（+宾格）",
+          "meaning": "超过"
+        },
+        {
+          "word": "Jahrzehnte",
+          "lemma": "das Jahrzehnt",
+          "pos": "名词（中性·复数）",
+          "meaning": "数十年"
+        },
+        {
+          "word": "geprägt",
+          "lemma": "prägen",
+          "pos": "动词（过去分词）",
+          "meaning": "塑造/影响"
+        },
+        {
+          "word": "wie",
+          "lemma": "wie",
+          "pos": "副词",
+          "meaning": "像...一样"
+        },
+        {
+          "word": "nur",
+          "lemma": "nur",
+          "pos": "副词",
+          "meaning": "仅仅"
+        },
+        {
+          "word": "wenige",
+          "lemma": "wenig",
+          "pos": "代词/形容词",
+          "meaning": "少数人"
+        },
+        {
+          "word": "schrieb",
+          "lemma": "schreiben",
+          "pos": "动词（过去式）",
+          "meaning": "写道"
+        },
+        {
+          "word": "Weimer",
+          "lemma": "Weimer",
+          "pos": "专有名词",
+          "meaning": "魏默尔（人名）"
+        },
+        {
+          "word": "auf",
+          "lemma": "auf",
+          "pos": "介词（+三格）",
+          "meaning": "在...上"
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "冠词（阴性·三格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Online-Plattform",
+          "lemma": "die Onlineplattform",
+          "pos": "名词（阴性）",
+          "meaning": "在线平台"
+        },
+        {
+          "word": "X",
+          "lemma": "X",
+          "pos": "专有名词",
+          "meaning": "X平台"
+        },
+        {
+          "word": "Söder",
+          "lemma": "Söder",
+          "pos": "专有名词",
+          "meaning": "索德尔（人名）"
+        },
+        {
+          "word": "würdigte",
+          "lemma": "würdigen",
+          "pos": "动词（过去式）",
+          "meaning": "评价/赞誉"
+        },
+        {
+          "word": "den",
+          "lemma": "der",
+          "pos": "冠词（阳性·宾格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Gestorbenen",
+          "lemma": "der Gestorbene",
+          "pos": "名词（阳性）",
+          "meaning": "逝者"
+        },
+        {
+          "word": "König",
+          "lemma": "der König",
+          "pos": "名词（阳性）",
+          "meaning": "国王"
+        },
+        {
+          "word": "des",
+          "lemma": "der",
+          "pos": "冠词（中性·二格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Schlagers",
+          "lemma": "der Schlager",
+          "pos": "名词（阳性）",
+          "meaning": "流行歌曲"
+        },
+        {
+          "word": "Mr",
+          "lemma": "Mr",
+          "pos": "名词",
+          "meaning": "先生"
+        }
+      ],
+      "reference_translation": "“作为作曲家、制作人和出版商，他几十年来对德国娱乐音乐的影响力是极少数人能比拟的，”魏默尔在在线平台X上写道。索德尔则赞誉这位逝者为“流行歌曲之王和先生”。",
+      "grammar_notes": {
+        "skeleton": "Er hat die Unterhaltungsmusik geprägt (主语 + 助动词 + 宾语 + 过去分词)",
+        "structure": [
+          {
+            "text": "Als Komponist, Produzent und Verleger",
+            "type": "介词短语",
+            "explanation": "作为状语置于句首，强调其多重身份。"
+          },
+          {
+            "text": "hat er die deutsche Unterhaltungsmusik über Jahrzehnte geprägt",
+            "type": "主句（完成时）",
+            "explanation": "动词 hat 位于第二位，过去分词 geprägt 置于句尾，构成框型结构。"
+          },
+          {
+            "text": "wie nur wenige",
+            "type": "比较状语",
+            "explanation": "用于比较，强调程度之深。"
+          },
+          {
+            "text": "schrieb Weimer auf der Online-Plattform X.",
+            "type": "插入语/主句",
+            "explanation": "引用来源，动词位于第二位。"
+          }
+        ],
+        "points": [
+          {
+            "title": "完成时框型结构",
+            "explanation": "助动词 haben 位于第二位，过去分词 geprägt 位于句尾，中间包裹了宾语和时间状语。"
+          },
+          {
+            "title": "名词化形容词",
+            "explanation": "den Gestorbenen 是形容词 Gestorben 词尾变化后作名词使用，指代“逝者”。"
+          },
+          {
+            "title": "二格定语",
+            "explanation": "des Schlagers 是名词 Schlager 的二格形式，表示所属关系，即“流行歌曲的国王”。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-07T00:03:58+08:00"
+      }
+    },
     {
       "id": "2026-12-06",
       "date": "2026-12-06",
