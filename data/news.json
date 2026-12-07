@@ -1,7 +1,204 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T00:03:30+08:00",
+  "updated_at": "2026-12-08T04:24:18+08:00",
   "items": [
+    {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:24:18+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Am Dienstag gibt es in Magdeburg mehrere Demonstrationen",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-anhalt-ministerpraesidenten-wahl-demos-100.html",
+      "published": "2026-12-07T13:27:57Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/07/mdrde-e2d86bb8-079d-4019-af4e-3031d3b40db2.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Am Dienstag soll im Bundes-Land Sachsen-Anhalt ein neuer Minister-Präsident gewählt werden.",
+        "Ulrich Siegmund ist ein Politiker von der Partei AfD. Er möchte Minister-Präsident werden. Denn die AfD hat bei der Landtags-Wahl die meisten Wähler-Stimmen bekommen.",
+        "Das bedeutet: Sehr viele Menschen wollen: Dass die Partei AfD in Sachsen-Anhalt viele Sachen bestimmt.",
+        "Jetzt müssen die Politiker im Landtag entscheiden: Wer Minister-Präsident wird. Das bedeutet: Sie müssen den neuen Minister-Präsidenten wählen.",
+        "Viele Menschen wollen gegen die Partei AfD demonstrieren",
+        "Viele Menschen wollen nicht: • Dass die Partei AfD die Regierungs-Partei im Bundes-Land Sachsen-Anhalt wird. • Und dass ein Politiker von der AfD der Minister-Präsident wird. Deshalb sind für Dienstag 5 Demos in der Stadt Magdeburg angemeldet.",
+        "Zu den Demos kommen vielleicht mehrere Tausend Menschen. • Einige Parteien • und Gewerkschaften haben gesagt: Die Menschen sollen gegen einen Minister-Präsidenten von der AfD demonstrieren.",
+        "Eine Demo beginnt um 8 Uhr",
+        "Eine Gruppe aus Magdeburg plant eine Demo. Die Gruppe heißt: Solidarisches Magdeburg. Die Demo beginnt am Dienstag um 8 Uhr. Die Menschen sollen sich auf dem Dom-Platz in Magdeburg treffen.",
+        "Auf dem Dom-Platz werden verschiedene Menschen eine Rede halten. Zum Beispiel: • Luisa Neubauer Sie macht sich für den Klima-Schutz stark. • Sebastian Krumbiegel Er ist Musiker.",
+        "Und auch Politiker von den Parteien: • SPD, • DIE GRÜNEN • und DIE LINKE wollen bei den Demos mit-machen.",
+        "Einige Straßen werden vielleicht gesperrt",
+        "Die Polizei denkt: Zu den Demos kommen wahrscheinlich sehr viele Menschen. Deshalb bekommt die Polizei viel Hilfe. Das bedeutet: Polizisten aus anderen Bundes-Ländern kommen nach Magdeburg.",
+        "Die Polizei sagt: Am Dienstag werden wahrscheinlich einige Straßen gesperrt. Dort dürfen dann: • keine Autos • und keine Busse fahren. Deshalb brauchen die Menschen vielleicht länger für ihre Wege. Zum Beispiel: Für den Weg zur Arbeit.",
+        "Zur Ministerpräsidentenwahl am 8. Dezember sind in Magdeburg und Halle mehrere Demonstrationen geplant. Auch in Bitterfeld gibt es Proteste. Wo die Polizei mit Verkehrsbehinderungen rechnet."
+      ],
+      "sentence": "Viele Menschen wollen nicht: • Dass die Partei AfD die Regierungs-Partei im Bundes-Land Sachsen-Anhalt wird. • Und dass ein Politiker von der AfD der Minister-Präsident wird.",
+      "sentence_meta": {
+        "paragraph_index": 5,
+        "word_count": 24,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Viele",
+          "lemma": "viel",
+          "pos": "形容词",
+          "meaning": "许多的"
+        },
+        {
+          "word": "Menschen",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性）",
+          "meaning": "人"
+        },
+        {
+          "word": "wollen",
+          "lemma": "wollen",
+          "pos": "情态动词",
+          "meaning": "想要"
+        },
+        {
+          "word": "nicht",
+          "lemma": "nicht",
+          "pos": "副词",
+          "meaning": "不"
+        },
+        {
+          "word": "Dass",
+          "lemma": "dass",
+          "pos": "连词（从属）",
+          "meaning": "引导从句"
+        },
+        {
+          "word": "die",
+          "lemma": "der/die/das",
+          "pos": "冠词（阴性·主格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Partei",
+          "lemma": "die Partei",
+          "pos": "名词（阴性）",
+          "meaning": "政党"
+        },
+        {
+          "word": "AfD",
+          "lemma": "die AfD",
+          "pos": "专有名词",
+          "meaning": "德国选择党"
+        },
+        {
+          "word": "Regierungs-Partei",
+          "lemma": "die Regierungspartei",
+          "pos": "名词（阴性）",
+          "meaning": "执政党"
+        },
+        {
+          "word": "im",
+          "lemma": "in + dem",
+          "pos": "介词（+三格）",
+          "meaning": "在……里"
+        },
+        {
+          "word": "Bundes-Land",
+          "lemma": "das Bundesland",
+          "pos": "名词（中性）",
+          "meaning": "联邦州"
+        },
+        {
+          "word": "Sachsen-Anhalt",
+          "lemma": "Sachsen-Anhalt",
+          "pos": "专有名词",
+          "meaning": "萨克森-安哈尔特州"
+        },
+        {
+          "word": "wird",
+          "lemma": "werden",
+          "pos": "动词",
+          "meaning": "成为"
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "和"
+        },
+        {
+          "word": "ein",
+          "lemma": "ein",
+          "pos": "冠词（阳性·主格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Politiker",
+          "lemma": "der Politiker",
+          "pos": "名词（阳性）",
+          "meaning": "政治家"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "来自"
+        },
+        {
+          "word": "der",
+          "lemma": "der/die/das",
+          "pos": "冠词（阴性·三格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Minister-Präsident",
+          "lemma": "der Ministerpräsident",
+          "pos": "名词（阳性）",
+          "meaning": "州长"
+        }
+      ],
+      "reference_translation": "许多人不想看到：AfD党成为萨克森-安哈尔特州的执政党，也不想看到来自AfD的政治家成为州长。",
+      "grammar_notes": {
+        "skeleton": "Viele Menschen wollen nicht (主语 + 情态动词 + 否定副词)",
+        "structure": [
+          {
+            "text": "Viele Menschen wollen nicht:",
+            "type": "主句",
+            "explanation": "句子的核心主句，wollen作为情态动词位于第二位。"
+          },
+          {
+            "text": "Dass die Partei AfD die Regierungs-Partei im Bundes-Land Sachsen-Anhalt wird.",
+            "type": "从句（宾语从句）",
+            "explanation": "由dass引导，动词wird位于从句句末。"
+          },
+          {
+            "text": "Und dass ein Politiker von der AfD der Minister-Präsident wird.",
+            "type": "从句（宾语从句）",
+            "explanation": "与前一个从句并列，同样由dass引导，动词位于句末。"
+          }
+        ],
+        "points": [
+          {
+            "title": "从句语序",
+            "explanation": "在dass引导的从句中，变位动词（wird）必须置于从句的最后一位。"
+          },
+          {
+            "title": "易读德语连字符",
+            "explanation": "Leichte Sprache中为了方便阅读，将长复合词用连字符连接（如Bundes-Land），标准德语中应写为Bundesland。"
+          },
+          {
+            "title": "情态动词wollen",
+            "explanation": "wollen表示主观意愿，此处搭配否定词nicht，表达对某事发生的排斥。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-08T04:27:33+08:00"
+      }
+    },
     {
       "id": "2026-12-07",
       "date": "2026-12-07",
