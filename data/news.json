@@ -1,7 +1,216 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T04:24:18+08:00",
+  "updated_at": "2026-12-09T03:13:33+08:00",
   "items": [
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "fetched_at": "2026-12-09T03:13:33+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: In Sachsen-Anhalt wird ein neuer Minister-Präsident gewählt",
+      "url": "https://www.mdr.de/barrierefreiheit/leichte-sprache/leichte-sprache-in-sachsen-anhalt-wird-ein-neuer-minister-praesident-gewaehlt-100.html",
+      "published": "2026-12-08T06:57:21Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/08/mdrde-d0c14226-9b58-4965-b70f-c98d427fdb60.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Am 8. Dezember 2026 treffen sich die Abgeordneten im Landtag von Sachsen-Anhalt zu einer Sitzung. Die Sitzung beginnt um 9:30 Uhr. Bei der Sitzung wollen die Abgeordneten: • einen neuen Minister-Präsidenten oder eine neue Minister-Präsidentin wählen.",
+        "Diese 3 Personen sind die Kandidaten bei der Wahl: • Ulrich Siegmund von der Partei AfD, • Eva von Angern von der Partei Die Linke, • und Tamara Zieschang von der Partei CDU.",
+        "Insgesamt gibt es 83 Abgeordnete im Landtag. Jeder Abgeordnete hat eine Stimme. Wenn die Abgeordneten ihre Stimmen abgeben: Dann heißt das in schwerer Sprache: Abstimmung. Damit ein Kandidat die Wahl gewinnt: Muss der Kandidat mehr als die Hälfte der Stimmen von den 83 Abgeordneten bekommen. Das bedeutet: Mindestens 42 Abgeordnete wollen: dass dieser Kandidat Minister-Präsident wird.",
+        "Die Partei AfD möchte: Dass ihr Kandidat Ulrich Siegmund gewinnt. Die AfD hat 39 Abgeordnete im Landtag. Diese Abgeordneten werden wahrscheinlich für Ulrich Siegmund stimmen. Aber das reicht noch nicht: Damit Ulrich Siegmund gewinnt. Ulrich Siegmund braucht also auch Stimmen von Abgeordneten aus anderen Parteien.",
+        "Vielleicht hat bei der Abstimmung kein Kandidat genug Stimmen. Dann muss es eine zweite Abstimmung geben. Auch bei der zweiten Abstimmung braucht ein Kandidat mindestens 42 Stimmen für einen Sieg.",
+        "Vielleicht gibt es auch bei der zweiten Abstimmung keinen Gewinner. Dann müssen die Abgeordneten entscheiden: Soll ein neuer Landtag gewählt werden?",
+        "Wenn die Abgeordneten keinen neuen Landtag wählen wollen, dann gibt es eine dritte Abstimmung über den Minister-Präsidenten. Bei dieser Abstimmung gelten andere Regeln: Der Kandidat mit den meisten Stimmen gewinnt die Wahl.",
+        "Auf unserer Internet-Seite gibt es einen Live-Ticker in Leichter Sprache. Dort können Sie während der Wahl immer wieder neue Informationen lesen.",
+        "Infos zur Wahl des Ministerpräsidenten in Sachsen-Anhalt gibt es hier in Leichter Sprache. Immer wenn etwas Wichtiges passiert, schreiben wir es hier.",
+        "Sachsen-Anhalt hat einen neuen Ministerpräsidenten: AfD-Politiker Ulrich Siegmund ist im zweiten Wahlgang mit 44 Stimmen gewählt worden. Er ist der erste AfD-Ministerpräsident Deutschlands."
+      ],
+      "sentence": "Diese 3 Personen sind die Kandidaten bei der Wahl: • Ulrich Siegmund von der Partei AfD, • Eva von Angern von der Partei Die Linke, • und Tamara Zieschang von der Partei CDU.",
+      "sentence_meta": {
+        "paragraph_index": 1,
+        "word_count": 30,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Diese",
+          "lemma": "dieser",
+          "pos": "指示代词",
+          "meaning": "这些"
+        },
+        {
+          "word": "3",
+          "lemma": "drei",
+          "pos": "数词",
+          "meaning": "三"
+        },
+        {
+          "word": "Personen",
+          "lemma": "die Person",
+          "pos": "名词（阴性·复数）",
+          "meaning": "人"
+        },
+        {
+          "word": "sind",
+          "lemma": "sein",
+          "pos": "动词（系动词）",
+          "meaning": "是"
+        },
+        {
+          "word": "die",
+          "lemma": "der/die/das",
+          "pos": "冠词（定冠词）",
+          "meaning": "这些（特指）"
+        },
+        {
+          "word": "Kandidaten",
+          "lemma": "der Kandidat",
+          "pos": "名词（阳性·复数）",
+          "meaning": "候选人"
+        },
+        {
+          "word": "bei",
+          "lemma": "bei",
+          "pos": "介词（+三格）",
+          "meaning": "在……时"
+        },
+        {
+          "word": "der",
+          "lemma": "der/die/das",
+          "pos": "冠词（阴性·三格）",
+          "meaning": "（选举）的"
+        },
+        {
+          "word": "Wahl",
+          "lemma": "die Wahl",
+          "pos": "名词（阴性）",
+          "meaning": "选举"
+        },
+        {
+          "word": "Ulrich",
+          "lemma": "Ulrich",
+          "pos": "专有名词",
+          "meaning": "乌尔里希（人名）"
+        },
+        {
+          "word": "Siegmund",
+          "lemma": "Siegmund",
+          "pos": "专有名词",
+          "meaning": "齐格蒙德（姓氏）"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "来自"
+        },
+        {
+          "word": "Partei",
+          "lemma": "die Partei",
+          "pos": "名词（阴性）",
+          "meaning": "党派"
+        },
+        {
+          "word": "AfD",
+          "lemma": "die AfD",
+          "pos": "专有名词（缩写）",
+          "meaning": "德国选择党"
+        },
+        {
+          "word": "Eva",
+          "lemma": "Eva",
+          "pos": "专有名词",
+          "meaning": "埃娃（人名）"
+        },
+        {
+          "word": "Angern",
+          "lemma": "Angern",
+          "pos": "专有名词",
+          "meaning": "安格恩（姓氏）"
+        },
+        {
+          "word": "Linke",
+          "lemma": "die Linke",
+          "pos": "专有名词",
+          "meaning": "左翼党"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "和"
+        },
+        {
+          "word": "Tamara",
+          "lemma": "Tamara",
+          "pos": "专有名词",
+          "meaning": "塔玛拉（人名）"
+        },
+        {
+          "word": "Zieschang",
+          "lemma": "Zieschang",
+          "pos": "专有名词",
+          "meaning": "齐尚（姓氏）"
+        },
+        {
+          "word": "CDU",
+          "lemma": "die CDU",
+          "pos": "专有名词（缩写）",
+          "meaning": "基民盟"
+        }
+      ],
+      "reference_translation": "这三个人是本次选举的候选人：来自德国选择党（AfD）的乌尔里希·齐格蒙德、来自左翼党的埃娃·冯·安格恩，以及来自基民盟（CDU）的塔玛拉·齐尚。",
+      "grammar_notes": {
+        "skeleton": "Diese Personen sind die Kandidaten (主语 + 系动词 + 表语)",
+        "structure": [
+          {
+            "text": "Diese 3 Personen sind die Kandidaten bei der Wahl:",
+            "type": "主句",
+            "explanation": "陈述句基本语序，动词 sind 位于第二位。"
+          },
+          {
+            "text": "Ulrich Siegmund von der Partei AfD,",
+            "type": "同位语",
+            "explanation": "列举候选人，由介词 von 引导所属党派。"
+          },
+          {
+            "text": "Eva von Angern von der Partei Die Linke,",
+            "type": "同位语",
+            "explanation": "列举第二位候选人。"
+          },
+          {
+            "text": "und Tamara Zieschang von der Partei CDU.",
+            "type": "同位语",
+            "explanation": "列举第三位候选人，由连词 und 连接。"
+          }
+        ],
+        "points": [
+          {
+            "title": "系动词 sein 的用法",
+            "explanation": "sein 在此处连接主语（Personen）与表语（Kandidaten），表示身份定义，要求表语使用第一格。"
+          },
+          {
+            "title": "介词 bei 的支配",
+            "explanation": "bei 属于三格介词，后接 der Wahl（阴性名词的第三格形式），表示在某事件或活动期间。"
+          },
+          {
+            "title": "同位语列举",
+            "explanation": "冒号后通过列举具体人名来解释说明前面的“3 Personen”，这是德语新闻中常见的结构。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-09T03:13:49+08:00"
+      }
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
