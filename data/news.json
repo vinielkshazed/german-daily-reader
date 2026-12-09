@@ -1,7 +1,196 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T03:13:33+08:00",
+  "updated_at": "2026-12-10T05:56:05+08:00",
   "items": [
+    {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "fetched_at": "2026-12-10T05:56:05+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: In Döllstädt gibt es einen besonderen Advents-Kalender",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-thueringen-doellstaedt-adventskalender-100.html",
+      "published": "2026-12-09T14:55:32Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/09/mdrde-2db71b13-10b3-4ef9-858d-e93ddde884e2.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Döllstädt ist ein Dorf im Landkreis Gotha. Der Landkreis Gotha ist im Bundes-Land Thüringen.",
+        "Seit 16 Jahren gibt es in Döllstädt einen besonderen Advents-Kalender. Er heißt: Lebendiger Advents-Kalender.",
+        "Bei vielen anderen Advents-Kalendern machen die Menschen jeden Tag 1 kleines Türchen auf. Das machen sie vom 1. Dezember bis zum 24. Dezember. Dann ist Weihnachten. Hinter dem Türchen finden sie oft: • Schokolade • oder ein kleines Geschenk.",
+        "Aber in Döllstädt gibt es einen anderen Advents-Kalender. Dort laden einige Familien jeden Tag Menschen aus dem Dorf ein. Das macht jeden Tag eine andere Familie. Die Menschen können zu den Familien nach Hause kommen. Jede Familie kann freiwillig mit-machen. Das bedeutet: Jede Familie entscheidet selbst: Ob sie mit-machen möchte.",
+        "Von Montag bis Freitag schmücken die Familien 1 Fenster von ihrem Haus. Zum Beispiel: • mit vielen Lichtern, • bunten Kugeln • und kleinen Weihnachts-Figuren. Die Menschen aus dem Dorf können sich die schönen Fenster dann ansehen.",
+        "Und an den Wochen-Enden öffnen die Familien ihre Höfe. Dann können die Menschen aus dem Dorf zu ihnen kommen. Dann machen sie sich gemeinsam einen gemütlichen Abend.",
+        "Den Menschen in Döllstädt sind große Veranstaltungen nicht wichtig. Ihnen sind andere Sachen wichtig: • Sie wollen Zeit mit-einander verbringen. • Sie wollen sich besser kennen-lernen. • Und sie wollen als Dorf gut zusammen-halten. Das bedeutet: Die Menschen in Döllstädt kümmern sich um-einander. So freuen sich die Menschen in Döllstädt gemeinsam auf Weihnachten.",
+        "Nach der Wende schlief das Dorfleben in Döllstädt im Landkreis Gotha ein. Inzwischen staunen Bewohner der Nachbardörfer über den neuen Zusammenhalt. Ein Grund dafür ist der lebendige Adventskalender."
+      ],
+      "sentence": "Ihnen sind andere Sachen wichtig: • Sie wollen Zeit mit-einander verbringen. • Sie wollen sich besser kennen-lernen. • Und sie wollen als Dorf gut zusammen-halten.",
+      "sentence_meta": {
+        "paragraph_index": 6,
+        "word_count": 22,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Ihnen",
+          "lemma": "sie",
+          "pos": "人称代词（复数·三格）",
+          "meaning": "对他们而言"
+        },
+        {
+          "word": "sind",
+          "lemma": "sein",
+          "pos": "动词（现在时）",
+          "meaning": "是"
+        },
+        {
+          "word": "andere",
+          "lemma": "ander",
+          "pos": "不定代词/形容词",
+          "meaning": "其他的"
+        },
+        {
+          "word": "Sachen",
+          "lemma": "die Sache",
+          "pos": "名词（阴性·复数一格）",
+          "meaning": "事情、东西"
+        },
+        {
+          "word": "wichtig",
+          "lemma": "wichtig",
+          "pos": "形容词（表语）",
+          "meaning": "重要的"
+        },
+        {
+          "word": "Sie",
+          "lemma": "sie",
+          "pos": "人称代词（复数·一格）",
+          "meaning": "他们"
+        },
+        {
+          "word": "wollen",
+          "lemma": "wollen",
+          "pos": "情态动词（现在时）",
+          "meaning": "想要"
+        },
+        {
+          "word": "Zeit",
+          "lemma": "die Zeit",
+          "pos": "名词（阴性·单数四格）",
+          "meaning": "时间"
+        },
+        {
+          "word": "mit-einander",
+          "lemma": "miteinander",
+          "pos": "副词",
+          "meaning": "相互、共同"
+        },
+        {
+          "word": "verbringen",
+          "lemma": "verbringen",
+          "pos": "动词（不定式）",
+          "meaning": "度过（时光）"
+        },
+        {
+          "word": "sich",
+          "lemma": "sich",
+          "pos": "反身代词（复数·四格）",
+          "meaning": "彼此、自己"
+        },
+        {
+          "word": "besser",
+          "lemma": "gut",
+          "pos": "副词（比较级）",
+          "meaning": "更好地"
+        },
+        {
+          "word": "kennen-lernen",
+          "lemma": "kennenlernen",
+          "pos": "可分动词（不定式）",
+          "meaning": "结识、了解"
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "并且、而且"
+        },
+        {
+          "word": "als",
+          "lemma": "als",
+          "pos": "介词/连词（表身份）",
+          "meaning": "作为"
+        },
+        {
+          "word": "Dorf",
+          "lemma": "das Dorf",
+          "pos": "名词（中性·单数一/四格）",
+          "meaning": "全村、村庄"
+        },
+        {
+          "word": "gut",
+          "lemma": "gut",
+          "pos": "副词",
+          "meaning": "很好地、紧密地"
+        },
+        {
+          "word": "zusammen-halten",
+          "lemma": "zusammenhalten",
+          "pos": "可分动词（不定式）",
+          "meaning": "团结一心"
+        }
+      ],
+      "reference_translation": "对他们来说，其他事情更重要：他们想要共度时光；他们想要更好地了解彼此；而且他们想要像一个村庄一样紧密团结。",
+      "grammar_notes": {
+        "skeleton": "Ihnen (三格宾语) sind (系动词) andere Sachen (主语) wichtig (表语) : Sie (主语) wollen (情态动词) verbringen / kennen-lernen / zusammen-halten (动词不定式)",
+        "structure": [
+          {
+            "text": "Ihnen sind andere Sachen wichtig:",
+            "type": "总起主句",
+            "explanation": "采用“jemandem (Dativ) ist etwas wichtig”的句型，人称代词三格 Ihnen 置于句首，动词 sind 在第二位，andere Sachen 为复数主语，wichtig 为形容词表语。"
+          },
+          {
+            "text": "• Sie wollen Zeit mit-einander verbringen.",
+            "type": "并列解释分句一",
+            "explanation": "冒号后的详细阐释分句。情态动词 wollen 位于第二位，实义动词不定式 verbringen 置于句末构成框形结构，Zeit 为宾语。"
+          },
+          {
+            "text": "• Sie wollen sich besser kennen-lernen.",
+            "type": "并列解释分句二",
+            "explanation": "主谓结构同上，反身代词 sich 与动词 kennenlernen 搭配表示“互相结识、互相了解”，besser 为修饰副词比较级。"
+          },
+          {
+            "text": "• Und sie wollen als Dorf gut zusammen-halten.",
+            "type": "并列解释分句三",
+            "explanation": "由并列连词 Und 引出第三个分句，als Dorf 为身份状语（作为整个村庄），zusammen-halten 为句末动词不定式。"
+          }
+        ],
+        "points": [
+          {
+            "title": "句型：jemandem (Dativ) ist etwas wichtig",
+            "explanation": "德语中表达“某事对某人很重要”常使用形容词搭配三格人称的形式，即“etwas (Nom.) ist jemandem (Dat.) wichtig”。句中主语是 andere Sachen（复数），因此系动词用 sind；Ihnen（他们）是三格代词，放在句首承上启下。"
+          },
+          {
+            "title": "情态动词构成的框型结构（Satzklammer）",
+            "explanation": "后三个分句均使用了情态动词 wollen。变位情态动词占第二位（Sie wollen ...），实义动词的原形（verbringen、kennen-lernen、zusammen-halten）置于句末，形成清晰的动词框。"
+          },
+          {
+            "title": "易读德语（Leichte Sprache）的书写特征",
+            "explanation": "在面向特殊人群或初学者的“易读德语”中，复合词与可分动词通常使用连字符连接（如 mit-einander、kennen-lernen、zusammen-halten），以便读者更轻松地识别词根构成，标准拼写应为 miteinander、kennenlernen 与 zusammenhalten。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-10T05:58:47+08:00"
+      }
+    },
     {
       "id": "2026-12-09",
       "date": "2026-12-09",
