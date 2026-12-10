@@ -1,7 +1,242 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T05:56:05+08:00",
+  "updated_at": "2026-12-11T07:40:59+08:00",
   "items": [
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "fetched_at": "2026-12-11T07:40:59+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: In Oberhof können Menschen wieder Ski fahren",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-thueringen-snowpark-oberhof-saisonstart-100.html",
+      "published": "2026-12-10T13:52:51Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/10/mdrde-314daef0-0bfa-4496-9f22-4bf7788d7de6.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Oberhof ist eine Stadt im Bundes-Land Thüringen. Dort gibt es ein großes Gebiet für Winter-Sport. Es heißt: Snowpark Oberhof. Dort können Menschen jetzt wieder: • Ski fahren • und Snowboard fahren. Dafür gibt es eine ungefähr 800 Meter lange Ski-Piste. Sie ist am Fallbachhang.",
+        "Ab Mittwoch können die Menschen dort auch Ski fahren, wenn es dunkel ist. Denn an der Ski-Piste stehen jetzt 24 neue Masten mit sehr hellen Lampen. Die Lampen beleuchten die ganze Ski-Piste.",
+        "Der Snowpark hat erstmal an 5 Tagen in der Woche auf. • Mittwoch bis Freitag: Von 15:30 Uhr bis 21:30 Uhr. • Und Samstag und Sonntag: Von 9:30 Uhr bis 16:30 Uhr. Ab dem 23. Dezember soll der Snowpark wieder jeden Tag auf sein.",
+        "Die Eintritts-Karten für den Snow-Park kosten in diesem Jahr mehr Geld als im Jahr 2025.",
+        "Der Snowpark Oberhof startet mit Kunstschnee in die Skisaison. Ab Mittwoch ist wieder Skifahren am Abend möglich."
+      ],
+      "sentence": "Der Snowpark hat erstmal an 5 Tagen in der Woche auf. • Mittwoch bis Freitag: Von 15:30 Uhr bis 21:30 Uhr. • Und Samstag und Sonntag: Von 9:30 Uhr bis 16:30 Uhr.",
+      "sentence_meta": {
+        "paragraph_index": 2,
+        "word_count": 34,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Der",
+          "lemma": "der",
+          "pos": "定冠词（阳性·单数·第一格）",
+          "meaning": "这（个）"
+        },
+        {
+          "word": "Snowpark",
+          "lemma": "der Snowpark",
+          "pos": "名词（阳性）",
+          "meaning": "单板/滑雪公园"
+        },
+        {
+          "word": "hat",
+          "lemma": "aufhaben",
+          "pos": "动词（现在时·第三人称单数）",
+          "meaning": "开门，营业"
+        },
+        {
+          "word": "erstmal",
+          "lemma": "erstmal",
+          "pos": "副词",
+          "meaning": "目前，首先，暂时"
+        },
+        {
+          "word": "an",
+          "lemma": "an",
+          "pos": "介词（+三格）",
+          "meaning": "在……（某天/期间）"
+        },
+        {
+          "word": "5",
+          "lemma": "fünf",
+          "pos": "基数词",
+          "meaning": "5（天）"
+        },
+        {
+          "word": "Tagen",
+          "lemma": "der Tag",
+          "pos": "名词（阳性·复数·第三格）",
+          "meaning": "天，日子"
+        },
+        {
+          "word": "in",
+          "lemma": "in",
+          "pos": "介词（+三格）",
+          "meaning": "在……之内"
+        },
+        {
+          "word": "Woche",
+          "lemma": "die Woche",
+          "pos": "名词（阴性）",
+          "meaning": "星期，周"
+        },
+        {
+          "word": "auf",
+          "lemma": "aufhaben",
+          "pos": "动词前缀 / 副词",
+          "meaning": "开着，营业（与hat构成aufhaben）"
+        },
+        {
+          "word": "Mittwoch",
+          "lemma": "der Mittwoch",
+          "pos": "名词（阳性）",
+          "meaning": "星期三"
+        },
+        {
+          "word": "bis",
+          "lemma": "bis",
+          "pos": "介词（+四格/不加冠词）",
+          "meaning": "至，到……为止"
+        },
+        {
+          "word": "Freitag",
+          "lemma": "der Freitag",
+          "pos": "名词（阳性）",
+          "meaning": "星期五"
+        },
+        {
+          "word": "Von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "从……起"
+        },
+        {
+          "word": "15",
+          "lemma": "15",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "30",
+          "lemma": "30",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "Uhr",
+          "lemma": "die Uhr",
+          "pos": "名词（阴性）",
+          "meaning": "点（钟）"
+        },
+        {
+          "word": "21",
+          "lemma": "21",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "并且，和"
+        },
+        {
+          "word": "Samstag",
+          "lemma": "der Samstag",
+          "pos": "名词（阳性）",
+          "meaning": "星期六"
+        },
+        {
+          "word": "Sonntag",
+          "lemma": "der Sonntag",
+          "pos": "名词（阳性）",
+          "meaning": "星期日"
+        },
+        {
+          "word": "9",
+          "lemma": "9",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "16",
+          "lemma": "16",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "15:30",
+          "lemma": "15:30",
+          "pos": "数词",
+          "meaning": "15点30分"
+        },
+        {
+          "word": "21:30",
+          "lemma": "21:30",
+          "pos": "数词",
+          "meaning": "21点30分"
+        },
+        {
+          "word": "9:30",
+          "lemma": "9:30",
+          "pos": "数词",
+          "meaning": "9点30分"
+        },
+        {
+          "word": "16:30",
+          "lemma": "16:30",
+          "pos": "数词",
+          "meaning": "16点30分"
+        }
+      ],
+      "reference_translation": "该滑雪公园目前每周开放5天。周三至周五：15:30至21:30；周六和周日：9:30至16:30。",
+      "grammar_notes": {
+        "skeleton": "Der Snowpark (主语) hat (谓语动词部分) ... auf (谓语动词前缀/核心谓语部分: aufhaben)",
+        "structure": [
+          {
+            "text": "Der Snowpark hat erstmal an 5 Tagen in der Woche auf.",
+            "type": "核心陈述句（主句）",
+            "explanation": "正常直陈式主句，动词 hat 占第二位，可分动词前缀/副词 auf 位于句末形成框型结构；中间插入时间状语 erstmal 及介词短语 an 5 Tagen in der Woche。"
+          },
+          {
+            "text": "• Mittwoch bis Freitag: Von 15:30 Uhr bis 21:30 Uhr.",
+            "type": "列举省略句（时间说明）",
+            "explanation": "简明易读体（Leichte Sprache）中常用的分点列表格式，省略了主谓成分，由时间跨度“Mittwoch bis Freitag”以及对应的时间段“Von ... bis ... Uhr”组成。"
+          },
+          {
+            "text": "• Und Samstag und Sonntag: Von 9:30 Uhr bis 16:30 Uhr.",
+            "type": "列举省略句（并列时间说明）",
+            "explanation": "由并列连词 Und 引出的补充列举项，结构与前一条一致，给出周末的营业开放时间段。"
+          }
+        ],
+        "points": [
+          {
+            "title": "口语与实用德语中的 aufhaben（开门/营业）",
+            "explanation": "动词短语 aufhaben（或 auf sein / geöffnet sein）在日常德语中非常常用，表示商店、场馆等“开门、营业”。在本句中 hat 位于第2位，auf 位于句末，构成了典型的动词框型结构（Klammerbildung）。"
+          },
+          {
+            "title": "介词 an 和 in 的时间用法与第三格（Dativ）",
+            "explanation": "在短语“an 5 Tagen in der Woche”中：介词 an 用于表示具体的天数或日期，后接复数第三格 Tagen；介词 in 用于表示在特定时间段内，后接单数阴性第三格 der Woche。"
+          },
+          {
+            "title": "时间段表达：von ... bis ... 与 bis",
+            "explanation": "表达时间起止时常用固定结构“von ... bis ...”（从……到……），如“Von 15:30 Uhr bis 21:30 Uhr”；而星期之间也常用“bis”直接连接（如“Mittwoch bis Freitag”），两者均表示时间的起止范围。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-11T07:41:48+08:00"
+      }
+    },
     {
       "id": "2026-12-10",
       "date": "2026-12-10",
