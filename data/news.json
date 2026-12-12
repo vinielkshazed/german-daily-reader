@@ -1,7 +1,201 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T08:02:20+08:00",
+  "updated_at": "2026-12-13T06:51:23+08:00",
   "items": [
+    {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "fetched_at": "2026-12-13T06:51:23+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Das Bundes-Land Sachsen-Anhalt muss sparen",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-anhalt-haushaltssperre-neuer-finanzminister-100.html",
+      "published": "2026-12-11T13:50:44Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/11/mdrde-4cd3f8ca-02fc-4198-b36d-176aae3d5e21.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Peter Kurth ist der neue Finanz-Minister von Sachsen-Anhalt. Er arbeitet in der neuen Landes-Regierung von der Partei AfD mit. Peter Kurth hat schon an seinem 2. Arbeits-Tag entschieden: Das Bundes-Land Sachsen-Anhalt muss sparen. Deshalb gibt es eine Haushalts-Sperre. Denn Peter Kurth denkt: Dem Bundes-Land Sachsen-Anhalt fehlt im Jahr 2026 viel Geld.",
+        "Was die Haushalts-Sperre bedeutet",
+        "Sachsen-Anhalt darf nur noch Geld ausgeben: • Wenn in einem Gesetz steht: Das Land muss etwas bezahlen. • Oder wenn das Land wegen anderer Regeln etwas bezahlen muss.",
+        "Das bedeutet zum Beispiel: In einem Gesetz steht: Das Land muss bestimmte Hilfen für Menschen mit Behinderung bezahlen. Dann darf das Land dafür Geld ausgeben.",
+        "Sachsen-Anhalt gibt auch Geld: • an Vereine • und an Gruppen, die anderen Menschen helfen. Aber es ist in keinem Gesetz aufgeschrieben: Das Land muss diesen Gruppen Geld geben. Deshalb bekommen einige: • Vereine • und Gruppen vielleicht kein Geld mehr vom Bundes-Land. Außerdem darf das Bundes-Land auch keine neuen Mitarbeiter mehr einstellen.",
+        "Die von Sachsen-Anhalts neuem Finanzminister Peter Kurth verhängte Haushaltssperre sorgt bei den Oppositionsparteien für heftige Kritik. Sie warnen unter anderem vor einem sich verschärfenden Lehrermangel."
+      ],
+      "sentence": "Sachsen-Anhalt darf nur noch Geld ausgeben: • Wenn in einem Gesetz steht: Das Land muss etwas bezahlen. • Oder wenn das Land wegen anderer Regeln etwas bezahlen muss.",
+      "sentence_meta": {
+        "paragraph_index": 2,
+        "word_count": 26,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Sachsen-Anhalt",
+          "lemma": "das Sachsen-Anhalt",
+          "pos": "专有名词",
+          "meaning": "萨克森-安哈尔特州"
+        },
+        {
+          "word": "darf",
+          "lemma": "dürfen",
+          "pos": "情态动词",
+          "meaning": "被允许，可以"
+        },
+        {
+          "word": "nur",
+          "lemma": "nur",
+          "pos": "副词",
+          "meaning": "仅仅，只"
+        },
+        {
+          "word": "noch",
+          "lemma": "noch",
+          "pos": "副词",
+          "meaning": "还，仍然"
+        },
+        {
+          "word": "Geld",
+          "lemma": "das Geld",
+          "pos": "名词（中性）",
+          "meaning": "钱，资金"
+        },
+        {
+          "word": "ausgeben",
+          "lemma": "ausgeben",
+          "pos": "动词（可分）",
+          "meaning": "支出，花费"
+        },
+        {
+          "word": "Wenn",
+          "lemma": "wenn",
+          "pos": "连词（从属）",
+          "meaning": "如果，当……时"
+        },
+        {
+          "word": "in",
+          "lemma": "in",
+          "pos": "介词（+三格）",
+          "meaning": "在……里面"
+        },
+        {
+          "word": "einem",
+          "lemma": "ein",
+          "pos": "冠词（不定冠词·阳性·三格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Gesetz",
+          "lemma": "das Gesetz",
+          "pos": "名词（中性）",
+          "meaning": "法律"
+        },
+        {
+          "word": "steht",
+          "lemma": "stehen",
+          "pos": "动词",
+          "meaning": "写着，位于"
+        },
+        {
+          "word": "Das",
+          "lemma": "das",
+          "pos": "冠词（定冠词·中性·主格）",
+          "meaning": "这（指代州）"
+        },
+        {
+          "word": "Land",
+          "lemma": "das Land",
+          "pos": "名词（中性）",
+          "meaning": "州，国家"
+        },
+        {
+          "word": "muss",
+          "lemma": "müssen",
+          "pos": "情态动词",
+          "meaning": "必须"
+        },
+        {
+          "word": "etwas",
+          "lemma": "etwas",
+          "pos": "代词",
+          "meaning": "某物，一些东西"
+        },
+        {
+          "word": "bezahlen",
+          "lemma": "bezahlen",
+          "pos": "动词",
+          "meaning": "支付"
+        },
+        {
+          "word": "Oder",
+          "lemma": "oder",
+          "pos": "连词（并列）",
+          "meaning": "或者"
+        },
+        {
+          "word": "wegen",
+          "lemma": "wegen",
+          "pos": "介词（+二格）",
+          "meaning": "因为"
+        },
+        {
+          "word": "anderer",
+          "lemma": "ander",
+          "pos": "形容词",
+          "meaning": "其他的"
+        },
+        {
+          "word": "Regeln",
+          "lemma": "die Regel",
+          "pos": "名词（阴性·复数）",
+          "meaning": "规则"
+        }
+      ],
+      "reference_translation": "萨克森-安哈尔特州现在只被允许在以下情况下支出资金：如果法律规定该州必须支付某项费用，或者如果该州因其他规则必须支付某项费用。",
+      "grammar_notes": {
+        "skeleton": "Sachsen-Anhalt (主语) darf (变位动词) Geld ausgeben (核心动词短语)",
+        "structure": [
+          {
+            "text": "Sachsen-Anhalt darf nur noch Geld ausgeben:",
+            "type": "主句",
+            "explanation": "陈述句结构，情态动词 darf 位于第二位，动词原形 ausgeben 置于句末。"
+          },
+          {
+            "text": "Wenn in einem Gesetz steht: Das Land muss etwas bezahlen.",
+            "type": "从属从句",
+            "explanation": "由 wenn 引导的条件从句，动词 steht 位于从句末尾。"
+          },
+          {
+            "text": "Oder wenn das Land wegen anderer Regeln etwas bezahlen muss.",
+            "type": "从属从句",
+            "explanation": "并列的条件从句，动词 muss 位于从句末尾。"
+          }
+        ],
+        "points": [
+          {
+            "title": "情态动词与动词框",
+            "explanation": "darf...ausgeben 构成框型结构，情态动词在第二位，实义动词原形在句末。"
+          },
+          {
+            "title": "从句语序",
+            "explanation": "wenn 引导的从句中，变位动词必须位于从句末尾（steht, muss）。"
+          },
+          {
+            "title": "介词支配",
+            "explanation": "wegen 后面通常接第二格名词（anderer Regeln），这是德语书面语的重要特征。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-13T06:51:36+08:00"
+      }
+    },
     {
       "id": "2026-12-12",
       "date": "2026-12-12",
