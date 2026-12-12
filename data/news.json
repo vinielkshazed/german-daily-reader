@@ -1,7 +1,190 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T07:40:59+08:00",
+  "updated_at": "2026-12-12T08:02:20+08:00",
   "items": [
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "fetched_at": "2026-12-12T08:02:20+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Bei den S-Bahnen in Mittel-Deutschland gibt es einige Änderungen",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-mitteldeutschland-s-bahn-netz-waechst-100.html",
+      "published": "2026-12-11T13:50:48Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/11/mdrde-191dfc40-568f-4aad-9e64-f90bef9cf947.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "S-Bahnen sind Züge. Sie fahren in großen Städten. Und sie fahren von den großen Städten in andere Orte in der Nähe.",
+        "Ab Sonntag gibt es einen neuen Fahrplan bei der Deutschen Bahn. Und auch bei den S-Bahnen gibt es Änderungen. Zum Beispiel: • bei den S-Bahnen, die in Leipzig fahren • oder bei den S-Bahnen, die in andere Orte in der Nähe von Leipzig fahren. Denn dort fahren jetzt 3 S-Bahn-Linien von der Länderbahn.",
+        "Die Länderbahn ist der Name von einer Firma. Der Firma gehören viele Züge. Ab Sonntag fahren 36 neue Züge von der Länderbahn. Die Züge fahren in Leipzig. Und sie fahren auch in andere Orte in der Nähe von Leipzig.",
+        "In den neuen Zügen gibt es mehr Platz für: • Fahrräder, • Kinder-Wagen • oder Rollstühle.",
+        "Das ändert sich im Bundes-Land Sachsen",
+        "In Zukunft sollen auch S-Bahnen in diese Städte fahren: • Meerane, • Glauchau • und Plauen.",
+        "Aber auf den Bahn-Strecken wird noch gebaut. Deshalb können die S-Bahnen erst später in diese Städte fahren.",
+        "Das ändert sich im Bundes-Land Sachsen-Anhalt",
+        "In den Zügen zwischen den Städten: • Halle • und Leipzig gibt es mehr Sitz-Plätze.",
+        "Auch von diesen Städten fahren Züge nach Leipzig: • Naumburg, • Weißenfels • und Bad Dürrenberg. Die Züge fahren bis zum Bahnhof Leipzig-Stötteritz. Sie fahren jede Stunde 1 Mal. Und die Menschen müssen nicht umsteigen.",
+        "Aber in Halle fahren auf manchen Bahn-Strecken weniger S-Bahnen. Das soll für eine bestimmte Zeit so sein.",
+        "Das ändert sich im Bundes-Land Thüringen",
+        "Auch die Menschen in den Städten: • Altenburg • und Gößnitz können mit den neuen Zügen fahren.",
+        "Außerdem will die Landes-Regierung von Thüringen: Auch in anderen Städten sollen S-Bahnen fahren. Zum Beispiel in den Städten: • Gera • und Jena. Aber dafür müssen noch mehr Bahn-Strecken gebaut werden. Und dafür fehlt das Geld.",
+        "Rund um Leipzig übernimmt die Länderbahn mehrere S-Bahn-Linien und bringt neue Züge. Weitere Städte sollen folgen. In Thüringen scheitert ein ähnlicher Ausbau am Geld."
+      ],
+      "sentence": "Zum Beispiel: • bei den S-Bahnen, die in Leipzig fahren • oder bei den S-Bahnen, die in andere Orte in der Nähe von Leipzig fahren.",
+      "sentence_meta": {
+        "paragraph_index": 1,
+        "word_count": 23,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Zum",
+          "lemma": "zu + dem",
+          "pos": "介词与冠词缩合（+三格）",
+          "meaning": "在……/向……（固定搭配）"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性）",
+          "meaning": "例子（zum Beispiel：例如）"
+        },
+        {
+          "word": "bei",
+          "lemma": "bei",
+          "pos": "介词（+三格）",
+          "meaning": "在……方面/对于"
+        },
+        {
+          "word": "den",
+          "lemma": "der",
+          "pos": "定冠词（复数·三格）",
+          "meaning": "这些（定冠词）"
+        },
+        {
+          "word": "S-Bahnen",
+          "lemma": "die S-Bahn",
+          "pos": "名词（阴性·复数）",
+          "meaning": "城市快铁（列车）"
+        },
+        {
+          "word": "die",
+          "lemma": "der/die/das",
+          "pos": "关系代词（复数·主格）",
+          "meaning": "它们（引导定语从句）"
+        },
+        {
+          "word": "in",
+          "lemma": "in",
+          "pos": "介词（静三动四·此处支配三格/四格）",
+          "meaning": "在……里/到……"
+        },
+        {
+          "word": "Leipzig",
+          "lemma": "Leipzig",
+          "pos": "专有名词（地名）",
+          "meaning": "莱比锡（德国城市）"
+        },
+        {
+          "word": "fahren",
+          "lemma": "fahren",
+          "pos": "动词（现在时·复数）",
+          "meaning": "行驶/运行"
+        },
+        {
+          "word": "oder",
+          "lemma": "oder",
+          "pos": "连词（并列）",
+          "meaning": "或者"
+        },
+        {
+          "word": "andere",
+          "lemma": "ander",
+          "pos": "不定代词/形容词（复数·四格）",
+          "meaning": "其他的"
+        },
+        {
+          "word": "Orte",
+          "lemma": "der Ort",
+          "pos": "名词（阳性·复数）",
+          "meaning": "地方/城镇"
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "定冠词（阴性·三格）",
+          "meaning": "这（定冠词）"
+        },
+        {
+          "word": "Nähe",
+          "lemma": "die Nähe",
+          "pos": "名词（阴性）",
+          "meaning": "附近（in der Nähe：在附近）"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "在……的/属于"
+        }
+      ],
+      "reference_translation": "例如：在莱比锡市内行驶的城市快铁，或者开往莱比锡附近其他地方的城市快铁。",
+      "grammar_notes": {
+        "skeleton": "[Es gibt Änderungen] (承接上文省略的主干：有变动) + bei den S-Bahnen … oder bei den S-Bahnen … (介词补足语/状语)",
+        "structure": [
+          {
+            "text": "Zum Beispiel:",
+            "type": "固定短语 / 插入语",
+            "explanation": "固定搭配 zum Beispiel（缩写为 z. B.），意为“例如”，引出下文具体的举例说明。"
+          },
+          {
+            "text": "• bei den S-Bahnen,",
+            "type": "介词短语",
+            "explanation": "介词 bei 支配第三格，后接复数定冠词 den 和名词 S-Bahnen。承接前句的 gibt es Änderungen bei..."
+          },
+          {
+            "text": "die in Leipzig fahren",
+            "type": "关系定语从句",
+            "explanation": "先行词为 die S-Bahnen（复数），关系代词 die 在从句中作主格主语，变位动词 fahren 置于从句末尾。"
+          },
+          {
+            "text": "• oder bei den S-Bahnen,",
+            "type": "并列介词短语",
+            "explanation": "并列连词 oder 连接平行的第二个 bei-介词短语，结构与第一部分完全对称。"
+          },
+          {
+            "text": "die in andere Orte in der Nähe von Leipzig fahren.",
+            "type": "关系定语从句",
+            "explanation": "先行词同样是 die S-Bahnen，die 作主格主语，动词 fahren 置于从句末尾；句中 in andere Orte 表示方向（支配第四格），in der Nähe von Leipzig 作后置定语修饰 Orte。"
+          }
+        ],
+        "points": [
+          {
+            "title": "省略句与易读德语排版特征",
+            "explanation": "本句是典型的承接上文的省略句，省略了主句谓语结构「[gibt es Änderungen]」。在易读德语（Leichte Sprache）中，为了降低阅读难度，常使用冒号加列点（Bullet Points）的方式呈现较长的并列举例成分。"
+          },
+          {
+            "title": "关系定语从句（Relativsatz）与尾语序",
+            "explanation": "两个分支各自包含一个由关系代词 die 引导的定语从句，用于修饰复数名词 die S-Bahnen。从句遵循德语从句语序规则，变位动词 fahren 均置于句末。"
+          },
+          {
+            "title": "双介词 in 的静三动四用法对比",
+            "explanation": "在第一个从句中，「in Leipzig fahren」表示在某地范围内运行，属“静”，支配第三格（由于 Leipzig 是无冠词中性地名，形态无变化）；在第二个从句中，「in andere Orte fahren」表示去往/开往某地，属“动”，支配第四格（复数强变化词尾 -e）。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-12T08:02:59+08:00"
+      }
+    },
     {
       "id": "2026-12-11",
       "date": "2026-12-11",
