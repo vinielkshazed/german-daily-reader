@@ -1,7 +1,196 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T06:51:23+08:00",
+  "updated_at": "2026-12-14T06:27:42+08:00",
   "items": [
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "fetched_at": "2026-12-14T06:27:42+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Den Wäldern in Sachsen geht es etwas besser",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-baeumen-geht-es-besser-100.html",
+      "published": "2026-12-11T13:50:37Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/11/mdrde-84b2ed5d-54dd-4f27-bc5d-023ca03ad734.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Viele Bäume in den Wäldern im Bundes-Land Sachsen sind krank. Deshalb untersuchen Fach-Leute die Bäume regel-mäßig. Dann schreiben sie einen Bericht.",
+        "In dem neuen Bericht steht: Den Wäldern in Sachsen geht es etwas besser. Viele Bäume haben wieder: • mehr Blätter • oder Nadeln. Und auch der Borken-Käfer hat weniger Bäume kaputt gemacht.",
+        "Der Borken-Käfer lebt unter der Rinde von Bäumen. Durch den Käfer können die Bäume sterben.",
+        "Georg-Ludwig von Breitenbuch ist der Umwelt-Minister von Sachsen. Er freut sich über die guten Nachrichten.",
+        "Aber viele Bäume sind immer noch krank",
+        "Ungefähr jeder 3. Baum hat Schäden, die Fach-Leute sehen können. Das bedeutet: Die Bäume sind kaputt. Zum Beispiel: In einem kleinen Wald stehen 900 Bäume. Dann haben 300 Bäume Schäden.",
+        "Und manchen Baum-Arten geht es besonders schlecht. Zum Beispiel • Buchen haben mehr Schäden als vor 1 Jahr. • Und den Eichen geht es schlechter: als den Fichten und den Kiefern.",
+        "Jahrelang ging es mit dem Wald in Sachsen bergab. Vor allem Trockenheit und der Borkenkäfer setzten den Bäumen zu. Doch jetzt gibt es erste Zeichen der Erholung."
+      ],
+      "sentence": "Zum Beispiel • Buchen haben mehr Schäden als vor 1 Jahr. • Und den Eichen geht es schlechter: als den Fichten und den Kiefern.",
+      "sentence_meta": {
+        "paragraph_index": 6,
+        "word_count": 22,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Zum",
+          "lemma": "zu + dem",
+          "pos": "介词与冠词缩合（+三格）",
+          "meaning": "例如（短语开头）"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性·单数）",
+          "meaning": "例子"
+        },
+        {
+          "word": "Buchen",
+          "lemma": "die Buche",
+          "pos": "名词（阴性·复数主格）",
+          "meaning": "山毛榉"
+        },
+        {
+          "word": "haben",
+          "lemma": "haben",
+          "pos": "及物动词（现在时·复数第三人称）",
+          "meaning": "有，遭受"
+        },
+        {
+          "word": "mehr",
+          "lemma": "viel",
+          "pos": "形容词/不定代词（比较级）",
+          "meaning": "更多的"
+        },
+        {
+          "word": "Schäden",
+          "lemma": "der Schaden",
+          "pos": "名词（阳性·复数四格）",
+          "meaning": "损害，损伤"
+        },
+        {
+          "word": "als",
+          "lemma": "als",
+          "pos": "连词（比较）",
+          "meaning": "比，相较于"
+        },
+        {
+          "word": "vor",
+          "lemma": "vor",
+          "pos": "介词（+三格）",
+          "meaning": "在……之前"
+        },
+        {
+          "word": "1",
+          "lemma": "ein",
+          "pos": "数词",
+          "meaning": "一"
+        },
+        {
+          "word": "Jahr",
+          "lemma": "das Jahr",
+          "pos": "名词（中性·单数三格）",
+          "meaning": "年"
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "而且，并且"
+        },
+        {
+          "word": "den",
+          "lemma": "der / die / das",
+          "pos": "定冠词（复数三格）",
+          "meaning": "定冠词（复数三格）"
+        },
+        {
+          "word": "Eichen",
+          "lemma": "die Eiche",
+          "pos": "名词（阴性·复数三格）",
+          "meaning": "橡树"
+        },
+        {
+          "word": "geht",
+          "lemma": "gehen",
+          "pos": "不及物动词（无人称搭配·单数第三人称）",
+          "meaning": "处于（某种状况）"
+        },
+        {
+          "word": "es",
+          "lemma": "es",
+          "pos": "代词（形式主语）",
+          "meaning": "形式主语（不译）"
+        },
+        {
+          "word": "schlechter",
+          "lemma": "schlecht",
+          "pos": "副词（比较级）",
+          "meaning": "更糟，更差"
+        },
+        {
+          "word": "Fichten",
+          "lemma": "die Fichte",
+          "pos": "名词（阴性·复数三格）",
+          "meaning": "云杉"
+        },
+        {
+          "word": "Kiefern",
+          "lemma": "die Kiefer",
+          "pos": "名词（阴性·复数三格）",
+          "meaning": "松树"
+        }
+      ],
+      "reference_translation": "例如：山毛榉的受损情况比一年前更严重；橡树的状况也比云杉和松树更差。",
+      "grammar_notes": {
+        "skeleton": "Buchen (主语) haben (谓语动词) Schäden (宾语) / es (形式主语) geht (谓语动词) den Eichen (与格对象) schlechter (状况状语)",
+        "structure": [
+          {
+            "text": "Zum Beispiel",
+            "type": "固定介词短语 / 插入语",
+            "explanation": "常用固定表达，意为“例如”，引出下文的具体事例。"
+          },
+          {
+            "text": "• Buchen haben mehr Schäden als vor 1 Jahr.",
+            "type": "独立主句（并列分句一）",
+            "explanation": "主句正常语序：Buchen是主语，haben是变位动词居第二位，mehr Schäden是四格宾语，als vor 1 Jahr是由比较连词als引出的时间状语比较成分。"
+          },
+          {
+            "text": "• Und den Eichen geht es schlechter:",
+            "type": "独立主句（并列分句二）",
+            "explanation": "Und为并列连词不占位。采用固定无人称句型“jemandem (Dativ) geht es + 副词”，den Eichen为复数三格提前到句首承接上文，变位动词geht占第二位，形式主语es紧跟其后，schlechter为比较级状况状语。"
+          },
+          {
+            "text": "als den Fichten und den Kiefern.",
+            "type": "比较成分（状语补充）",
+            "explanation": "由als引出的比较成分。由于前面被比较的对象“den Eichen”为三格，为了格位一致，被比较的名词“den Fichten”与“den Kiefern”同样使用复数三格（名词词尾加-n）。"
+          }
+        ],
+        "points": [
+          {
+            "title": "无人称表达：es geht + 某人(Dativ) + 状态词",
+            "explanation": "句中“den Eichen geht es schlechter”属于德语经典固定句式“es geht + Dativ + gut/schlecht...”（某人/某事物状况如何）。这里形式主语es通常不能省略，承受状态的对象必须用第三格（Dativ）。本句中复数第三格提前到了第一位充当首位成分（den Eichen）。"
+          },
+          {
+            "title": "比较级结构：als 的格位一致性",
+            "explanation": "当使用形容词或副词的比较级（如 mehr, schlechter）并通过连词 als 引出比较对象时，als 后面的成分需要与前面对应的成分保持相同的语法功能和格位。在分句二中，前项为三格的“den Eichen”，因此 als 后的“den Fichten und den Kiefern”也必须使用定冠词 den + 复数三格名词词尾 -n。"
+          },
+          {
+            "title": "时间介词 vor 的格位要求",
+            "explanation": "短语“vor 1 Jahr”（vor einem Jahr）中，vor 表示时间概念“在……之前”，严格支配第三格（Dativ）。Jahr 是中性名词，其单数第三格为 einem Jahr。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-14T06:28:09+08:00"
+      }
+    },
     {
       "id": "2026-12-13",
       "date": "2026-12-13",
