@@ -1,7 +1,221 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T06:27:42+08:00",
+  "updated_at": "2026-12-15T11:00:20+08:00",
   "items": [
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:00:20+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Im Bundes-Land Thüringen gibt es jetzt neue Zug-Verbindungen",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-thueringen-fahrplan-wechsel-deutsche-bahn-100.html",
+      "published": "2026-12-14T13:15:49Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/14/mdrde-d303dede-55ad-4163-8a46-dae27f616082.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Seit Sonntag fahren viele Züge zu anderen Zeiten. Denn am 13. Dezember gab es eine Fahrplan- Änderung bei der Deutschen Bahn.",
+        "Für die Menschen im Bundes-Land Thüringen bedeutet das zum Beispiel: Sie können jetzt mit dem Zug leichter in andere Städte fahren.",
+        "Jetzt fährt morgens wieder 1 ICE von der Stadt Jena nach Berlin. Abends fährt 1 ICE von Berlin zurück nach Jena. Die Menschen müssen nicht mehr umsteigen.",
+        "Mit dem ICE von Erfurt nach Paris",
+        "Paris ist die Hauptstadt von dem Land Frankreich. Zwischen Berlin und Paris fährt wieder 1 ICE. Der Zug hält auch in der Stadt Erfurt.",
+        "Bis Februar im Jahr 2027 fährt erstmal jeden Tag 1 ICE von Berlin nach Paris. Und jeden Tag fährt 1 ICE von Paris nach Berlin zurück.",
+        "Danach wird wieder an der Bahn-Strecke gebaut. Deshalb fährt dieser ICE mehrere Monate lang nicht.",
+        "Mit dem Zug von Erfurt nach Wien",
+        "Wien ist die Hauptstadt vom Land Österreich. Ab dem 28. Dezember fahren jeden Tag wieder 2 Züge von Erfurt nach Wien. Die Menschen müssen nicht umsteigen.",
+        "Auch bei den S-Bahnen gibt es etwas Neues",
+        "S-Bahnen sind Züge. Sie fahren in großen Städten. Und sie fahren von den großen Städten in andere Orte in der Nähe.",
+        "Schon jetzt fahren S-Bahnen: • von der Stadt Halle • nach Leipzig • und dann ins Bundes-Land Thüringen.",
+        "Halle ist eine Stadt im Bundes-Land Sachsen-Anhalt. Leipzig ist eine große Stadt im Bundes-Land Sachsen.",
+        "Bald fahren einige von den S-Bahnen noch weiter. Sie fahren dann auch in die Städte: • Plauen • Glauchau. Die Städte sind auch in Sachsen.",
+        "Denn ab Sonntag fahren 36 neue Züge von der Länderbahn. Die Züge fahren in Leipzig. Und sie fahren auch in andere Orte in der Nähe von Leipzig.",
+        "Mit dem Fahrplanwechsel am Sonntag gibt es für Bahnreisende in Thüringen neue Direktverbindungen, zusätzliche Züge und bessere Umsteigemöglichkeiten. Doch ein Ärgernis bleibt bestehen."
+      ],
+      "sentence": "Für die Menschen im Bundes-Land Thüringen bedeutet das zum Beispiel: Sie können jetzt mit dem Zug leichter in andere Städte fahren.",
+      "sentence_meta": {
+        "paragraph_index": 1,
+        "word_count": 21,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Für",
+          "lemma": "für",
+          "pos": "介词（+四格）",
+          "meaning": "对……来说；为了"
+        },
+        {
+          "word": "die",
+          "lemma": "der",
+          "pos": "定冠词（复数·四格）",
+          "meaning": "这些（复数）"
+        },
+        {
+          "word": "Menschen",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性·弱变化复数）",
+          "meaning": "人们"
+        },
+        {
+          "word": "im",
+          "lemma": "in + dem",
+          "pos": "介词缩合（介词+定冠词中性三格）",
+          "meaning": "在……中"
+        },
+        {
+          "word": "Bundes-Land",
+          "lemma": "das Bundesland",
+          "pos": "名词（中性）",
+          "meaning": "联邦州"
+        },
+        {
+          "word": "Thüringen",
+          "lemma": "Thüringen",
+          "pos": "专有名词（中性）",
+          "meaning": "图林根州"
+        },
+        {
+          "word": "bedeutet",
+          "lemma": "bedeuten",
+          "pos": "动词（现在时第三人称单数）",
+          "meaning": "意味着"
+        },
+        {
+          "word": "das",
+          "lemma": "das",
+          "pos": "指示代词（中性·单数主格）",
+          "meaning": "这，这件事情"
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词缩合（介词+定冠词中性三格）",
+          "meaning": "作为，达到"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性）",
+          "meaning": "例子"
+        },
+        {
+          "word": "Sie",
+          "lemma": "sie",
+          "pos": "人称代词（复数·第三人称主格）",
+          "meaning": "他们"
+        },
+        {
+          "word": "können",
+          "lemma": "können",
+          "pos": "情态动词（现在时复数）",
+          "meaning": "能够，可以"
+        },
+        {
+          "word": "jetzt",
+          "lemma": "jetzt",
+          "pos": "副词",
+          "meaning": "现在"
+        },
+        {
+          "word": "mit",
+          "lemma": "mit",
+          "pos": "介词（+三格）",
+          "meaning": "乘坐，用"
+        },
+        {
+          "word": "dem",
+          "lemma": "der",
+          "pos": "定冠词（阳性·三格）",
+          "meaning": "这（阳性三格）"
+        },
+        {
+          "word": "Zug",
+          "lemma": "der Zug",
+          "pos": "名词（阳性）",
+          "meaning": "火车"
+        },
+        {
+          "word": "leichter",
+          "lemma": "leicht",
+          "pos": "副词（比较级）",
+          "meaning": "更容易地"
+        },
+        {
+          "word": "in",
+          "lemma": "in",
+          "pos": "介词（静三动四·+四格）",
+          "meaning": "到……里面"
+        },
+        {
+          "word": "andere",
+          "lemma": "ander",
+          "pos": "形容词（复数·四格零冠词词尾）",
+          "meaning": "其他的"
+        },
+        {
+          "word": "Städte",
+          "lemma": "die Stadt",
+          "pos": "名词（阴性·复数）",
+          "meaning": "城市"
+        },
+        {
+          "word": "fahren",
+          "lemma": "fahren",
+          "pos": "动词（不定式）",
+          "meaning": "乘车前往，行驶"
+        }
+      ],
+      "reference_translation": "对图林根联邦州的人们来说，这例如意味着：他们现在坐火车去其他城市更加容易了。",
+      "grammar_notes": {
+        "skeleton": "das (主语) bedeutet (谓语动词) ... / Sie (主语) können (情态动词) ... fahren (动词不定式)",
+        "structure": [
+          {
+            "text": "Für die Menschen im Bundes-Land Thüringen",
+            "type": "介词短语（状语）",
+            "explanation": "für支配四格Menschen，后接介词短语im Bundes-Land Thüringen作后置定语，表示“对图林根州的人们来说”，占句首第一位。"
+          },
+          {
+            "text": "bedeutet das zum Beispiel:",
+            "type": "主句核心",
+            "explanation": "动词bedeutet置于第二位（倒装语序），das为主格主语，zum Beispiel为固定搭配构成的插入状语（例如）。"
+          },
+          {
+            "text": "Sie können jetzt mit dem Zug leichter in andere Städte fahren.",
+            "type": "独立并列分句（冒号后解释说明）",
+            "explanation": "主格主语Sie位于第一位，情态动词können占据第二位，动词不定式fahren置于句末构成框架结构。中间依次为时间状语（jetzt）、方式状语（mit dem Zug）、状语/比较级（leichter）和方向状语（in andere Städte）。"
+          }
+        ],
+        "points": [
+          {
+            "title": "情态动词构建的框架结构（Satzklammer）",
+            "explanation": "在冒号后的句子中，情态动词 können 位于第二位进行人称变位，而行为动词的原形 fahren 被推至句末，两者构成了经典的德语动词框型结构（Klammerform）。其他修饰成分（时间、方式、方向状语）均放置于两动词之间的“中场”（Mittelfeld）。"
+          },
+          {
+            "title": "双向介词 in 支配四格表示方向（Akkusativ）",
+            "explanation": "介词 in 属于静三动四（Wechselpräpositionen）。本句中搭配动词 fahren，表示从一处前往另一处的方向和位移，因此支配四格：in andere Städte（andere 为复数四格强变化加词尾 -e）。"
+          },
+          {
+            "title": "弱变化阳性名词 Mensch 的变格",
+            "explanation": "名词 der Mensch 属于典型的阳性弱变化名词（n-Deklination）。在本句中处于 für 支配的四格复数位置，词尾加上了 -(e)n 变成 die Menschen。"
+          },
+          {
+            "title": "易读德语（Leichte Sprache）中的连字符书写",
+            "explanation": "原文中出现 Bundes-Land，这是易读德语（Leichte Sprache）为了方便阅读障碍者理解长复合词而特意添加的连字符。在标准标准德语（Standardsprache）中应拼写为一个整体：das Bundesland。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-15T11:00:38+08:00"
+      }
+    },
     {
       "id": "2026-12-14",
       "date": "2026-12-14",
