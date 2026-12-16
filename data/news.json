@@ -1,7 +1,226 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:44:05+08:00",
+  "updated_at": "2026-12-17T01:42:17+08:00",
   "items": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "fetched_at": "2026-12-17T01:42:17+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Das Tierheim in Gera gibt über die Weihnachts-Zeit keine Tiere ab",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-thueringen-gera-tierheim-vermittlungsstopp-100.html",
+      "published": "2026-12-16T13:57:09Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/16/mdrde-6973bbf9-8143-4d07-bc36-9b447fcb5aea.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Das Tierheim Gera gibt über die Weihnachts-Zeit keine Tiere mehr ab. Das ist vom 14. Dezember im Jahr 2026 bis zum 4. Januar im Jahr 2027 so. Denn manche Menschen möchten zu Weihnachten ein Tier verschenken. Aber sie denken vorher nicht genug darüber nach: • Dass ein Tier jeden Tag Pflege braucht. • Und dass die Menschen viel Zeit für das Tier haben müssen.",
+        "Außerdem kostet ein Tier auch Geld. Zum Beispiel: • Geld für das Futter • oder Geld für die Behandlungen beim Tierarzt.",
+        "Auch die Tierheime in den Städten: • Meiningen, • Berlin • und Nürnberg geben über die Weihnachts-Zeit keine Tiere ab.",
+        "Das Tierheim in der Stadt Dresden macht es etwas anders",
+        "Denn das Tierheim in Dresden gibt auch über Weihnachts-Zeit Tiere ab. Aber die Mitarbeiter vom Tierheim sprechen vorher lange mit den Menschen. Wenn die Menschen ein Tier haben wollen. Der Deutsche Tierschutz-Bund hat gesagt: Menschen sollen gut darüber nach-denken: • Ob sie wirklich ein Tier haben wollen. • Und ob sie genug Zeit für das Tier haben.",
+        "Der Deutsche Tierschutz-Bund hat auch einen Tipp für Weihnachten. Die Menschen könnten zum Beispiel: • eine Tier-Patenschaft verschenken • oder eine Behandlung beim Tierarzt bezahlen. Dabei bleibt das Tier im Tierheim. Das bedeutet: Die Menschen müssen sich nicht für lange Zeit um ein Tier kümmern.",
+        "Seit 14. Dezember vermittelt das Tierheim Gera bis 4. Januar keine Tiere. So sollen spontane Entscheidungen zu Weihnachten verhindert werden."
+      ],
+      "sentence": "Aber sie denken vorher nicht genug darüber nach: • Dass ein Tier jeden Tag Pflege braucht. • Und dass die Menschen viel Zeit für das Tier haben müssen.",
+      "sentence_meta": {
+        "paragraph_index": 0,
+        "word_count": 26,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Aber",
+          "lemma": "aber",
+          "pos": "连词（并列）",
+          "meaning": "但是"
+        },
+        {
+          "word": "sie",
+          "lemma": "sie",
+          "pos": "人称代词（第三人称复数·主格）",
+          "meaning": "他们"
+        },
+        {
+          "word": "denken",
+          "lemma": "nachdenken",
+          "pos": "动词（现在时复数）",
+          "meaning": "思考、考虑"
+        },
+        {
+          "word": "vorher",
+          "lemma": "vorher",
+          "pos": "副词",
+          "meaning": "事先、事前"
+        },
+        {
+          "word": "nicht",
+          "lemma": "nicht",
+          "pos": "副词（否定词）",
+          "meaning": "不、没有"
+        },
+        {
+          "word": "genug",
+          "lemma": "genug",
+          "pos": "副词",
+          "meaning": "足够地、充分地"
+        },
+        {
+          "word": "darüber",
+          "lemma": "darüber",
+          "pos": "代副词",
+          "meaning": "对此、关于这件事"
+        },
+        {
+          "word": "nach",
+          "lemma": "nachdenken",
+          "pos": "可分动词前缀",
+          "meaning": "思考（前缀）"
+        },
+        {
+          "word": "Dass",
+          "lemma": "dass",
+          "pos": "连词（从属）",
+          "meaning": "（引出宾语从句）"
+        },
+        {
+          "word": "ein",
+          "lemma": "ein",
+          "pos": "不定冠词（中性·单数·主格）",
+          "meaning": "一只、一个"
+        },
+        {
+          "word": "Tier",
+          "lemma": "das Tier",
+          "pos": "名词（中性）",
+          "meaning": "动物、宠物"
+        },
+        {
+          "word": "jeden",
+          "lemma": "jeder",
+          "pos": "代词（阳性·单数·第四格）",
+          "meaning": "每、每一个"
+        },
+        {
+          "word": "Tag",
+          "lemma": "der Tag",
+          "pos": "名词（阳性）",
+          "meaning": "天、日子"
+        },
+        {
+          "word": "Pflege",
+          "lemma": "die Pflege",
+          "pos": "名词（阴性）",
+          "meaning": "照料、护理"
+        },
+        {
+          "word": "braucht",
+          "lemma": "brauchen",
+          "pos": "动词（现在时单三）",
+          "meaning": "需要"
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "而且、并且"
+        },
+        {
+          "word": "die",
+          "lemma": "der",
+          "pos": "定冠词（复数·主格）",
+          "meaning": "这（些）"
+        },
+        {
+          "word": "Menschen",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性·弱变化复数）",
+          "meaning": "人们"
+        },
+        {
+          "word": "viel",
+          "lemma": "viel",
+          "pos": "不定代词",
+          "meaning": "许多、大量"
+        },
+        {
+          "word": "Zeit",
+          "lemma": "die Zeit",
+          "pos": "名词（阴性）",
+          "meaning": "时间"
+        },
+        {
+          "word": "für",
+          "lemma": "für",
+          "pos": "介词（+四格）",
+          "meaning": "为、给"
+        },
+        {
+          "word": "das",
+          "lemma": "der",
+          "pos": "定冠词（中性·单数·第四格）",
+          "meaning": "这只"
+        },
+        {
+          "word": "haben",
+          "lemma": "haben",
+          "pos": "动词（不定式）",
+          "meaning": "有、拥有"
+        },
+        {
+          "word": "müssen",
+          "lemma": "müssen",
+          "pos": "情态动词（现在时复数）",
+          "meaning": "必须、得"
+        }
+      ],
+      "reference_translation": "但是他们事先并没有充分考虑到：宠物每天都需要照料，而且人们必须为宠物抽出大量时间。",
+      "grammar_notes": {
+        "skeleton": "sie (主语) denken ... nach (谓语：可分动词 nachdenken) darüber (代副词/形式宾语) : [dass-从句 1 & dass-从句 2] (内容宾语从句)",
+        "structure": [
+          {
+            "text": "Aber sie denken vorher nicht genug darüber nach:",
+            "type": "主句",
+            "explanation": "连词 Aber 开头（占第0位），sie 作主语，可分动词 nachdenken 构成句框（denken 居第二位，前缀 nach 位于主句末尾）；darüber 是代副词，用于在主句中提前指代冒号后面具体展开的两个 dass 从句。"
+          },
+          {
+            "text": "• Dass ein Tier jeden Tag Pflege braucht.",
+            "type": "宾语从句（第一项）",
+            "explanation": "由 dass 引导的名词性宾语从句，充当 darüber 所指代的内容。从句语序为动词置于句末（braucht）；jeden Tag 为不带介词的时间第四格状语。"
+          },
+          {
+            "text": "• Und dass die Menschen viel Zeit für das Tier haben müssen.",
+            "type": "并列宾语从句（第二项）",
+            "explanation": "由 Und 并列连接的第二个 dass 从句；从句末尾出现动词复合体，变位的情态动词 müssen 放在最末位，实义动词不定式 haben 置于其前。"
+          }
+        ],
+        "points": [
+          {
+            "title": "可分动词结构与代副词（nachdenken über ... / darüber）",
+            "explanation": "固定搭配为 über etw.(A) nachdenken（考虑/琢磨某事）。动词 nachdenken 为可分动词，主句现在时中变位词干 denken 占第二位，前缀 nach 移至句尾。当所考虑的内容为后续从句或事情时，通常用代副词 darüber 占位作为形式宾语。"
+          },
+          {
+            "title": "时间第四格（Akkusativ der Zeit）",
+            "explanation": "'jeden Tag'（每天）是典型的时间第四格结构。在德语中，表示确定时间、频次或持续时间且不带介词的时间短语，通常使用第四格；Tag 是阳性名词（der Tag），不定代词修饰阳性单数第四格时词尾变化为 -en（jeden）。"
+          },
+          {
+            "title": "dass 从句的尾语序与情态动词结构",
+            "explanation": "从属连词 dass 引导宾语从句时，要求变位动词置于从句末尾。当从句中含有情态动词时（如第二个从句），变位的情态动词 müssen 位于句末，实义动词原型 haben 则紧挨其前，形成典型的从句谓语末置结构。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-17T01:45:05+08:00"
+      }
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",
