@@ -1,7 +1,198 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T11:00:20+08:00",
+  "updated_at": "2026-12-16T10:44:05+08:00",
   "items": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:44:05+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Die Menschen müssen vielleicht bald weniger Geld für ihre Kranken-Kasse bezahlen",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-krankenkasse-senken-beitraege-100.html",
+      "published": "2026-12-15T13:24:13Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/15/mdrde-b93afa51-2cfd-4fcb-a78f-a53da0ff3300.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Viele Menschen in Deutschland sind bei einer gesetzlichen Kranken-Kasse. Eine Kranken-Kasse hilft den Menschen zum Beispiel: • Wenn ein Mensch krank ist. • Wenn ein Mensch einen Unfall hatte. • Oder wenn ein Mensch Medikamente braucht.",
+        "Dafür müssen die Menschen jeden Monat Geld an ihre Kranken-Kasse bezahlen. Dieses Geld heißt: Kranken-Kassen-Beitrag.",
+        "Viele Kranken-Kassen wollen ab Januar vom Jahr 2027 weniger Kranken-Kassen-Beitrag haben. In schwerer Sprache heißt das: Die Kranken-Kassen-Beiträge sollen gesenkt werden. Das berichten: • die Zeitschrift Focus • und die Bild-Zeitung.",
+        "Das bedeutet: Viele Menschen in Deutschland müssen dann vielleicht bald niedrigere Kranken-Kassen-Beiträge bezahlen. Das sind ungefähr 4 Millionen 600 tausend Menschen.",
+        "Warum viele Kranken-Kassen-Beiträge niedriger werden sollen",
+        "In den letzten Jahren mussten die Kranken-Kassen immer mehr Geld ausgeben. Deshalb mussten auch viele Menschen immer mehr Geld an ihre Kranken-Kasse bezahlen. Das bedeutet: Die Kranken-Kassen-Beiträge sind immer höher geworden.",
+        "Das soll jetzt anders werden. Denn die Bundes-Regierung hat neue Regeln gemacht. Durch die neuen Regeln sollen die Kranken-Kassen viel Geld sparen. Deshalb müssen viele Menschen vielleicht bald weniger Geld für ihre Kranken-Kasse bezahlen.",
+        "Aber noch kann kein Mensch genau sagen: Wie viele Menschen in den verschiedenen Bundes-Ländern weniger Geld für die Kranken-Kassen bezahlen müssen.",
+        "Zum Beispiel in den Bundes-Ländern: • Sachsen, • Sachsen-Anhalt • und Thüringen.",
+        "Zahlreiche gesetzliche Krankenkassen planen zum Jahreswechsel eine Senkung ihrer Zusatzbeiträge. Wie stark diese ausfallen soll und wie Versicherte in Sachsen, Sachsen-Anhalt und Thüringen profitieren."
+      ],
+      "sentence": "Eine Kranken-Kasse hilft den Menschen zum Beispiel: • Wenn ein Mensch krank ist. • Wenn ein Mensch einen Unfall hatte. • Oder wenn ein Mensch Medikamente braucht.",
+      "sentence_meta": {
+        "paragraph_index": 0,
+        "word_count": 24,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Eine",
+          "lemma": "ein",
+          "pos": "冠词（不定冠词·阴性·主格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Kranken-Kasse",
+          "lemma": "die Krankenkasse",
+          "pos": "名词（阴性）",
+          "meaning": "医疗保险公司"
+        },
+        {
+          "word": "hilft",
+          "lemma": "helfen",
+          "pos": "动词（三格支配）",
+          "meaning": "帮助"
+        },
+        {
+          "word": "den",
+          "lemma": "der",
+          "pos": "冠词（定冠词·复数·三格）",
+          "meaning": "这些"
+        },
+        {
+          "word": "Menschen",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性·复数）",
+          "meaning": "人们"
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词缩合（+三格）",
+          "meaning": "例如"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性）",
+          "meaning": "例子"
+        },
+        {
+          "word": "Wenn",
+          "lemma": "wenn",
+          "pos": "连词（从属）",
+          "meaning": "如果/当...时"
+        },
+        {
+          "word": "ein",
+          "lemma": "ein",
+          "pos": "冠词（不定冠词·阳性·主格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Mensch",
+          "lemma": "der Mensch",
+          "pos": "名词（阳性）",
+          "meaning": "人"
+        },
+        {
+          "word": "krank",
+          "lemma": "krank",
+          "pos": "形容词",
+          "meaning": "生病的"
+        },
+        {
+          "word": "ist",
+          "lemma": "sein",
+          "pos": "动词（系动词）",
+          "meaning": "是"
+        },
+        {
+          "word": "einen",
+          "lemma": "ein",
+          "pos": "冠词（不定冠词·阳性·宾格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Unfall",
+          "lemma": "der Unfall",
+          "pos": "名词（阳性）",
+          "meaning": "事故"
+        },
+        {
+          "word": "hatte",
+          "lemma": "haben",
+          "pos": "动词（过去时）",
+          "meaning": "有过"
+        },
+        {
+          "word": "Oder",
+          "lemma": "oder",
+          "pos": "连词（并列）",
+          "meaning": "或者"
+        },
+        {
+          "word": "Medikamente",
+          "lemma": "das Medikament",
+          "pos": "名词（中性·复数）",
+          "meaning": "药物"
+        },
+        {
+          "word": "braucht",
+          "lemma": "brauchen",
+          "pos": "动词",
+          "meaning": "需要"
+        }
+      ],
+      "reference_translation": "医疗保险公司在很多情况下会为人们提供帮助，例如：当人生病时、当人发生事故时，或者当人需要药物时。",
+      "grammar_notes": {
+        "skeleton": "Eine Krankenkasse (主语) hilft (谓语) den Menschen (间接宾语).",
+        "structure": [
+          {
+            "text": "Eine Krankenkasse hilft den Menschen zum Beispiel:",
+            "type": "主句",
+            "explanation": "陈述句结构，helfen 动词要求其对象使用第三格（Dativ）。"
+          },
+          {
+            "text": "Wenn ein Mensch krank ist.",
+            "type": "条件从句",
+            "explanation": "由 wenn 引导，动词 ist 置于句末，表示条件。"
+          },
+          {
+            "text": "Wenn ein Mensch einen Unfall hatte.",
+            "type": "条件从句",
+            "explanation": "由 wenn 引导，描述过去发生的事故，动词 hatte 置于句末。"
+          },
+          {
+            "text": "Oder wenn ein Mensch Medikamente braucht.",
+            "type": "条件从句",
+            "explanation": "由 oder 连接的并列从句，补充说明需要药物的情况。"
+          }
+        ],
+        "points": [
+          {
+            "title": "动词 helfen 的格支配",
+            "explanation": "helfen 是一个典型的支配第三格（Dativ）的动词，因此其对象 den Menschen 必须使用复数第三格形式。"
+          },
+          {
+            "title": "从句语序",
+            "explanation": "由 wenn 引导的从句属于从属从句，变位动词必须位于从句句末。"
+          },
+          {
+            "title": "易读德语（Leichte Sprache）连字符",
+            "explanation": "为了降低阅读难度，复合词（如 Kranken-Kasse）使用连字符拆分，这在标准德语中通常是不需要的。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-16T10:44:17+08:00"
+      }
+    },
     {
       "id": "2026-12-15",
       "date": "2026-12-15",
