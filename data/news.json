@@ -1,7 +1,240 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T01:42:17+08:00",
+  "updated_at": "2026-12-18T21:32:10+08:00",
   "items": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "fetched_at": "2026-12-18T21:32:10+08:00",
+      "source": {
+        "id": "dw_langsam",
+        "name": "DW · Langsam gesprochene Nachrichten",
+        "level": "Langsam gesprochen (B2)",
+        "homepage": "https://learngerman.dw.com/de/langsam-gesprochene-nachrichten/s-60040332"
+      },
+      "title": "18.12.2026 – Langsam Gesprochene Nachrichten",
+      "url": "https://learngerman.dw.com/de/18-12-2026-langsam-gesprochene-nachrichten/a-80261090?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+      "published": "Fri, 18 Dec 2026 10:23:00 GMT",
+      "audio": {
+        "url": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/AAA31933_2-podcast-2288-80261090.mp3",
+        "mime": "audio/mpeg",
+        "duration": "09:17"
+      },
+      "paragraphs": [
+        "Der US-Kongress hat mit überwältigender Mehrheit das Veto von Präsident Donald Trump gegen ein Gesetz zur Freigabe weiterer Akten über den verstorbenen Sexualstraftäter Jeffrey Epstein überstimmt. In beiden Parlamentskammern wurde die erforderliche Zweidrittelmehrheit deutlich übertroffen. Erstmals in Trumps zweiter Amtszeit kippte der Kongress damit ein Veto des Präsidenten. Das Gesetz erleichtert unter anderem Epstein-Opfern, gegen die rechtswidrige Geheimhaltung von Dokumenten zu klagen. US-Justizminister Todd Blanche drohte seinerseits mit einer Klage gegen das Gesetz. Er stellte sich damit hinter Trump, der die Vorlage als verfassungswidrig bezeichnet hatte.",
+        "Deutschland und Israel haben einen milliardenschweren Vertrag über die Lieferung von Präzisions- und Übungsraketen für die Bundeswehr geschlossen. Das Gesamtvolumen beläuft sich nach Angaben des israelischen Verteidigungsministeriums auf rund 4,6 Milliarden Euro. Es handelt sich demnach um eines der größten Rüstungsexportgeschäfte Israels. Die Vereinbarung sieht zunächst die Lieferung von Raketen aus Israel und anschließend den Aufbau einer gemeinsamen Produktion der Rüstungsunternehmen Elbit und Diehl in Deutschland vor. Beide Staaten bauen damit ihre Rüstungskooperation weiter aus. Deutschland hat bereits das israelische Raketenabwehrsystem Arrow für insgesamt rund 5,7 Milliarden Euro bestellt.",
+        "Der britische Premierminister Andy Burnham will das nicht gewählte Oberhaus des Parlaments, das House of Lords, durch einen gewählten Senat ersetzen. Dies kündigte er bei der Vorstellung seines Zehnjahresplans für Großbritannien im Parlament an. Mit einem „Senat der Nationen und Regionen“ solle die Macht im Land breiter verteilt werden. Das Unterhaus solle weiterhin Vorrang haben. Die Zusammensetzung des Senats soll sich aus den Ergebnissen der nächsten Parlamentswahl ergeben, die spätestens 2029 stattfindet. Dem Oberhaus gehören rund 800 Mitglieder an. Burnhams Plan sieht auch Maßnahmen gegen die Wohnungsnot, günstigere Verkehrsmittel und eine stärkere Kontrolle der Wasserversorgung vor.",
+        "Der von den USA entmachtete venezolanische Staatschef Nicolás Maduro ist erneut vor einem Gericht in New York erschienen. Seine Anwälte forderten die Einstellung des Verfahrens und beriefen sich auf die Immunität Maduros und seiner Ehefrau Cilia Flores. Die Staatsanwaltschaft wies diese Argumentation zurück. Die zuständige Bundesrichterin kündigte eine Entscheidung zu einem späteren Zeitpunkt an. Maduro und Flores sind unter anderem wegen Drogenterrorismus angeklagt. Ihnen wird eine Zusammenarbeit mit Drogenkartellen vorgeworfen. Beide plädieren auf nicht schuldig. Der Prozess soll im Juni 2027 beginnen. Maduro war im Januar durch einen US-Militäreinsatz gestürzt und in die USA gebracht worden.",
+        "Das Landgericht Potsdam hat einen Kinderarzt wegen des sexuellen Missbrauchs von 70 Kindern und Jugendlichen zu zwölf Jahren Haft verurteilt. Zudem ordnete das Gericht eine anschließende Sicherungsverwahrung an und verhängte ein lebenslanges Berufsverbot. Der 46 Jahre alte Mediziner, der die Vorwürfe zu einem großen Teil eingeräumt hatte, wurde unter anderem wegen schwerer Vergewaltigung sowie der Herstellung von Kinderpornografie schuldig gesprochen. Bei den Betroffenen handelte es sich um Patienten des Arztes. Die Taten ereigneten sich zwischen 2016 und 2025 vor allem in einer Klinik mit Standorten in Rathenow und Nauen. Auch bei Besuchen in Kindertagesstätten missbrauchte der Arzt Kinder.",
+        "Die Europäische Zentralbank (EZB) hat zum dritten Mal in diesem Jahr die Leitzinsen erhöht. Der für Banken und Sparer wichtige Einlagenzins steigt von 2,5 auf 2,75 Prozent. Die Notenbank reagiert damit auf die anhaltend hohe Inflation im Euroraum infolge des durch den Iran-Krieg ausgelösten Ölpreisschocks. Dieser habe seine volle Wirkung noch nicht entfaltet, erklärte die EZB. Im November lag die Teuerungsrate bei 3,7 Prozent und damit deutlich über dem Inflationsziel der Notenbank von zwei Prozent. Höhere Zinsen verteuern Kredite und können so die Nachfrage und den Preisanstieg dämpfen. Zugleich besteht die Gefahr, dass die höheren Finanzierungskosten die Konjunktur im Euroraum belasten."
+      ],
+      "sentence": "Der 46 Jahre alte Mediziner, der die Vorwürfe zu einem großen Teil eingeräumt hatte, wurde unter anderem wegen schwerer Vergewaltigung sowie der Herstellung von Kinderpornografie schuldig gesprochen.",
+      "sentence_meta": {
+        "paragraph_index": 4,
+        "word_count": 27,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Der",
+          "lemma": "der",
+          "pos": "冠词（阳性·主格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "46",
+          "lemma": "sechsundvierzig",
+          "pos": "数词",
+          "meaning": "四十六"
+        },
+        {
+          "word": "Jahre",
+          "lemma": "das Jahr",
+          "pos": "名词（中性）",
+          "meaning": "年"
+        },
+        {
+          "word": "alte",
+          "lemma": "alt",
+          "pos": "形容词",
+          "meaning": "老的，岁的"
+        },
+        {
+          "word": "Mediziner",
+          "lemma": "der Mediziner",
+          "pos": "名词（阳性）",
+          "meaning": "医生，医学家"
+        },
+        {
+          "word": "die",
+          "lemma": "der",
+          "pos": "冠词（阴性·宾格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Vorwürfe",
+          "lemma": "der Vorwurf",
+          "pos": "名词（阳性）",
+          "meaning": "指控，责备"
+        },
+        {
+          "word": "zu",
+          "lemma": "zu",
+          "pos": "介词（+三格）",
+          "meaning": "在……方面"
+        },
+        {
+          "word": "einem",
+          "lemma": "ein",
+          "pos": "冠词（中性·三格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "großen",
+          "lemma": "groß",
+          "pos": "形容词",
+          "meaning": "大的"
+        },
+        {
+          "word": "Teil",
+          "lemma": "der Teil",
+          "pos": "名词（阳性）",
+          "meaning": "部分"
+        },
+        {
+          "word": "eingeräumt",
+          "lemma": "einräumen",
+          "pos": "动词（过去分词）",
+          "meaning": "承认，供认"
+        },
+        {
+          "word": "hatte",
+          "lemma": "haben",
+          "pos": "助动词（过去完成时）",
+          "meaning": "有（构成过去完成时）"
+        },
+        {
+          "word": "wurde",
+          "lemma": "werden",
+          "pos": "助动词（被动语态）",
+          "meaning": "被（构成被动语态）"
+        },
+        {
+          "word": "unter",
+          "lemma": "unter",
+          "pos": "介词（+三格）",
+          "meaning": "在……之中"
+        },
+        {
+          "word": "anderem",
+          "lemma": "ander",
+          "pos": "代词",
+          "meaning": "其他"
+        },
+        {
+          "word": "wegen",
+          "lemma": "wegen",
+          "pos": "介词（+二格）",
+          "meaning": "因为"
+        },
+        {
+          "word": "schwerer",
+          "lemma": "schwer",
+          "pos": "形容词",
+          "meaning": "严重的"
+        },
+        {
+          "word": "Vergewaltigung",
+          "lemma": "die Vergewaltigung",
+          "pos": "名词（阴性）",
+          "meaning": "强奸"
+        },
+        {
+          "word": "sowie",
+          "lemma": "sowie",
+          "pos": "连词",
+          "meaning": "以及"
+        },
+        {
+          "word": "Herstellung",
+          "lemma": "die Herstellung",
+          "pos": "名词（阴性）",
+          "meaning": "制作"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "关于，……的"
+        },
+        {
+          "word": "Kinderpornografie",
+          "lemma": "die Kinderpornografie",
+          "pos": "名词（阴性）",
+          "meaning": "儿童色情制品"
+        },
+        {
+          "word": "schuldig",
+          "lemma": "schuldig",
+          "pos": "形容词",
+          "meaning": "有罪的"
+        },
+        {
+          "word": "gesprochen",
+          "lemma": "sprechen",
+          "pos": "动词（过去分词）",
+          "meaning": "说，判决"
+        }
+      ],
+      "reference_translation": "这位46岁的医生在很大程度上承认了这些指控，被判犯有严重强奸罪以及制作儿童色情制品等罪行。",
+      "grammar_notes": {
+        "skeleton": "Der Mediziner (主语) wurde (变位动词) schuldig gesprochen (谓语核心).",
+        "structure": [
+          {
+            "text": "Der 46 Jahre alte Mediziner,",
+            "type": "主语短语",
+            "explanation": "包含形容词短语作定语修饰Mediziner。"
+          },
+          {
+            "text": "der die Vorwürfe zu einem großen Teil eingeräumt hatte,",
+            "type": "关系从句",
+            "explanation": "修饰主语，使用过去完成时表示动作发生在主句之前。"
+          },
+          {
+            "text": "wurde ... schuldig gesprochen.",
+            "type": "被动语态",
+            "explanation": "构成“werden + 过去分词”的被动语态。"
+          },
+          {
+            "text": "unter anderem wegen schwerer Vergewaltigung sowie der Herstellung von Kinderpornografie",
+            "type": "介词短语",
+            "explanation": "wegen支配第二格，说明被判罪的具体原因。"
+          }
+        ],
+        "points": [
+          {
+            "title": "被动语态与固定搭配",
+            "explanation": "schuldig sprechen (判决有罪) 是固定搭配，在被动语态中，过去分词gesprochen位于句末。"
+          },
+          {
+            "title": "过去完成时 (Plusquamperfekt)",
+            "explanation": "从句中使用 hatte eingeräumt，强调承认罪行这一动作发生在被判决之前。"
+          },
+          {
+            "title": "wegen 的格支配",
+            "explanation": "介词 wegen 后面接第二格 (Genitiv)，如 schwerer Vergewaltigung。"
+          },
+          {
+            "title": "定语从句的插入",
+            "explanation": "关系从句紧跟在先行词 Mediziner 之后，将主句谓语动词 wurde 与主语隔开。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-18T21:35:36+08:00"
+      }
+    },
     {
       "id": "2026-12-17",
       "date": "2026-12-17",
