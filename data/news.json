@@ -1,7 +1,226 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:32:10+08:00",
+  "updated_at": "2026-12-19T20:53:06+08:00",
   "items": [
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "fetched_at": "2026-12-19T20:53:06+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Die Weihnachts-Post muss früh genug abgeschickt werden",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-deutschland-weihnachtspost-100.html",
+      "published": "2026-12-18T14:47:13Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/18/mdrde-9377326f-60a4-489b-b92e-262c0a423347.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Viele Menschen verschicken zu Weihnachten: • Briefe, • Karten • und Pakete. Diese Weihnachts-Post soll bis Heiligabend ankommen. Zum Beispiel: • bei Freunden • oder bei den Familien. Heiligabend ist am 24. Dezember.",
+        "In Deutschland gibt es verschiedene Firmen, die den Transport von Post und Päckchen machen. Zum Beispiel: • die Deutsche Post, • DHL, • GLS • oder die Firma Hermes.",
+        "Alle diese Firmen haben gesagt: Die Menschen müssen ihre Weihnachts-Post früh genug abschicken: Damit sie noch vor Weihnachten ankommt. Dafür gibt es bei den verschiedenen Firmen verschiedene Termine.",
+        "Das bedeutet: Die Weihnachts-Post muss nicht in ein anderes Land transportiert werden.",
+        "Bei der Deutschen Post und bei DHL gilt dieser Termin: • Briefe, • Postkarten • und normale Pakete müssen bis Montag vor Heiligabend abgeschickt werden. Das ist der 21. Dezember.",
+        "• Einschreiben • und Express-Sendungen können noch am Dienstag vor Heiligabend abgeschickt werden. Das ist der 22. Dezember.",
+        "Bei der Firma Hermes müssen die Pakete bis Samstag vor Heiligabend abgegeben werden. Das ist der 19. Dezember. Die Pakete müssen bis 12 Uhr mittags bei der Firma Hermes sein.",
+        "Bei den Firmen: • DPD • und GLS können die Menschen ihre Pakete noch bis Montag abgeben. Das ist der 21. Dezember.",
+        "Bei DPD können die Menschen Express-Sendungen auch noch bis Dienstag abgeben. Das ist der 22. Dezember.",
+        "Europa ist ein Erdteil. Dazu gehören viele Länder. Deutschland gehört zum Beispiel zu Europa.",
+        "Bei DHL können die Menschen Express-Sendungen noch bis zum Dienstag abgeben. Das ist der 22. Dezember.",
+        "Bei GLS kommen die Pakete vielleicht noch pünktlich vor dem Heiligabend an. Dafür müssen die Menschen ihre Pakete bis Freitag abgeben. Das ist der 18. Dezember.",
+        "Das sind Länder, die nicht zu Europa gehören.",
+        "Diese Pakete können nur noch mit DHL pünktlich zu Heiligabend ankommen. Dafür müssen die Menschen ihre Pakete bis zum Freitag abgeben. Das ist der 18. Dezember",
+        "Bei den anderen Firmen ist es dafür schon zu spät. Die Weihnachts-Post kommt nicht mehr pünktlich an. Wenn das Land nicht in Europa ist.",
+        "Heiligabend rückt immer näher, bei der Post läuft das Weihnachtsgeschäft auf Hochtouren. Bis wann müssen Briefe und Pakete spätestens versendet werden, um noch rechtzeitig anzukommen?"
+      ],
+      "sentence": "Bei der Deutschen Post und bei DHL gilt dieser Termin: • Briefe, • Postkarten • und normale Pakete müssen bis Montag vor Heiligabend abgeschickt werden.",
+      "sentence_meta": {
+        "paragraph_index": 4,
+        "word_count": 22,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Bei",
+          "lemma": "bei",
+          "pos": "介词（+三格）",
+          "meaning": "在……（机构/公司）"
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "定冠词（阴性·三格）",
+          "meaning": "定冠词（与Post搭配）"
+        },
+        {
+          "word": "Deutschen",
+          "lemma": "deutsch",
+          "pos": "形容词（弱变化·三格）",
+          "meaning": "德国的"
+        },
+        {
+          "word": "Post",
+          "lemma": "die Post",
+          "pos": "名词（阴性）",
+          "meaning": "邮政公司/邮局"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "并列连词",
+          "meaning": "和、以及"
+        },
+        {
+          "word": "DHL",
+          "lemma": "DHL",
+          "pos": "专有名词",
+          "meaning": "敦豪速递公司"
+        },
+        {
+          "word": "gilt",
+          "lemma": "gelten",
+          "pos": "动词（现在时·第三人称单数）",
+          "meaning": "适用、有效"
+        },
+        {
+          "word": "dieser",
+          "lemma": "dieser",
+          "pos": "指示代词（阳性·主格）",
+          "meaning": "这个"
+        },
+        {
+          "word": "Termin",
+          "lemma": "der Termin",
+          "pos": "名词（阳性）",
+          "meaning": "截止期限、日期"
+        },
+        {
+          "word": "Briefe",
+          "lemma": "der Brief",
+          "pos": "名词（阳性·复数主格）",
+          "meaning": "信件"
+        },
+        {
+          "word": "Postkarten",
+          "lemma": "die Postkarte",
+          "pos": "名词（阴性·复数主格）",
+          "meaning": "明信片"
+        },
+        {
+          "word": "normale",
+          "lemma": "normal",
+          "pos": "形容词（零冠词·复数主格）",
+          "meaning": "普通的、常规的"
+        },
+        {
+          "word": "Pakete",
+          "lemma": "das Paket",
+          "pos": "名词（中性·复数主格）",
+          "meaning": "包裹"
+        },
+        {
+          "word": "müssen",
+          "lemma": "müssen",
+          "pos": "情态动词（现在时·复数第一/三人称）",
+          "meaning": "必须"
+        },
+        {
+          "word": "bis",
+          "lemma": "bis",
+          "pos": "介词（+四格/时间点）",
+          "meaning": "直到、最晚到"
+        },
+        {
+          "word": "Montag",
+          "lemma": "der Montag",
+          "pos": "名词（阳性）",
+          "meaning": "周一、星期一"
+        },
+        {
+          "word": "vor",
+          "lemma": "vor",
+          "pos": "介词（+三格）",
+          "meaning": "在……之前"
+        },
+        {
+          "word": "Heiligabend",
+          "lemma": "der Heiligabend",
+          "pos": "名词（阳性·三格）",
+          "meaning": "平安夜、圣诞前夜"
+        },
+        {
+          "word": "abgeschickt",
+          "lemma": "abschicken",
+          "pos": "动词（过去分词）",
+          "meaning": "寄出、寄发"
+        },
+        {
+          "word": "werden",
+          "lemma": "werden",
+          "pos": "助动词（被动态不定式）",
+          "meaning": "被（构成被动态）"
+        }
+      ],
+      "reference_translation": "德国邮政和DHL适用的截止时间是：信件、明信片和普通包裹最迟必须在平安夜前的星期一寄出。",
+      "grammar_notes": {
+        "skeleton": "dieser Termin (主语) gilt (谓语动词) : Briefe, Postkarten und Pakete (主语) müssen abgeschickt werden (复合谓语：情态动词+被动态不定式)",
+        "structure": [
+          {
+            "text": "Bei der Deutschen Post und bei DHL",
+            "type": "介词短语（地点/范围状语）",
+            "explanation": "介词 bei 支配第三格，作为前置状语置于第一位，引发动词倒装。"
+          },
+          {
+            "text": "gilt dieser Termin:",
+            "type": "第一主句核心",
+            "explanation": "gilt 为第二位动词，dieser Termin 为主语（阳性单数主格）。冒号引出后文具体解释该截止期限的内容。"
+          },
+          {
+            "text": "• Briefe, • Postkarten • und normale Pakete",
+            "type": "第二主句主语（并列名词短语）",
+            "explanation": "三个并列名词短语作主语，采用列表格式展开，整体为复数概念。"
+          },
+          {
+            "text": "müssen",
+            "type": "第二主句变位动词（情态动词）",
+            "explanation": "情态动词 müssen 位于第二位，与主语一致，形式为复数第三人称。"
+          },
+          {
+            "text": "bis Montag vor Heiligabend",
+            "type": "介词短语（时间状语）",
+            "explanation": "bis 引导截止时间点，vor Heiligabend（介词 vor + 三格）作定语修饰 Montag。"
+          },
+          {
+            "text": "abgeschickt werden.",
+            "type": "句末动词块（动词框后半部分）",
+            "explanation": "动词 abschickt（过去分词）+ werden（被动态不定式），与前面的情态动词 müssen 构成“情态动词 + 过程被动态”的句型框架。"
+          }
+        ],
+        "points": [
+          {
+            "title": "情态动词的被动态（Passiv mit Modalverben）",
+            "explanation": "句中结构为：müssen（情态动词变位，居第二位）... abgeschickt werden（及物动词过去分词 + werden 原形，置于句末）。表示“必须被寄出”，强调客观规则与要求。"
+          },
+          {
+            "title": "介词 bei 的用法与支配",
+            "explanation": "介词 bei 支配第三格（Dativ），在表示“在某公司/工作单位/机构”时常用 bei + 机构名称。本句中 Deutschen Post 弱变化形容词加 -en，后接 DHL（零冠词企业名）。"
+          },
+          {
+            "title": "多重介词连用表示复合时间",
+            "explanation": "“bis Montag vor Heiligabend”中，bis 表示时间终点/截止期限（最迟到……），其后叠加了介词短语 vor Heiligabend（支配第三格）作为后置定语，修饰 Montag，意为“平安夜前的星期一”。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-19T20:53:48+08:00"
+      }
+    },
     {
       "id": "2026-12-18",
       "date": "2026-12-18",
