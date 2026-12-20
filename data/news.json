@@ -1,7 +1,229 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:53:06+08:00",
+  "updated_at": "2026-12-20T20:58:14+08:00",
   "items": [
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "fetched_at": "2026-12-20T20:58:14+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Viele Ärzte in Thüringen wollen weniger kranke Menschen behandeln",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-thueringen-arztpraxen-100.html",
+      "published": "2026-12-18T14:45:31Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/18/mdrde-a8cec739-edca-487e-8e1d-76fca52cc8f1.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Die Bundes-Regierung will viel Geld bei der Gesundheits-Versorgung sparen. Deshalb sollen Arzt-Praxen in Zukunft weniger Geld bekommen. Arzt-Praxen im Bundes-Land Thüringen bekommen dann ungefähr 74 Millionen Euro weniger Geld. Das soll ab Januar im Jahr 2027 so sein.",
+        "Die Kassen-Ärztliche Vereinigung Thüringen hat dazu eine Umfrage gemacht. • Viele Ärzte • und Psycho-Therapeuten haben bei der Umfrage mit-gemacht. Es waren ungefähr 1 Tausend 100.",
+        "Bei der Umfrage haben Fach-Leute fest-gestellt: Ungefähr 70 Prozent von den Ärzten und Psycho-Therapeuten wollen in Zukunft weniger Behandlungen machen. Das bedeutet: Von 10 wollen in Zukunft 7 Ärzte und Psycho-Therapeuten weniger Patienten behandeln.",
+        "Einige Ärzte und Psycho-Therapeuten wollen ihre Praxen jeden Tag kürzer öffnen. Und andere wollen keine neuen Patienten mehr behandeln.",
+        "53 Ärzte und Psycho-Therapeuten überlegen sogar: Ob sie ihre Praxis zu-machen.",
+        "Das bedeutet für die Patienten ab dem Jahr 2027: • Es gibt weniger Termine beim Arzt. • Und die Patienten müssen wahrscheinlich noch länger auf einen Arzt-Termin warten."
+      ],
+      "sentence": "Das bedeutet für die Patienten ab dem Jahr 2027: • Es gibt weniger Termine beim Arzt. • Und die Patienten müssen wahrscheinlich noch länger auf einen Arzt-Termin warten.",
+      "sentence_meta": {
+        "paragraph_index": 5,
+        "word_count": 26,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Das",
+          "lemma": "das",
+          "pos": "代词（指示代词）",
+          "meaning": "这"
+        },
+        {
+          "word": "bedeutet",
+          "lemma": "bedeuten",
+          "pos": "动词",
+          "meaning": "意味着"
+        },
+        {
+          "word": "für",
+          "lemma": "für",
+          "pos": "介词（+四格）",
+          "meaning": "对于"
+        },
+        {
+          "word": "die",
+          "lemma": "der Patient",
+          "pos": "冠词（复数·四格）",
+          "meaning": "病人"
+        },
+        {
+          "word": "Patienten",
+          "lemma": "der Patient",
+          "pos": "名词（阳性·复数）",
+          "meaning": "病人"
+        },
+        {
+          "word": "ab",
+          "lemma": "ab",
+          "pos": "介词（+三格）",
+          "meaning": "从……起"
+        },
+        {
+          "word": "dem",
+          "lemma": "das Jahr",
+          "pos": "冠词（中性·三格）",
+          "meaning": "年"
+        },
+        {
+          "word": "Jahr",
+          "lemma": "das Jahr",
+          "pos": "名词（中性·单数）",
+          "meaning": "年"
+        },
+        {
+          "word": "2027",
+          "lemma": "2027",
+          "pos": "数词",
+          "meaning": "2027年"
+        },
+        {
+          "word": "Es",
+          "lemma": "es",
+          "pos": "代词（非人称主语）",
+          "meaning": "（形式主语）"
+        },
+        {
+          "word": "gibt",
+          "lemma": "geben",
+          "pos": "动词",
+          "meaning": "有"
+        },
+        {
+          "word": "weniger",
+          "lemma": "wenig",
+          "pos": "形容词（比较级）",
+          "meaning": "更少的"
+        },
+        {
+          "word": "Termine",
+          "lemma": "der Termin",
+          "pos": "名词（阳性·复数）",
+          "meaning": "预约"
+        },
+        {
+          "word": "beim",
+          "lemma": "bei + dem",
+          "pos": "介词缩合（+三格）",
+          "meaning": "在……处"
+        },
+        {
+          "word": "Arzt",
+          "lemma": "der Arzt",
+          "pos": "名词（阳性·单数）",
+          "meaning": "医生"
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": "并且"
+        },
+        {
+          "word": "müssen",
+          "lemma": "müssen",
+          "pos": "情态动词",
+          "meaning": "必须"
+        },
+        {
+          "word": "wahrscheinlich",
+          "lemma": "wahrscheinlich",
+          "pos": "副词",
+          "meaning": "很可能"
+        },
+        {
+          "word": "noch",
+          "lemma": "noch",
+          "pos": "副词",
+          "meaning": "更"
+        },
+        {
+          "word": "länger",
+          "lemma": "lang",
+          "pos": "形容词（比较级）",
+          "meaning": "更久地"
+        },
+        {
+          "word": "auf",
+          "lemma": "auf",
+          "pos": "介词（+四格）",
+          "meaning": "等待（某事）"
+        },
+        {
+          "word": "einen",
+          "lemma": "der Arzttermin",
+          "pos": "冠词（阳性·四格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Arzt-Termin",
+          "lemma": "der Arzttermin",
+          "pos": "名词（阳性·单数）",
+          "meaning": "医生预约"
+        },
+        {
+          "word": "warten",
+          "lemma": "warten",
+          "pos": "动词",
+          "meaning": "等待"
+        }
+      ],
+      "reference_translation": "对于患者而言，这意味着从2027年起：医生的预约名额会减少，而且患者很可能需要等待更长时间才能看上病。",
+      "grammar_notes": {
+        "skeleton": "Das (主语) bedeutet (谓语) für die Patienten (状语).",
+        "structure": [
+          {
+            "text": "Das bedeutet für die Patienten ab dem Jahr 2027:",
+            "type": "主句",
+            "explanation": "陈述句主句，动词位于第二位，引出后续的解释说明。"
+          },
+          {
+            "text": "Es gibt weniger Termine beim Arzt.",
+            "type": "独立分句",
+            "explanation": "使用 es gibt 结构表示存在，说明预约减少的情况。"
+          },
+          {
+            "text": "Und die Patienten müssen wahrscheinlich noch länger auf einen Arzt-Termin warten.",
+            "type": "并列分句",
+            "explanation": "由 und 连接，包含情态动词 müssen，表示推测性的必然结果。"
+          }
+        ],
+        "points": [
+          {
+            "title": "Es gibt 结构",
+            "explanation": "用于描述客观存在，后面接第四格宾语（weniger Termine），是德语中表达“有”的最常用方式。"
+          },
+          {
+            "title": "情态动词与动词末位",
+            "explanation": "müssen 位于第二位，实义动词 warten 位于句末，构成框型结构，体现了德语动词的语法规则。"
+          },
+          {
+            "title": "介词支配（warten auf + A）",
+            "explanation": "固定搭配，warten 必须与介词 auf 连用，且其后的名词需使用第四格（einen Arzt-Termin）。"
+          },
+          {
+            "title": "易读德语连字符",
+            "explanation": "文中出现的 Arzt-Termin 使用连字符是为了降低阅读难度，标准德语中通常写作 Arzttermin。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-20T20:58:31+08:00"
+      }
+    },
     {
       "id": "2026-12-19",
       "date": "2026-12-19",
