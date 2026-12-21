@@ -1,7 +1,186 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:58:14+08:00",
+  "updated_at": "2026-12-22T00:28:42+08:00",
   "items": [
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:28:42+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Die Menschen in Magdeburg erinnern an die Opfer von dem Anschlag auf den Weihnachts-Markt",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-anhalt-gedenken-magdeburg-100.html",
+      "published": "2026-12-21T12:35:00Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/21/mdrde-85134b84-82fd-4e42-bb2d-c86577382bdd.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Vor 2 Jahren gab es einen Anschlag in der Stadt Magdeburg. 1 Mann ist mit einem Auto in eine Menschen-Menge gefahren. Das ist auf dem Weihnachts-Markt passiert.",
+        "Bei dem Anschlag wurden 6 Menschen getötet. Und viele Menschen wurden verletzt. Am Sonntag haben die Menschen in Magdeburg an die Opfer erinnert.",
+        "Bei der Feier wurden die Namen von den 6 getöteten Menschen vorgelesen. Und es wurden Fotos von diesen Menschen aufgestellt.",
+        "Familien-Mitglieder von den getöteten Menschen haben bei der Feier gesprochen. Sie haben erzählt: • Wir vermissen die getöteten Menschen sehr. • Und wir sind immer noch sehr traurig.",
+        "Auch andere Menschen haben bei der Feier gesprochen. Diese Menschen haben den Anschlag erlebt. Sie haben sich: • bei den Ärzten • und anderen Helfern bedankt.",
+        "Diese Menschen wünschen sich auch in Zukunft Hilfe. Denn vielen Menschen geht es nach dem Anschlag immer noch sehr schlecht. Zum Beispiel haben einige Menschen immer noch große Angst. Diese Menschen brauchen besondere Hilfe von Fach-Leuten. Sie können mit den Fach-Leuten über ihre Angst sprechen. Diese Hilfe soll es öfter geben.",
+        "Roland Weber macht sich für die Rechte von Opfern von schweren Straftaten stark. Roland Weber hat daran erinnert: • Dass immer noch viele Opfer sehr traurig sind. • Dass sie noch große Angst haben. • Und dass sie noch Schmerzen haben.",
+        "Simone Borris ist die Ober-Bürgermeisterin von Magdeburg. Sie hat gesagt: Der 20. Dezember ist für viele Menschen in Magdeburg ein sehr trauriger Tag.",
+        "In Magdeburg gibt es einen besonderen Stein. Der Stein soll an die Opfer von dem Anschlag erinnern. An diesem Stein haben die Menschen Blumen hingelegt.",
+        "Am Abend haben die Menschen eine Lichter-Kette gemacht. Mit der Lichter-Kette wollten die Menschen zeigen: • Wir denken an die Opfer. • Und alle Menschen sollen friedlich zusammen-leben können. Egal, aus welchem Land die Menschen kommen. Und egal, an welchen Gott die Menschen glauben.",
+        "Gemeinsam haben sie: • an die getöteten Menschen • und an die verletzten Menschen gedacht. Auch die Glocken von allen Kirchen in Magdeburg haben geläutet.",
+        "Der Weihnachts-Markt wurde für die Feiern zu-gemacht.",
+        "Am 20. Dezember 2024 ist in Magdeburg ein schrecklicher Anschlag passiert. Der Gerichts-Prozess gegen den Atten-Täter dauerte sehr lange. Jetzt gibt es ein Urteil. Hier können Sie Nachrichten in Leichter Sprache lesen.",
+        "Der Anschlag auf den Weihnachtsmarkt in Magdeburg hat sich zum zweiten Mal gejährt. Die Stadt hat mit einer Gedenkstunde, Kranzniederlegung und Lichterkette an die Opfer und Betroffenen erinnert."
+      ],
+      "sentence": "Roland Weber hat daran erinnert: • Dass immer noch viele Opfer sehr traurig sind. • Dass sie noch große Angst haben. • Und dass sie noch Schmerzen haben.",
+      "sentence_meta": {
+        "paragraph_index": 6,
+        "word_count": 25,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Roland",
+          "lemma": "Roland",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Weber",
+          "lemma": "Weber",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "hat",
+          "lemma": "haben",
+          "pos": "助动词/系动词",
+          "meaning": ""
+        },
+        {
+          "word": "daran",
+          "lemma": "daran",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "erinnert",
+          "lemma": "erinnern",
+          "pos": "动词（可能）",
+          "meaning": ""
+        },
+        {
+          "word": "Dass",
+          "lemma": "dass",
+          "pos": "连词（从属，动词后置）",
+          "meaning": ""
+        },
+        {
+          "word": "immer",
+          "lemma": "immer",
+          "pos": "副词",
+          "meaning": ""
+        },
+        {
+          "word": "noch",
+          "lemma": "noch",
+          "pos": "副词",
+          "meaning": ""
+        },
+        {
+          "word": "viele",
+          "lemma": "viel",
+          "pos": "代词",
+          "meaning": ""
+        },
+        {
+          "word": "Opfer",
+          "lemma": "Opfer",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "sehr",
+          "lemma": "sehr",
+          "pos": "副词",
+          "meaning": ""
+        },
+        {
+          "word": "traurig",
+          "lemma": "traurig",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "sind",
+          "lemma": "sein",
+          "pos": "助动词/系动词",
+          "meaning": ""
+        },
+        {
+          "word": "sie",
+          "lemma": "sie",
+          "pos": "代词",
+          "meaning": ""
+        },
+        {
+          "word": "große",
+          "lemma": "groß",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Angst",
+          "lemma": "Angst",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "haben",
+          "lemma": "haben",
+          "pos": "助动词/系动词",
+          "meaning": ""
+        },
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": ""
+        },
+        {
+          "word": "Schmerzen",
+          "lemma": "Schmerz",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        }
+      ],
+      "reference_translation": "（暂无自动译文，请点击单词查词典，或使用第三步 AI 批改。）",
+      "grammar_notes": {
+        "skeleton": "（自动规则模式无法可靠识别主干，请参考下方结构拆分，或使用“第三步 AI 深度批改”。）",
+        "structure": [
+          {
+            "text": "Roland Weber hat daran erinnert: • Dass immer noch viele Opfer sehr traurig sind. • Dass sie noch große Angst haben. • Und dass sie noch Schmerzen haben",
+            "type": "主句（或主句开头）",
+            "explanation": "陈述句中变位动词位于第二位。"
+          }
+        ],
+        "points": [
+          {
+            "title": "动词第二位原则",
+            "explanation": "德语陈述句中变位动词固定位于第二位，第一位可以是主语、时间状语或其他成分。"
+          }
+        ],
+        "note": "⚠️ 本条解析由规则 + 免费机器翻译自动生成，仅供参考。"
+      },
+      "analysis": {
+        "engine": "fallback",
+        "generated_at": "2026-12-22T00:28:55+08:00"
+      }
+    },
     {
       "id": "2026-12-20",
       "date": "2026-12-20",
