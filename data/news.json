@@ -1,7 +1,189 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T00:28:42+08:00",
+  "updated_at": "2026-12-23T22:32:25+08:00",
   "items": [
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "fetched_at": "2026-12-23T22:32:25+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Die Kloster-Bäckerei St. Michael bekommt einen Preis für Inklusion",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-klosterbaeckerei-inklusion-michael-100.html",
+      "published": "2026-12-23T14:07:18Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/23/mdrde-537a429f-9537-4b0e-b335-ab941da34046.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Panschwitz-Kuckau ist eine Gemeinde im Bundes-Land Sachsen. In Panschwitz-Kuckau gibt es eine Bäckerei. Die Bäckerei heißt: Kloster -Bäckerei St. Michael. Zu der Bäckerei gehört auch ein Café.",
+        "• In der Bäckerei • und in dem Café arbeiten Menschen mit und ohne Behinderung zusammen. Die Mitarbeiter haben verschiedene Aufgaben. Zum Beispiel: • Sie backen Brot und Kuchen. • Und sie bringen den Gästen im Café Getränke und Kuchen.",
+        "6 Menschen mit Behinderung arbeiten regel-mäßig in der Bäckerei und im Café. Und manchmal helfen auch noch mehr Menschen mit Behinderung mit. Zum Beispiel: Wenn sehr viele Gäste im Café sind.",
+        "Menschen mit Behinderung können im Café auch einen Beruf lernen. Sie lernen dort zum Beispiel: • Welche Arbeiten sie in einem Café machen müssen • Oder was in einem Restaurant zu tun ist.",
+        "Für diese inklusive Arbeit hat die Kloster-Bäckerei einen besonderen Preis bekommen. Der Preis heißt: Sächsischer Inklusions-Preis.",
+        "In der Klosterbäckerei St. Michael in Panschwitz-Kuckau arbeiten Menschen mit und ohne Behinderung zusammen. Dafür gab es jetzt einen Preis."
+      ],
+      "sentence": "Sie lernen dort zum Beispiel: • Welche Arbeiten sie in einem Café machen müssen • Oder was in einem Restaurant zu tun ist.",
+      "sentence_meta": {
+        "paragraph_index": 3,
+        "word_count": 21,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Sie",
+          "lemma": "sie",
+          "pos": "代词（复数）",
+          "meaning": "他们（指代残障人士）"
+        },
+        {
+          "word": "lernen",
+          "lemma": "lernen",
+          "pos": "动词",
+          "meaning": "学习"
+        },
+        {
+          "word": "dort",
+          "lemma": "dort",
+          "pos": "副词",
+          "meaning": "在那里"
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词 + 冠词（中性·三格）",
+          "meaning": "例如"
+        },
+        {
+          "word": "Beispiel",
+          "lemma": "das Beispiel",
+          "pos": "名词（中性）",
+          "meaning": "例子"
+        },
+        {
+          "word": "Welche",
+          "lemma": "welch",
+          "pos": "疑问代词",
+          "meaning": "哪些"
+        },
+        {
+          "word": "Arbeiten",
+          "lemma": "die Arbeit",
+          "pos": "名词（阴性·复数）",
+          "meaning": "工作"
+        },
+        {
+          "word": "in",
+          "lemma": "in",
+          "pos": "介词（+三格）",
+          "meaning": "在……里"
+        },
+        {
+          "word": "einem",
+          "lemma": "ein",
+          "pos": "冠词（中性·三格）",
+          "meaning": "一个"
+        },
+        {
+          "word": "Café",
+          "lemma": "das Café",
+          "pos": "名词（中性）",
+          "meaning": "咖啡馆"
+        },
+        {
+          "word": "machen",
+          "lemma": "machen",
+          "pos": "动词",
+          "meaning": "做"
+        },
+        {
+          "word": "müssen",
+          "lemma": "müssen",
+          "pos": "情态动词",
+          "meaning": "必须"
+        },
+        {
+          "word": "Oder",
+          "lemma": "oder",
+          "pos": "连词",
+          "meaning": "或者"
+        },
+        {
+          "word": "was",
+          "lemma": "was",
+          "pos": "疑问代词",
+          "meaning": "什么"
+        },
+        {
+          "word": "Restaurant",
+          "lemma": "das Restaurant",
+          "pos": "名词（中性）",
+          "meaning": "餐厅"
+        },
+        {
+          "word": "zu",
+          "lemma": "zu",
+          "pos": "小品词",
+          "meaning": "与不定式连用"
+        },
+        {
+          "word": "tun",
+          "lemma": "tun",
+          "pos": "动词",
+          "meaning": "做"
+        },
+        {
+          "word": "ist",
+          "lemma": "sein",
+          "pos": "动词",
+          "meaning": "是"
+        }
+      ],
+      "reference_translation": "他们在那里学习，例如：他们必须在咖啡馆做哪些工作，或者在餐厅里要做些什么。",
+      "grammar_notes": {
+        "skeleton": "Sie lernen (主语 + 变位动词) dort (状语) zum Beispiel (状语) : Nebensätze (宾语从句).",
+        "structure": [
+          {
+            "text": "Sie lernen dort zum Beispiel:",
+            "type": "主句",
+            "explanation": "陈述句语序，动词lernen位于第二位。"
+          },
+          {
+            "text": "Welche Arbeiten sie in einem Café machen müssen",
+            "type": "从句（宾语从句）",
+            "explanation": "由疑问词Welche引导，动词müssen置于句末。"
+          },
+          {
+            "text": "Oder was in einem Restaurant zu tun ist.",
+            "type": "从句（宾语从句）",
+            "explanation": "由疑问词was引导，包含zu+不定式结构，表示被动含义。"
+          }
+        ],
+        "points": [
+          {
+            "title": "宾语从句的语序",
+            "explanation": "在德语从句中，变位动词（müssen, ist）必须位于句末。"
+          },
+          {
+            "title": "zu + 不定式表示被动",
+            "explanation": "结构“was ... zu tun ist”相当于“was getan werden muss”，表示“有什么事是必须被做的”。"
+          },
+          {
+            "title": "情态动词在从句中的位置",
+            "explanation": "当从句中有情态动词时，变位动词（müssen）置于句末，原形动词（machen）紧随其后。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-23T22:32:38+08:00"
+      }
+    },
     {
       "id": "2026-12-22",
       "date": "2026-12-22",
