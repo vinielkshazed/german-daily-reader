@@ -1,7 +1,226 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T22:32:25+08:00",
+  "updated_at": "2026-12-24T22:32:43+08:00",
   "items": [
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "fetched_at": "2026-12-24T22:32:43+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Weihnachts-Männer dürfen kostenlos",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-dresden-weihnachtsmaenner-kostenlos-strassenbahn-100.html",
+      "published": "2026-12-23T14:17:43Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/23/mdrde-9c13fa8a-5386-42d9-90b8-3ecc0ca90079.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Am 24. Dezember ist Heiligabend. An diesem Tag gibt es ein besonderes Angebot: • in der Stadt Dresden • und in den Orten um Dresden herum.",
+        "• Weihnachts-Männer • und ihre Helfer dürfen kostenlos mit Bus und Bahn fahren. Das Angebot gilt von: von 14 bis 22 Uhr.",
+        "Sie dürfen mit diesen Fahrzeugen fahren: • mit Bussen, • mit Zügen, • mit Straßen-Bahnen • und mit den Fähren.",
+        "Die Weihnachts-Männer brauchen keine Fahrkarte. Aber müssen sie diese Sachen anhaben: • einen roten Mantel, • eine Mütze • und einen Bart Außerdem müssen sie einen großen Sack mit Geschenken dabei haben.",
+        "Mit weißer Weihnacht und Schlittenfahrt wird es 2026 wieder nichts, aber der Weihnachtsmann kann trotzdem kommen: Der Verkehrsverbund-Oberelbe schenkt allen Weihnachtsmännern und -frauen an Heiligabend einen Freifahrtschein."
+      ],
+      "sentence": "Mit weißer Weihnacht und Schlittenfahrt wird es 2026 wieder nichts, aber der Weihnachtsmann kann trotzdem kommen: Der Verkehrsverbund-Oberelbe schenkt allen Weihnachtsmännern und -frauen an Heiligabend einen Freifahrtschein.",
+      "sentence_meta": {
+        "paragraph_index": 4,
+        "word_count": 27,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Mit",
+          "lemma": "mit",
+          "pos": "介词（+三格）",
+          "meaning": ""
+        },
+        {
+          "word": "weißer",
+          "lemma": "weiß",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Weihnacht",
+          "lemma": "Weihnacht",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": ""
+        },
+        {
+          "word": "Schlittenfahrt",
+          "lemma": "Schlittenfahrt",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "wird",
+          "lemma": "werden",
+          "pos": "助动词 werden（将来时/被动/虚拟）",
+          "meaning": ""
+        },
+        {
+          "word": "es",
+          "lemma": "es",
+          "pos": "代词",
+          "meaning": ""
+        },
+        {
+          "word": "2026",
+          "lemma": "2026",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "wieder",
+          "lemma": "wieder",
+          "pos": "副词",
+          "meaning": ""
+        },
+        {
+          "word": "nichts",
+          "lemma": "nichts",
+          "pos": "代词",
+          "meaning": ""
+        },
+        {
+          "word": "aber",
+          "lemma": "aber",
+          "pos": "连词（并列）",
+          "meaning": ""
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "Weihnachtsmann",
+          "lemma": "Weihnachtsmann",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "kann",
+          "lemma": "können",
+          "pos": "情态动词",
+          "meaning": ""
+        },
+        {
+          "word": "trotzdem",
+          "lemma": "trotzdem",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "kommen",
+          "lemma": "kommen",
+          "pos": "动词（可能）",
+          "meaning": ""
+        },
+        {
+          "word": "Verkehrsverbund-Oberelbe",
+          "lemma": "Verkehrsverbundoberelbe",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "schenkt",
+          "lemma": "schenken",
+          "pos": "动词（可能）",
+          "meaning": ""
+        },
+        {
+          "word": "allen",
+          "lemma": "alle",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Weihnachtsmännern",
+          "lemma": "Weihnachtsmann",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "frauen",
+          "lemma": "Frau",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "an",
+          "lemma": "an",
+          "pos": "介词（+三/四格）",
+          "meaning": ""
+        },
+        {
+          "word": "Heiligabend",
+          "lemma": "Heiligabend",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "einen",
+          "lemma": "einen",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "Freifahrtschein",
+          "lemma": "Freifahrtschein",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        }
+      ],
+      "reference_translation": "（暂无自动译文，请点击单词查词典，或使用第三步 AI 批改。）",
+      "grammar_notes": {
+        "skeleton": "（自动规则模式无法可靠识别主干，请参考下方结构拆分，或使用“第三步 AI 深度批改”。）",
+        "structure": [
+          {
+            "text": "Mit weißer Weihnacht und Schlittenfahrt wird es 2026 wieder nichts",
+            "type": "主句（或主句开头）",
+            "explanation": "陈述句中变位动词位于第二位。"
+          },
+          {
+            "text": "aber der Weihnachtsmann kann trotzdem kommen: Der Verkehrsverbund-Oberelbe schenkt allen Weihnachtsmännern und -frauen an Heiligabend einen Freifahrtschein",
+            "type": "并列成分",
+            "explanation": "并列连词不占位，后接正常语序。"
+          }
+        ],
+        "points": [
+          {
+            "title": "情态动词 + 不定式（框型结构）",
+            "explanation": "情态动词变位后放在第二位，实义动词不定式放在句末（从句中则一起放在末尾）。"
+          },
+          {
+            "title": "被动态 werden + 过去分词（可能）",
+            "explanation": "句中出现 werden 的变位形式和过去分词，可能构成“被……”的被动态。"
+          },
+          {
+            "title": "易读德语（Leichte Sprache）的连字符",
+            "explanation": "长复合词被连字符拆开以便阅读，标准拼写需去掉连字符并把后半部分小写。"
+          }
+        ],
+        "note": "⚠️ 本条解析由规则 + 免费机器翻译自动生成，仅供参考。"
+      },
+      "analysis": {
+        "engine": "fallback",
+        "generated_at": "2026-12-24T22:38:50+08:00"
+      }
+    },
     {
       "id": "2026-12-23",
       "date": "2026-12-23",
