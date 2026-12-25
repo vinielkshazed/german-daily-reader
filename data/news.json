@@ -1,7 +1,171 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T22:32:43+08:00",
+  "updated_at": "2026-12-25T22:26:14+08:00",
   "items": [
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "fetched_at": "2026-12-25T22:26:14+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Der Landtag in Sachsen will über den neuen Haushalts-Plan entscheiden",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-sachsen-haushalt-landtag-dresden-kompromiss-100.html",
+      "published": "2026-12-22T14:13:48Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/22/mdrde-b5fd0bf1-1294-4927-a99f-95484e9a9d25.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Am Dienstag wollen sich die Politiker im Landtag von Sachsen treffen. Dann wollen sie über den neuen Haushalts-Plan sprechen. Sie wollen darüber entscheiden: • Wie viel Geld sie: im Jahr 2027 und im Jahr 2028 ausgeben können. • Und wofür sie Geld ausgeben wollen. Der Haushalts-Plan gilt dann für die nächsten 2 Jahre.",
+        "Die Landes-Regierung von Sachsen will ungefähr 53 Milliarden und 500 Millionen Euro ausgeben. Dafür muss sich das Bundes-Land Sachsen zum 1. Mal neues Geld ausleihen. Das sind ungefähr 1 Milliarden und 400 Millionen Euro. Das bedeutet: Sachsen hat dann viele neue Schulden.",
+        "Einige Parteien finden den neuen Haushalts-Plan gut. Das sind: • die CDU, • die SPD, • die Grünen • und die Linke. Die 4 Parteien haben den Haushalts-Plan gemeinsam ge-ändert. Deshalb kann die Landes-Regierung mehr Geld ausgeben. Das sind ungefähr 500 Millionen Euro.",
+        "Das Geld ist zum Beispiel für diese Dinge: • für Kranken-Häuser, • für Kultur • und für Klima-Schutz.",
+        "• Die Partei AfD • und die Partei BSW finden den neuen Haushalts-Plan nicht gut. Die Politiker von diesen 2 Parteien sagen: Die Landes-Regierung von Sachsen will zu viel Geld ausgeben. Sie soll mehr Geld sparen.",
+        "Mehr als 53 Milliarden Euro wird Sachsen in den nächsten zwei Jahren ausgeben. So viel Geld wie nie. Der Weg zu diesem Haushalt war auch mit schwierigen Debatten verbunden. Vier Fraktionen fanden am Ende Kompromisse."
+      ],
+      "sentence": "Sie wollen darüber entscheiden: • Wie viel Geld sie: im Jahr 2027 und im Jahr 2028 ausgeben können. • Und wofür sie Geld ausgeben wollen.",
+      "sentence_meta": {
+        "paragraph_index": 0,
+        "word_count": 23,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Sie",
+          "lemma": "sie",
+          "pos": "代词（第三人称复数）",
+          "meaning": "他们（指代议员们）"
+        },
+        {
+          "word": "wollen",
+          "lemma": "wollen",
+          "pos": "情态动词",
+          "meaning": "想要"
+        },
+        {
+          "word": "darüber",
+          "lemma": "darüber",
+          "pos": "代词性副词",
+          "meaning": "对此"
+        },
+        {
+          "word": "entscheiden",
+          "lemma": "entscheiden",
+          "pos": "动词",
+          "meaning": "决定"
+        },
+        {
+          "word": "Wie",
+          "lemma": "wie",
+          "pos": "疑问副词",
+          "meaning": "如何/多少"
+        },
+        {
+          "word": "viel",
+          "lemma": "viel",
+          "pos": "形容词/代词",
+          "meaning": "多"
+        },
+        {
+          "word": "Geld",
+          "lemma": "das Geld",
+          "pos": "名词（中性）",
+          "meaning": "钱/资金"
+        },
+        {
+          "word": "im",
+          "lemma": "in + dem",
+          "pos": "介词（+三格）+ 冠词",
+          "meaning": "在...中"
+        },
+        {
+          "word": "Jahr",
+          "lemma": "das Jahr",
+          "pos": "名词（中性）",
+          "meaning": "年"
+        },
+        {
+          "word": "2027",
+          "lemma": "2027",
+          "pos": "数词",
+          "meaning": "2027年"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "和"
+        },
+        {
+          "word": "2028",
+          "lemma": "2028",
+          "pos": "数词",
+          "meaning": "2028年"
+        },
+        {
+          "word": "ausgeben",
+          "lemma": "ausgeben",
+          "pos": "动词（可分）",
+          "meaning": "支出/花费"
+        },
+        {
+          "word": "können",
+          "lemma": "können",
+          "pos": "情态动词",
+          "meaning": "能够"
+        },
+        {
+          "word": "wofür",
+          "lemma": "wofür",
+          "pos": "疑问代词性副词",
+          "meaning": "为何/用于什么"
+        }
+      ],
+      "reference_translation": "他们想要对此做出决定：他们能够在2027年和2028年支出多少钱，以及他们想要把钱花在什么地方。",
+      "grammar_notes": {
+        "skeleton": "Sie wollen entscheiden (主语 + 情态动词 + 动词原形)",
+        "structure": [
+          {
+            "text": "Sie wollen darüber entscheiden:",
+            "type": "主句",
+            "explanation": "陈述句语序，情态动词wollen位于第二位，实义动词entscheiden位于句末。"
+          },
+          {
+            "text": "Wie viel Geld sie im Jahr 2027 und im Jahr 2028 ausgeben können.",
+            "type": "间接疑问从句",
+            "explanation": "作为entscheiden的宾语，从句动词können位于句末。"
+          },
+          {
+            "text": "Und wofür sie Geld ausgeben wollen.",
+            "type": "间接疑问从句",
+            "explanation": "并列的宾语从句，以疑问副词wofür引导，动词wollen位于句末。"
+          }
+        ],
+        "points": [
+          {
+            "title": "动词框结构 (Satzklammer)",
+            "explanation": "在主句中，情态动词 wollen 占据第二位，实义动词 entscheiden 位于句末，形成框架。"
+          },
+          {
+            "title": "间接疑问句语序",
+            "explanation": "当疑问句作为宾语从句时，疑问词（Wie, wofür）位于从句开头，变位动词（können, wollen）必须置于从句末尾。"
+          },
+          {
+            "title": "代词性副词 (Pronominaladverbien)",
+            "explanation": "darüber 和 wofür 用于指代前文提到的事物或询问具体内容，由 wo(r)- + 介词构成。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-25T22:29:29+08:00"
+      }
+    },
     {
       "id": "2026-12-24",
       "date": "2026-12-24",
