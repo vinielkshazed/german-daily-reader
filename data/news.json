@@ -1,7 +1,353 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T22:26:14+08:00",
+  "updated_at": "2026-12-26T21:54:33+08:00",
   "items": [
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "fetched_at": "2026-12-26T21:54:33+08:00",
+      "source": {
+        "id": "tagesschau_einfach",
+        "name": "tagesschau in Einfacher Sprache",
+        "level": "Einfache Sprache",
+        "homepage": "https://www.tagesschau.de/multimedia/sendung/tagesschau_in_einfacher_sprache"
+      },
+      "title": "tagesschau in Einfacher Sprache",
+      "url": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/tse-1568.html",
+      "published": "2026-12-19T05:04:41Z",
+      "audio": {
+        "url": "https://tagesschau-podcast.ard-mcdn.de/audio/2026/1221/TV-20261221-1736-4700.mp3?download=true",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "Themen der Sendung: Mehr Schutz vor russischer Sabotage gefordert, Arbeitnehmer machen Weg für Warnstreiks bei Volkswagen frei, Zweifel um Urheberschaft von Caspar David Friedrich am \"Wanderer über dem Nebelmeer\"-Gemälde, \"Four Seasons\"-Sänger Frankie Valli im Alter von 92 Jahren gestorben, Das Wetter"
+      ],
+      "sentence": "Themen der Sendung: Mehr Schutz vor russischer Sabotage gefordert, Arbeitnehmer machen Weg für Warnstreiks bei Volkswagen frei, Zweifel um Urheberschaft von Caspar David Friedrich am \"Wanderer über dem Nebelmeer\"-Gemälde, \"Four Seasons\"-Sänger Frankie Valli im Alter von 92 Jahren gestorben, Das Wetter",
+      "sentence_meta": {
+        "paragraph_index": 0,
+        "word_count": 43,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Themen",
+          "lemma": "das Thema",
+          "pos": "名词（中性·复数）",
+          "meaning": "主题"
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "冠词（阴性·二格）",
+          "meaning": "的"
+        },
+        {
+          "word": "Sendung",
+          "lemma": "die Sendung",
+          "pos": "名词（阴性）",
+          "meaning": "节目"
+        },
+        {
+          "word": "Mehr",
+          "lemma": "mehr",
+          "pos": "代词/副词",
+          "meaning": "更多"
+        },
+        {
+          "word": "Schutz",
+          "lemma": "der Schutz",
+          "pos": "名词（阳性）",
+          "meaning": "保护"
+        },
+        {
+          "word": "vor",
+          "lemma": "vor",
+          "pos": "介词（+三格）",
+          "meaning": "针对/防范"
+        },
+        {
+          "word": "russischer",
+          "lemma": "russisch",
+          "pos": "形容词",
+          "meaning": "俄罗斯的"
+        },
+        {
+          "word": "Sabotage",
+          "lemma": "die Sabotage",
+          "pos": "名词（阴性）",
+          "meaning": "破坏活动"
+        },
+        {
+          "word": "gefordert",
+          "lemma": "fordern",
+          "pos": "动词（过去分词）",
+          "meaning": "被要求"
+        },
+        {
+          "word": "Arbeitnehmer",
+          "lemma": "der Arbeitnehmer",
+          "pos": "名词（阳性）",
+          "meaning": "雇员"
+        },
+        {
+          "word": "machen",
+          "lemma": "machen",
+          "pos": "动词",
+          "meaning": "制造/使"
+        },
+        {
+          "word": "Weg",
+          "lemma": "der Weg",
+          "pos": "名词（阳性）",
+          "meaning": "道路"
+        },
+        {
+          "word": "für",
+          "lemma": "für",
+          "pos": "介词（+四格）",
+          "meaning": "为了"
+        },
+        {
+          "word": "Warnstreiks",
+          "lemma": "der Warnstreik",
+          "pos": "名词（阳性·复数）",
+          "meaning": "警告性罢工"
+        },
+        {
+          "word": "bei",
+          "lemma": "bei",
+          "pos": "介词（+三格）",
+          "meaning": "在...处"
+        },
+        {
+          "word": "Volkswagen",
+          "lemma": "Volkswagen",
+          "pos": "专有名词",
+          "meaning": "大众汽车"
+        },
+        {
+          "word": "frei",
+          "lemma": "frei",
+          "pos": "形容词",
+          "meaning": "自由的/开放的"
+        },
+        {
+          "word": "Zweifel",
+          "lemma": "der Zweifel",
+          "pos": "名词（阳性）",
+          "meaning": "怀疑"
+        },
+        {
+          "word": "um",
+          "lemma": "um",
+          "pos": "介词（+四格）",
+          "meaning": "关于"
+        },
+        {
+          "word": "Urheberschaft",
+          "lemma": "die Urheberschaft",
+          "pos": "名词（阴性）",
+          "meaning": "作者身份"
+        },
+        {
+          "word": "von",
+          "lemma": "von",
+          "pos": "介词（+三格）",
+          "meaning": "为/之"
+        },
+        {
+          "word": "Caspar",
+          "lemma": "Caspar",
+          "pos": "专有名词",
+          "meaning": "卡斯帕"
+        },
+        {
+          "word": "David",
+          "lemma": "David",
+          "pos": "专有名词",
+          "meaning": "大卫"
+        },
+        {
+          "word": "Friedrich",
+          "lemma": "Friedrich",
+          "pos": "专有名词",
+          "meaning": "弗里德里希"
+        },
+        {
+          "word": "am",
+          "lemma": "an + dem",
+          "pos": "缩合介词",
+          "meaning": "在...上"
+        },
+        {
+          "word": "Wanderer",
+          "lemma": "der Wanderer",
+          "pos": "名词（阳性）",
+          "meaning": "漫游者"
+        },
+        {
+          "word": "über",
+          "lemma": "über",
+          "pos": "介词（+四格）",
+          "meaning": "在...之上"
+        },
+        {
+          "word": "dem",
+          "lemma": "der",
+          "pos": "冠词（中性·三格）",
+          "meaning": "那"
+        },
+        {
+          "word": "Nebelmeer",
+          "lemma": "das Nebelmeer",
+          "pos": "名词（中性）",
+          "meaning": "云海"
+        },
+        {
+          "word": "Gemälde",
+          "lemma": "das Gemälde",
+          "pos": "名词（中性）",
+          "meaning": "画作"
+        },
+        {
+          "word": "Four",
+          "lemma": "Four",
+          "pos": "专有名词",
+          "meaning": "四"
+        },
+        {
+          "word": "Seasons",
+          "lemma": "Seasons",
+          "pos": "专有名词",
+          "meaning": "季节"
+        },
+        {
+          "word": "Sänger",
+          "lemma": "der Sänger",
+          "pos": "名词（阳性）",
+          "meaning": "歌手"
+        },
+        {
+          "word": "Frankie",
+          "lemma": "Frankie",
+          "pos": "专有名词",
+          "meaning": "弗兰基"
+        },
+        {
+          "word": "Valli",
+          "lemma": "Valli",
+          "pos": "专有名词",
+          "meaning": "瓦利"
+        },
+        {
+          "word": "im",
+          "lemma": "in + dem",
+          "pos": "缩合介词",
+          "meaning": "在...中"
+        },
+        {
+          "word": "Alter",
+          "lemma": "das Alter",
+          "pos": "名词（中性）",
+          "meaning": "年龄"
+        },
+        {
+          "word": "92",
+          "lemma": "zweiundneunzig",
+          "pos": "数词",
+          "meaning": "92"
+        },
+        {
+          "word": "Jahren",
+          "lemma": "das Jahr",
+          "pos": "名词（中性·复数）",
+          "meaning": "岁"
+        },
+        {
+          "word": "gestorben",
+          "lemma": "sterben",
+          "pos": "动词（过去分词）",
+          "meaning": "去世"
+        },
+        {
+          "word": "Das",
+          "lemma": "das",
+          "pos": "冠词（中性）",
+          "meaning": "这"
+        },
+        {
+          "word": "Wetter",
+          "lemma": "das Wetter",
+          "pos": "名词（中性）",
+          "meaning": "天气"
+        },
+        {
+          "word": "an",
+          "lemma": "an",
+          "pos": "介词（+三格）",
+          "meaning": "关于/对"
+        }
+      ],
+      "reference_translation": "本期节目主题：要求加强防范俄罗斯的破坏活动；大众汽车雇员为警告性罢工扫清障碍；对《雾海上的漫游者》是否为卡斯帕·大卫·弗里德里希所作存疑；“四季”乐队歌手弗兰基·瓦利以92岁高龄去世；天气预报。",
+      "grammar_notes": {
+        "skeleton": "Themen (主语) sind (谓语，省略) ... (表语/内容)",
+        "structure": [
+          {
+            "text": "Themen der Sendung:",
+            "type": "标题引导",
+            "explanation": "冒号引出后续的列表内容。"
+          },
+          {
+            "text": "Mehr Schutz vor russischer Sabotage gefordert,",
+            "type": "被动语态短语",
+            "explanation": "省略了助动词 werden，表示“被要求”。"
+          },
+          {
+            "text": "Arbeitnehmer machen Weg für Warnstreiks bei Volkswagen frei,",
+            "type": "主谓宾结构",
+            "explanation": "machen...frei 是可分动词结构，表示“扫清障碍”。"
+          },
+          {
+            "text": "Zweifel um Urheberschaft von Caspar David Friedrich am \"Wanderer über dem Nebelmeer\"-Gemälde,",
+            "type": "名词短语",
+            "explanation": "由介词 um 和 an 引导的定语，修饰 Zweifel。"
+          },
+          {
+            "text": "\"Four Seasons\"-Sänger Frankie Valli im Alter von 92 Jahren gestorben,",
+            "type": "状态描述",
+            "explanation": "省略了助动词 ist，表示“已去世”。"
+          },
+          {
+            "text": "Das Wetter",
+            "type": "名词短语",
+            "explanation": "新闻结尾的固定板块。"
+          }
+        ],
+        "points": [
+          {
+            "title": "新闻标题的省略结构",
+            "explanation": "新闻标题常省略助动词（如 werden, sein），以达到简洁明快的效果。"
+          },
+          {
+            "title": "可分动词的框型结构",
+            "explanation": "machen...frei 将动词部分置于句末，体现了德语动词框架的特点。"
+          },
+          {
+            "title": "介词支配格位",
+            "explanation": "如 vor (+D), für (+A), bei (+D), um (+A), an (+D)，需准确掌握介词后的格位变化。"
+          },
+          {
+            "title": "名词复合词",
+            "explanation": "如 Nebelmeer, Warnstreiks，德语通过将名词组合来表达复杂概念。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-26T21:55:04+08:00"
+      }
+    },
     {
       "id": "2026-12-25",
       "date": "2026-12-25",
