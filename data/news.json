@@ -1,7 +1,219 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T21:54:33+08:00",
+  "updated_at": "2026-12-27T22:07:45+08:00",
   "items": [
+    {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "fetched_at": "2026-12-27T22:07:45+08:00",
+      "source": {
+        "id": "dw_langsam",
+        "name": "DW · Langsam gesprochene Nachrichten",
+        "level": "Langsam gesprochen (B2)",
+        "homepage": "https://learngerman.dw.com/de/langsam-gesprochene-nachrichten/s-60040332"
+      },
+      "title": "23.12.2026 – Langsam Gesprochene Nachrichten",
+      "url": "https://learngerman.dw.com/de/23-12-2026-langsam-gesprochene-nachrichten/a-80283735?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+      "published": "Wed, 23 Dec 2026 10:12:00 GMT",
+      "audio": {
+        "url": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/A75108C8_2-podcast-2288-80283735.mp3",
+        "mime": "audio/mpeg",
+        "duration": "05:21"
+      },
+      "paragraphs": [
+        "Die USA und Israel haben nach Angaben von US-Präsident Donald Trump keine konkreten Pläne für erneute Militärschläge gegen den Iran. Das sagte Trump nach seinem ersten persönlichen Treffen mit Israels neuem Ministerpräsidenten Gadi Eisenkot in Florida. Beide seien sich einig, dass der Iran niemals eine Atomwaffe besitzen dürfe. Teheran solle sich besser „benehmen“, warnte Trump. Mit Blick auf den Gazastreifen erklärte Trump, er würde ein erneutes militärisches Vorgehen Israels unterstützen, sollte die radikalislamische Hamas ihre Waffen nicht abgeben.",
+        "Vor dem Inkrafttreten mehrerer Waffenruhen im Ukraine-Krieg hat Präsident Wolodymyr Selenskyj mit US-Präsident Donald Trump telefoniert. Nach dem Gespräch schrieb Selenskyj auf der Plattform X, die Vorbereitungen auf die Feuerpausen über das westliche Weihnachtsfest, Neujahr und das orthodoxe Weihnachten Anfang Januar liefen. Außerdem dankte er Trump und den Amerikanern ausdrücklich für ihre Unterstützung im Abwehrkampf gegen Russland. Selenskyj teilte im Anschluss an das Telefonat auch mit, dass die Ukraine in Kürze die Lieferung neuer Flugabwehrraketen erwarte.",
+        "Pakistan hat erneut Luftangriffe auf Ziele im Nachbarland Afghanistan geflogen. Nach vorläufigen Angaben der dort herrschenden Taliban wurden zwölf Menschen getötet und weitere verletzt. Aus pakistanischen Sicherheitskreisen hieß es, die Angriffe hätten Lagern einer islamistischen Terrorgruppe in der afghanischen Provinz Paktika gegolten. Die Angaben beider Seiten ließen sich nicht unabhängig überprüfen. Seit der Machtübernahme der Taliban 2021 haben sich die Beziehungen zwischen Kabul und Islamabad erheblich verschlechtert. Pakistan wirft Afghanistan vor, Terrorgruppen zu unterstützen. Seit Oktober 2025 fliegt das pakistanische Militär immer wieder Luftangriffe auf afghanisches Gebiet.",
+        "Im Prozess um die Verantwortung für den Tod des argentinischen Fußballstars Diego Maradona sind die drei Hauptangeklagten zu langjährigen Haftstrafen verurteilt worden. Das Gericht in der Nähe von Buenos Aires verurteilte sie zu zehn, neun und acht Jahren Gefängnis sowie einem mehrjährigen Berufsverbot. Insgesamt waren sechs Mitglieder von Maradonas medizinischem Behandlungsteam angeklagt, durch ihr Verhalten zum Tod des Fußballers beigetragen zu haben. Auch die anderen drei wurden verurteilt. Maradona war im November 2020 nach einer Gehirnoperation an Herzversagen gestorben. Er wurde 60 Jahre alt. Die Urteile sind noch nicht rechtskräftig.",
+        "Bei einer Schlammlawine sind in Peru mindestens 31 Menschen ums Leben gekommen. Mehr als 100 weitere Menschen seien verletzt worden, teilten die Behörden mit. Zwei Busse und mehrere Autos wurden den Angaben zufolge auf einer Straße in der südöstlichen Gemeinde San Gabán von dem Erdrutsch erfasst. In die schwer zugängliche Region am Osthang der Anden seien Hubschrauber entsandt worden. Laut Nationalpolizei blockierten Schlamm- und Gesteinsmassen die Straße. In mehreren Ländern Südamerikas spitzt sich die Wetterlage derzeit wegen des Klimaphänomens El Niño zu. Massive Regenfälle haben in der Region zahlreiche Flüsse über die Ufer treten lassen.",
+        "Die US-Filmlegende Clint Eastwood ist im Alter von 96 Jahren gestorben. Wie eine Sprecherin seiner Familie mitteilte, starb der Schauspieler und Regisseur eines natürlichen Todes auf seiner Ranch im kalifornischen Carmel. Eastwood wurde in den 1960er-Jahren mit Western wie „Für eine Handvoll Dollar“ weltberühmt. In den 1970er-Jahren feierte er mit seiner Rolle als harter Polizist in der Krimireihe „Dirty Harry“ weitere Erfolge. Für „Gnadenlos\" und „Million Dollar Baby“ gewann er jeweils zwei Oscars. Noch im Alter von 94 Jahren drehte er das Gerichtsdrama „Juror #2“. Zahlreiche Filmkollegen würdigten Eastwood, darunter Arnold Schwarzenegger und Morgan Freeman."
+      ],
+      "sentence": "Nach dem Gespräch schrieb Selenskyj auf der Plattform X, die Vorbereitungen auf die Feuerpausen über das westliche Weihnachtsfest, Neujahr und das orthodoxe Weihnachten Anfang Januar liefen.",
+      "sentence_meta": {
+        "paragraph_index": 1,
+        "word_count": 26,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Nach",
+          "lemma": "nach",
+          "pos": "介词（+三格）",
+          "meaning": "在……之后"
+        },
+        {
+          "word": "dem",
+          "lemma": "der/die/das",
+          "pos": "冠词（中性·三格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Gespräch",
+          "lemma": "das Gespräch",
+          "pos": "名词（中性）",
+          "meaning": "谈话"
+        },
+        {
+          "word": "schrieb",
+          "lemma": "schreiben",
+          "pos": "动词（过去时）",
+          "meaning": "写道"
+        },
+        {
+          "word": "Selenskyj",
+          "lemma": "Selenskyj",
+          "pos": "专有名词",
+          "meaning": "泽连斯基"
+        },
+        {
+          "word": "auf",
+          "lemma": "auf",
+          "pos": "介词（+三格）",
+          "meaning": "在……上"
+        },
+        {
+          "word": "der",
+          "lemma": "der/die/das",
+          "pos": "冠词（阴性·三格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Plattform",
+          "lemma": "die Plattform",
+          "pos": "名词（阴性）",
+          "meaning": "平台"
+        },
+        {
+          "word": "X",
+          "lemma": "X",
+          "pos": "专有名词",
+          "meaning": "X平台"
+        },
+        {
+          "word": "die",
+          "lemma": "der/die/das",
+          "pos": "冠词（阴性·复数主格）",
+          "meaning": "定冠词"
+        },
+        {
+          "word": "Vorbereitungen",
+          "lemma": "die Vorbereitung",
+          "pos": "名词（阴性·复数）",
+          "meaning": "准备工作"
+        },
+        {
+          "word": "Feuerpausen",
+          "lemma": "die Feuerpause",
+          "pos": "名词（阴性·复数）",
+          "meaning": "停火"
+        },
+        {
+          "word": "über",
+          "lemma": "über",
+          "pos": "介词（+四格）",
+          "meaning": "在……期间"
+        },
+        {
+          "word": "das",
+          "lemma": "das",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "westliche",
+          "lemma": "westlich",
+          "pos": "形容词",
+          "meaning": "西方的"
+        },
+        {
+          "word": "Weihnachtsfest",
+          "lemma": "das Weihnachtsfest",
+          "pos": "名词（中性）",
+          "meaning": "圣诞节"
+        },
+        {
+          "word": "Neujahr",
+          "lemma": "das Neujahr",
+          "pos": "名词（中性）",
+          "meaning": "新年"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "和"
+        },
+        {
+          "word": "orthodoxe",
+          "lemma": "orthodox",
+          "pos": "形容词",
+          "meaning": "东正教的"
+        },
+        {
+          "word": "Weihnachten",
+          "lemma": "das Weihnachten",
+          "pos": "名词（中性）",
+          "meaning": "圣诞节"
+        },
+        {
+          "word": "Anfang",
+          "lemma": "der Anfang",
+          "pos": "名词（阳性）",
+          "meaning": "开始"
+        },
+        {
+          "word": "Januar",
+          "lemma": "der Januar",
+          "pos": "名词（阳性）",
+          "meaning": "一月"
+        },
+        {
+          "word": "liefen",
+          "lemma": "laufen",
+          "pos": "动词（过去时）",
+          "meaning": "进行中"
+        }
+      ],
+      "reference_translation": "谈话结束后，泽连斯基在X平台上写道，关于西方圣诞节、新年以及一月初东正教圣诞节期间停火的准备工作正在进行中。",
+      "grammar_notes": {
+        "skeleton": "Selenskyj schrieb (主语+谓语) die Vorbereitungen liefen (宾语从句主语+谓语)",
+        "structure": [
+          {
+            "text": "Nach dem Gespräch",
+            "type": "介词短语",
+            "explanation": "时间状语，位于句首，导致主句动词schrieb提前至第二位。"
+          },
+          {
+            "text": "schrieb Selenskyj auf der Plattform X,",
+            "type": "主句",
+            "explanation": "主句结构，动词schrieb位于第二位。"
+          },
+          {
+            "text": "die Vorbereitungen auf die Feuerpausen über das westliche Weihnachtsfest, Neujahr und das orthodoxe Weihnachten Anfang Januar liefen.",
+            "type": "宾语从句",
+            "explanation": "由省略了连词dass引导的从句，动词liefen置于句末。"
+          }
+        ],
+        "points": [
+          {
+            "title": "从句动词后置",
+            "explanation": "在宾语从句中，变位动词liefen必须位于从句句末。"
+          },
+          {
+            "title": "省略dass的从句",
+            "explanation": "德语中可以省略连词dass，此时从句语序与主句相同（动词第二位），但本句中liefen在句末，说明这是典型的从句语序，dass被省略。"
+          },
+          {
+            "title": "介词支配",
+            "explanation": "Nach支配三格（dem Gespräch），auf支配四格（die Feuerpausen），体现了德语格位的重要性。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-27T22:08:15+08:00"
+      }
+    },
     {
       "id": "2026-12-26",
       "date": "2026-12-26",
