@@ -1,7 +1,277 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T01:24:46+08:00",
+  "updated_at": "2026-12-30T22:48:58+08:00",
   "items": [
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "fetched_at": "2026-12-30T22:48:58+08:00",
+      "source": {
+        "id": "mdr_leicht",
+        "name": "MDR · Nachrichten in Leichter Sprache",
+        "level": "Leichte Sprache",
+        "homepage": "https://www.mdr.de/nachrichten-leicht/"
+      },
+      "title": "Leichte Sprache: Das ist ab dem Jahr 2027 neu",
+      "url": "https://www.mdr.de/nachrichten-leicht/leichte-sprache-neu-ab-2027-teil-2-100.html",
+      "published": "2026-12-30T13:34:02Z",
+      "audio": {
+        "url": "https://ondemand.unified.mdr.de/mdr/audio/weltweit/2026/12/29/mdrde-3bcd5c40-7987-4d15-a854-d8f806641d93.mp3128.mp3",
+        "mime": "audio/mpeg",
+        "duration": ""
+      },
+      "paragraphs": [
+        "von MDR Barrierefreiheit",
+        "Die Menschen bezahlen Geld für ihren Strom. Einen Teil von dem Geld bekommt der Staat. Dieser Teil heißt: Strom-Steuer.",
+        "Ab dem 1. Januar vom Jahr 2027 will der Staat weniger Strom-Steuer haben. Das bedeutet: Die Menschen müssen dann vielleicht weniger Geld für ihren Strom bezahlen. Auch viele Firmen können dann Geld sparen.",
+        "Die Bundes-Regierung hat gesagt: Die Menschen können ungefähr 2,3 Cent für jede Kilowatt-Stunde Strom sparen. Zum Beispiel: 1 Familie verbraucht im Jahr 3 Tausend Kilowatt-Stunden Strom. Die Familie kann dann im Jahr ungefähr 69 Euro sparen.",
+        "Die neue Regel soll nur für das Jahr 2027 gelten.",
+        "Der Staat bekommt Geld: Wenn Menschen Tabak-Waren kaufen. Dieses Geld heißt: Tabak-Steuer.",
+        "Tabak-Waren sind zum Beispiel: • Zigaretten, • Zigaretten- Tabak Damit können die Menschen selber Zigaretten machen. • Tabak • und Flüssigkeiten für E-Zigaretten. Ab dem 1. Januar vom Jahr 2027 müssen die Menschen mehr Tabak-Steuer für diese Tabak-Waren bezahlen.",
+        "Ab dem 1. März vom Jahr 2027 müssen die Menschen auch mehr Tabak-Steuern dafür bezahlen: • Zigarren, • Zigarillos, • Tabak für Pfeifen • und Tabak für Wasser-Pfeifen",
+        "Außerdem soll die Tabak-Steuer in den nächsten Jahren noch höher werden.",
+        "Zum Beispiel in den Jahren: • 2028, • 2029 • und 2030. Das steht schon in einem Gesetz.",
+        "1 Beispiel für die höhere Tabak-Steuer",
+        "In 1 Packung sind 20 Zigaretten. Bis jetzt ist es so: Der Staat bekommt ungefähr 4 Euro und 5 Cent Tabak-Steuern für diese Packung. Ab Januar vom Jahr 2027 bekommt der Staat mehr Geld. Dann sind es ungefähr 4 Euro und 44 Cent. Das sind 39 Cent mehr Tabak-Steuern für 1 Packung Zigaretten.",
+        "Das bedeutet: Die Menschen müssen für 1 Päckchen Zigaretten immer mehr Geld bezahlen.",
+        "Zum Beispiel: 1 Päckchen Zigaretten kostet jetzt ungefähr 8 Euro und 5 Cent. Ab Januar vom Jahr 2027 kostet 1 Päckchen Zigaretten dann wahrscheinlich: 8 Euro und 77 Cent.",
+        "Und danach soll 1 Päckchen Zigaretten vielleicht so viel Geld kosten: • im Jahr 2028: 9 Euro und 56 Cent, • im Jahr 2029: 10 Euro und 42 Cent • und ab dem Jahr 2030: 11 Euro und 36 Cent. Das hat das Bundes-Finanz-Ministerium gesagt.",
+        "Der Staat bekommt viel Geld, wenn Getränke mit viel Alkohol verkauft werden. Dieses Geld heißt: Alkohol-Steuer.",
+        "Ab dem 1. Januar vom Jahr 2027 müssen die Menschen mehr Alkohol-Steuern bezahlen. Das sind 20 Prozent mehr. Das gilt zum Beispiel für diese Getränke: • Wodka, • Obstler, • Korn • und Rum.",
+        "Der Alkohol wird dann wahrscheinlich teurer",
+        "Zum Beispiel: 1 Flasche mit 700 Milli-Litern Rum hat 40 Prozent Alkohol. Der Staat bekommt ab Januar vom Jahr 2027 ungefähr 90 Cent mehr Alkohol-Steuern für diese Flasche. Die neue Regel für die Alkohol-Steuern steht in einem Gesetz.",
+        "Es gibt auch eine neue Regel für Alkopops",
+        "Alkopops sind Misch-Getränke mit Alkohol. Zum Beispiel: Ein Getränk mit Whisky und Cola ist ein Alkopop.",
+        "Für Alkopops gibt es eine besondere Steuer. Die Steuer heißt: Alkopop-Steuer.",
+        "Bis jetzt gibt es diese Alkopop-Steuer nur für Alkopops, die weniger als 10 Prozent Alkohol haben. Ab dem Jahr 2027 gilt die Alkopop-Steuer auch für Alkopops, die 10 Prozent bis 15 Prozent Alkohol haben. Deshalb müssen die Menschen dann für Alkopops wahrscheinlich mehr Geld bezahlen.",
+        "Zum Beispiel: In einer kleinen Getränke-Dose ist eine Mischung aus Whisky und Cola. Das Getränk hat 10 Prozent Alkohol. Das ist ein Alkopop.",
+        "Der Staat bekommt ab dem Jahr 2027 wahrscheinlich ungefähr 1 Euro mehr Alkohol-Steuern. Das gilt für 1 Dose.",
+        "• In Haar-Shampoo • und Dusch-Gel sind manchmal sehr kleine Teile aus Plastik. Diese kleinen Teile heißen: Mikro-Plastik.",
+        "Beim Duschen fließt das Mikro-Plastik mit dem Wasser in den Abfluss. So kann das Mikro-Plastik auch: • in Flüsse • und Meere kommen. Dort bleibt das Mikro-Plastik oft viele Jahre. Das ist sehr schlecht für die Umwelt.",
+        "Die EU will die Umwelt besser schützen. Deshalb gibt es ab dem 17. Oktober vom Jahr 2027 eine neue Regel. In Haar-Shampoo und Dusch-Gel darf dann nur noch sehr wenig Mikro-Plastik sein. Wie viel Mikro-Plastik das noch sein darf: Hat die EU bestimmt.",
+        "Zum Beispiel: In einer Flasche sind 250 Gramm Haar-Shampoo. In dem Haar-Shampoo müssen dann weniger als 25 Milli-Gramm von diesem Mikro-Plastik sein.",
+        "Wenn in dem Haar-Shampoo mehr Mikro-Plastik ist: Dann dürfen die Firmen das Haar-Shampoo nicht mehr verkaufen. Das gilt auch für Haar-Shampoo, das genau 25 Milli-Gramm von diesem Mikro-Plastik hat. Diese neue Regel gilt besonders für neue Haar-Shampoos und Dusch-Gels.",
+        "Es gibt aber auch Ausnahmen von der neuen Regel. Zum Beispiel: Für Medikamente gibt es andere Regeln.",
+        "Die Stromsteuer sinkt. Für bestimmte planbare Operationen kommt die Zweitmeinungspflicht. Pflegegrad-Punktgrenzen steigen, und der Führerschein-Umtausch geht weiter. Und 2027 bringt viel mehr Änderungen."
+      ],
+      "sentence": "Und danach soll 1 Päckchen Zigaretten vielleicht so viel Geld kosten: • im Jahr 2028: 9 Euro und 56 Cent, • im Jahr 2029: 10 Euro und 42 Cent • und ab dem Jahr 2030: 11 Euro und 36 Cent.",
+      "sentence_meta": {
+        "paragraph_index": 14,
+        "word_count": 37,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "并且/而且"
+        },
+        {
+          "word": "danach",
+          "lemma": "danach",
+          "pos": "代副词",
+          "meaning": "在此之后"
+        },
+        {
+          "word": "soll",
+          "lemma": "sollen",
+          "pos": "情态动词",
+          "meaning": "据说/预计将"
+        },
+        {
+          "word": "1",
+          "lemma": "ein",
+          "pos": "数词",
+          "meaning": "一"
+        },
+        {
+          "word": "Päckchen",
+          "lemma": "das Päckchen",
+          "pos": "名词（中性）",
+          "meaning": "小包/盒"
+        },
+        {
+          "word": "Zigaretten",
+          "lemma": "die Zigarette",
+          "pos": "名词（阴性·复数）",
+          "meaning": "香烟"
+        },
+        {
+          "word": "vielleicht",
+          "lemma": "vielleicht",
+          "pos": "副词",
+          "meaning": "也许/大概"
+        },
+        {
+          "word": "so",
+          "lemma": "so",
+          "pos": "副词",
+          "meaning": "如此/这么"
+        },
+        {
+          "word": "viel",
+          "lemma": "viel",
+          "pos": "不定代词/形容词",
+          "meaning": "多"
+        },
+        {
+          "word": "Geld",
+          "lemma": "das Geld",
+          "pos": "名词（中性）",
+          "meaning": "钱"
+        },
+        {
+          "word": "kosten",
+          "lemma": "kosten",
+          "pos": "动词",
+          "meaning": "花费/价值"
+        },
+        {
+          "word": "im",
+          "lemma": "in + dem",
+          "pos": "介词（缩合词）",
+          "meaning": "在……里"
+        },
+        {
+          "word": "Jahr",
+          "lemma": "das Jahr",
+          "pos": "名词（中性）",
+          "meaning": "年/年份"
+        },
+        {
+          "word": "2028",
+          "lemma": "2028",
+          "pos": "数词",
+          "meaning": "2028年"
+        },
+        {
+          "word": "9",
+          "lemma": "neun",
+          "pos": "数词",
+          "meaning": "9"
+        },
+        {
+          "word": "Euro",
+          "lemma": "der Euro",
+          "pos": "名词（阳性）",
+          "meaning": "欧元"
+        },
+        {
+          "word": "56",
+          "lemma": "sechsundfünfzig",
+          "pos": "数词",
+          "meaning": "56"
+        },
+        {
+          "word": "Cent",
+          "lemma": "der Cent",
+          "pos": "名词（阳性）",
+          "meaning": "欧分"
+        },
+        {
+          "word": "2029",
+          "lemma": "2029",
+          "pos": "数词",
+          "meaning": "2029年"
+        },
+        {
+          "word": "10",
+          "lemma": "zehn",
+          "pos": "数词",
+          "meaning": "10"
+        },
+        {
+          "word": "42",
+          "lemma": "zweiundvierzig",
+          "pos": "数词",
+          "meaning": "42"
+        },
+        {
+          "word": "ab",
+          "lemma": "ab",
+          "pos": "介词（+三格）",
+          "meaning": "从……起"
+        },
+        {
+          "word": "dem",
+          "lemma": "der",
+          "pos": "定冠词（中性·三格）",
+          "meaning": "这/该"
+        },
+        {
+          "word": "2030",
+          "lemma": "2030",
+          "pos": "数词",
+          "meaning": "2030年"
+        },
+        {
+          "word": "11",
+          "lemma": "elf",
+          "pos": "数词",
+          "meaning": "11"
+        },
+        {
+          "word": "36",
+          "lemma": "sechsunddreißig",
+          "pos": "数词",
+          "meaning": "36"
+        }
+      ],
+      "reference_translation": "此后，一包香烟的价格大概将达到这么多：2028年为9欧元56欧分，2029年为10欧元42欧分，而从2030年起将达到11欧元36欧分。",
+      "grammar_notes": {
+        "skeleton": "1 Päckchen Zigaretten (主语) soll (情态动词) so viel Geld (价格宾语) kosten (实义动词)",
+        "structure": [
+          {
+            "text": "Und danach",
+            "type": "连词 + 时间状语",
+            "explanation": "并列连词 Und 位于句首第零位，不占位；代副词 danach 占据句首第一位（前置句位 Vorfeld），充当时间状语。"
+          },
+          {
+            "text": "soll 1 Päckchen Zigaretten vielleicht so viel Geld kosten:",
+            "type": "主句核心",
+            "explanation": "变位情态动词 soll 位于第二位，与句末动词原形 kosten 构成框型结构；主语 1 Päckchen Zigaretten 后置于动词之后；so viel Geld 为 kosten 所修饰的价格成分，冒号引出下文具体数值清单。"
+          },
+          {
+            "text": "• im Jahr 2028: 9 Euro und 56 Cent,",
+            "type": "列举同位补充分支一",
+            "explanation": "介词短语 im Jahr 2028 作时间状语，后接冒号引出具体价格数字 9 Euro und 56 Cent。"
+          },
+          {
+            "text": "• im Jahr 2029: 10 Euro und 42 Cent",
+            "type": "列举同位补充分支二",
+            "explanation": "平行并列项，指明 2029 年的具体金额。"
+          },
+          {
+            "text": "• und ab dem Jahr 2030: 11 Euro und 36 Cent.",
+            "type": "列举同位补充分支三",
+            "explanation": "由并列连词 und 连接的最后一项列举，介词短语 ab dem Jahr 2030 表起始时间点，后接对应年份起的金额。"
+          }
+        ],
+        "points": [
+          {
+            "title": "情态动词 sollen 的框型结构与语意功能",
+            "explanation": "情态动词 soll 处于句中动词第二位，实义动词原形 kosten 放在后置句位（右括号），二者形成典型动词框。此处 sollen 并非表达道德或强制性“应该”，而是表达官方预估或据称计划（“据说/预计会……”）。"
+          },
+          {
+            "title": "连词 Und 与语序（倒装）",
+            "explanation": "并列连词 und 属于第零位连词，不占用句序位置；紧随其后的代副词 danach 占据了第一位（Vorfeld），因此变位动词 soll 必须紧跟在第二位，主语 1 Päckchen Zigaretten 发生主谓倒装，顺延至第三位。"
+          },
+          {
+            "title": "数量与无介词物量短语（量词表达）",
+            "explanation": "在“1 Päckchen Zigaretten”中，量词 Päckchen 直接后接被修饰名词 Zigaretten，两者同格或直接并列，中间不需要加介词 von，这是德语中度量衡与包装容器的常用结构（例如：ein Glas Wasser, zwei Kilo Äpfel）。"
+          },
+          {
+            "title": "时间介词 im 与 ab 的支配格",
+            "explanation": "im 是 in dem 的缩合，后接第三格（im Jahr），表示“在某一年”；ab 表示“从……起”，后接带冠词的名词时通常支配第三格（ab dem Jahr 2030）。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.8-flash",
+        "generated_at": "2026-12-30T22:51:21+08:00"
+      }
+    },
     {
       "id": "2026-12-29",
       "date": "2026-12-29",
