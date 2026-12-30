@@ -253,7 +253,7 @@ _PH = "\u2063"  # 不可见占位符，临时替换“不是句末的点”
 ABBREVIATIONS = [
     "z. B.", "u. a.", "d. h.", "v. a.", "o. ä.", "s. o.", "s. u.", "u. U.", "z. T.",
     "i. d. R.", "u. v. m.", "u. Ä.", "v. Chr.", "n. Chr.", "a. D.", "i. A.",
-    "bzw.", "ca.", "Dr.", "Prof.", "Nr.", "usw.", "etc.", "vgl.", "evtl.", "ggf.",
+    "bzw.", "ca.", "Dr.", "Prof.", "Mr.", "Mrs.", "Ms.", "Nr.", "usw.", "etc.", "vgl.", "evtl.", "ggf.",
     "inkl.", "exkl.", "Mio.", "Mrd.", "Tsd.", "St.", "Str.", "Jh.", "Jhd.", "Abs.",
     "Art.", "Hr.", "Fr.", "Hrsg.", "geb.", "gest.", "Tel.", "bspw.", "sog.", "zzgl.",
     "Std.", "Min.", "Sek.", "max.", "min.", "Jan.", "Feb.", "Apr.", "Aug.", "Sept.",
@@ -278,8 +278,12 @@ _ORDINAL_RE = re.compile(
     rf"Halbjahr|Juli|[a-zäöüß(]))"
 )
 _INITIAL_RE = re.compile(r"(?<![^\W\d_])([A-ZÄÖÜ])\.(?=\s+[A-ZÄÖÜ][a-zäöüß])")  # "A. Merkel"
-_SPLIT_RE = re.compile(r"[.!?…]+[\"'“”»«’)\]]*(?=\s+[\"'„“‚»«(\[]?[A-ZÄÖÜ0-9])")
-_END_RE = re.compile(r"[.!?…][\"'“”»«’)\]]*$")
+_SOCIAL_X_PREFIX_RE = re.compile(r"\b(?:Plattform|Netzwerk|auf|bei) $", re.I)
+_CLOSING_PUNCTUATION = r"[\"'“”»«’‘›‹)\]]*"
+_SENTENCE_BREAK_RE = re.compile(rf"[.!?…]+{_CLOSING_PUNCTUATION}(?=\s|$)")
+_END_RE = re.compile(rf"(?:[!?]|(?<!\.)\.){_CLOSING_PUNCTUATION}$")
+_LIST_RE = re.compile(r"[•●▪◦‣⁃]|\bThemen der Sendung\s*:|(?:^|\s)[+|](?=\s|$)", re.I)
+_INCOMPLETE_END_RE = re.compile(rf"\b(?:Mr|Mrs|Ms|Dr|Prof|Nr|ca)\.{_CLOSING_PUNCTUATION}$", re.I)
 TOKEN_RE = re.compile(r"\d+(?:[.,]\d+)*|[^\W\d_]+(?:[-‐'’][^\W_]+)*")
 
 
@@ -290,6 +294,19 @@ def clean_text(s: str) -> str:
     return s
 
 
+def starts_sentence(text: str) -> bool:
+    first = text.lstrip(" \t\"'„“‚»«‘‹›([")[:1]
+    return first.isupper() or first.isdigit()
+
+
+def protect_initial(match: re.Match[str]) -> str:
+    # In "... auf der Plattform X. Söder ...", X is the last word of the sentence.
+    initial = match.group(1)
+    if initial == "X" and _SOCIAL_X_PREFIX_RE.search(match.string[:match.start()]):
+        return match.group(0)
+    return initial + _PH
+
+
 def split_sentences(text: str) -> list[str]:
     """德语断句：保护缩写、序数词、姓名首字母后再按句末标点切分。"""
     text = clean_text(text)
@@ -297,11 +314,12 @@ def split_sentences(text: str) -> list[str]:
         return []
     protected = _ABBR_RE.sub(lambda m: m.group(0).replace(".", _PH), text)
     protected = _ORDINAL_RE.sub(lambda m: m.group(1) + _PH, protected)
-    protected = _INITIAL_RE.sub(lambda m: m.group(1) + _PH, protected)
+    protected = _INITIAL_RE.sub(protect_initial, protected)
     out, start = [], 0
-    for m in _SPLIT_RE.finditer(protected):
-        out.append(protected[start:m.end()])
-        start = m.end()
+    for match in _SENTENCE_BREAK_RE.finditer(protected):
+        if starts_sentence(protected[match.end():]):
+            out.append(protected[start:match.end()])
+            start = match.end()
     out.append(protected[start:])
     return [s.replace(_PH, ".").strip() for s in out if s.strip()]
 
@@ -325,25 +343,29 @@ def unique_tokens(sentence: str) -> list[str]:
 
 
 def is_complete_sentence(s: str) -> bool:
-    return bool(_END_RE.search(s)) and (s[:1].isupper() or s[:1].isdigit() or s[:1] in "\"„“‚»«(")
+    return (starts_sentence(s) and bool(_END_RE.search(s))
+            and not _INCOMPLETE_END_RE.search(s) and not _LIST_RE.search(s))
 
 
 def choose_sentence(paragraphs: list[str]) -> Selection | None:
-    """优先：MIN_WORDS < 词数 ≤ IDEAL_MAX 中最长的；其次：超长句中最短的；再次：最长句。"""
-    cands: list[tuple[str, int, int, bool]] = []
-    for pi, p in enumerate(paragraphs):
-        for s in split_sentences(p):
-            cands.append((s, pi, count_words(s), is_complete_sentence(s)))
-    if not cands:
+    """优先选择合适长度的完整单句，其次选择更长或较短的完整单句。"""
+    candidates: list[Selection] = []
+    for index, paragraph in enumerate(paragraphs):
+        # 列表原样保留在正文里，避免把列表项、标题和从句拼成精读句。
+        if _LIST_RE.search(paragraph):
+            continue
+        for sentence in split_sentences(paragraph):
+            if is_complete_sentence(sentence):
+                candidates.append(Selection(sentence, index, count_words(sentence)))
+    if not candidates:
         return None
-    pool = [c for c in cands if c[3]] or cands
-    long_ones = [c for c in pool if c[2] > MIN_WORDS]
+    long_ones = [item for item in candidates if item.long_enough]
     if long_ones:
-        best = max(long_ones, key=lambda c: (c[2] <= IDEAL_MAX_WORDS,
-                                             c[2] if c[2] <= IDEAL_MAX_WORDS else -c[2]))
-    else:
-        best = max(pool, key=lambda c: c[2])
-    return Selection(best[0], best[1], best[2])
+        return max(long_ones, key=lambda item: (
+            item.word_count <= IDEAL_MAX_WORDS,
+            item.word_count if item.word_count <= IDEAL_MAX_WORDS else -item.word_count,
+        ))
+    return max(candidates, key=lambda item: item.word_count)
 
 
 # --------------------------------------------------------------------------- #
