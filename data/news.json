@@ -1,7 +1,225 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:02:05+08:00",
+  "updated_at": "2026-12-31T22:59:39+08:00",
   "items": [
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "fetched_at": "2026-12-31T22:59:39+08:00",
+      "source": {
+        "id": "dw_langsam",
+        "name": "DW · Langsam gesprochene Nachrichten",
+        "level": "Langsam gesprochen (B2)",
+        "homepage": "https://learngerman.dw.com/de/langsam-gesprochene-nachrichten/s-60040332"
+      },
+      "title": "22.12.2026 – Langsam Gesprochene Nachrichten",
+      "url": "https://learngerman.dw.com/de/22-12-2026-langsam-gesprochene-nachrichten/a-80274776?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+      "published": "Tue, 22 Dec 2026 11:26:00 GMT",
+      "audio": {
+        "url": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/B267F6FE_2-podcast-2288-80274776.mp3",
+        "mime": "audio/mpeg",
+        "duration": "09:33"
+      },
+      "paragraphs": [
+        "Der US-Kongress hat ein Gesetzespaket beschlossen, das den Zugang Chinas zu leistungsstarken KI-Chips weiter einschränken soll. Nach dem Senat stimmte auch das Repräsentantenhaus parteiübergreifend ohne Gegenstimmen dafür. Die Unterschrift von Präsident Donald Trump steht noch aus. Vorgesehen sind unter anderem strengere Exportkontrollen und Maßnahmen zur Nachverfolgung von Chips. Die Beschränkungen könnten auch europäische Zulieferer wie den niederländischen Chipausrüster ASML treffen. Die EU-Kommission kritisierte die geplante Ausweitung der US-Exportkontrollen auf Unternehmen in Drittstaaten. Auch die Regierung in Peking verurteilte die Gesetze und kündigte „entschlossene Maßnahmen“ an.",
+        "Israel entsendet erstmals einen Botschafter nach Marokko. Wie der israelische Außenminister Jair Lapid mitteilte, soll der 71-jährige Meir Cohen den Posten Mitte kommenden Jahres übernehmen. Cohen war als Kind von Marokko nach Israel ausgewandert. Erst vergangene Woche hatte Marokko die Entsendung seiner ersten Botschafterin nach Israel angekündigt. Beide Länder hatten 2020 unter Vermittlung der USA im Rahmen der sogenannten Abraham-Abkommen ihre Beziehungen normalisiert. 2023 erkannte Israel die Souveränität Marokkos über die umstrittene Westsahara an. Marokko hatte mit der Ernennung einer Botschafterin bis zur Ablösung der rechtsreligiösen Regierung von Benjamin Netanjahu gewartet.",
+        "US-Präsident Donald Trump empfängt am heutigen Dienstag Israels neuen Ministerpräsidenten Gadi Eisenkot zu einem ersten persönlichen Treffen auf seinem Anwesen Mar-a-Lago im US-Bundesstaat Florida. Im Mittelpunkt der Gespräche dürften die Konflikte im Nahen Osten stehen. Beide Regierungschefs wollen verhindern, dass der Iran in den Besitz von Atomwaffen gelangt. Anders als sein Amtsvorgänger Benjamin Netanjahu sieht Eisenkot derzeit jedoch keinen Anlass für weitere Militärschläge. Ein weiteres Thema dürfte die Umsetzung von Trumps Friedensplan für den Gazastreifen sein. Eisenkot knüpft den Wiederaufbau an die Entwaffnung der islamistischen Hamas. Auch die Siedlergewalt im Westjordanland sowie die Lage im Libanon und in Syrien dürften zur Sprache kommen.",
+        "Der UN-Sicherheitsrat hat sich auf eine Übergangslösung für die Nachfolge von Generalsekretär António Guterres geeinigt. Das Gremium nominierte die aus Guyana stammende UN-Diplomatin Catherine Pollard als Interims-Generalsekretärin für den Zeitraum vom 1. Januar bis zum 28. Februar 2027. Die Zustimmung der UN-Generalversammlung steht noch aus. Die Suche nach einem dauerhaften Nachfolger für Guterres ist wegen Unstimmigkeiten zwischen den Vetomächten im Sicherheitsrat festgefahren. Guterres scheidet zum Jahresende nach zwei fünfjährigen Amtszeiten aus. Die Bundesregierung hatte zuvor auf eine Einigung gedrängt und betont, dass eine Übergangslösung nicht zum Dauerzustand werden dürfe.",
+        "Mehr als sechs Jahre nach der verheerenden Explosion im Hafen von Beirut geht die libanesische Justiz gegen die damalige Staats- und Militärführung vor. Nach Angaben aus Justizkreisen leitete Ermittlungsrichter Tarek Bitar ein Verfahren gegen Ex-Präsident Michel Aoun ein und erließ Haftbefehle gegen Ex-Regierungschef Hassan Diab sowie weitere frühere Amtsträger. Neun ranghohe ehemalige Vertreter des Militärs und der Sicherheitsbehörden wurden festgenommen. Ministerpräsident Nawaf Salam begrüßte das Vorgehen. Bei der Explosion im August 2020 kamen mehr als 220 Menschen ums Leben, über 6500 wurden verletzt. Bislang wurde niemand wegen seiner Verantwortung für die Katastrophe verurteilt.",
+        "Die Verhandlungen der EU-Staaten über neue Herkunftsregeln für Industrieprodukte und CO2-Vorgaben für Autos sind gescheitert. Die irische EU-Ratspräsidentschaft gab ihre Vermittlungsbemühungen nach sechs Monaten auf. Die geplanten Gesetze sollen die europäische Industrie stärken und den Klimaschutz voranbringen. Umstritten ist unter anderem, inwieweit Bauteile aus Japan und Südkorea bei Autos mit dem Herkunftsmerkmal „Made in Europe“ zulässig sein sollen. Uneinigkeit herrscht auch darüber, in welchem Umfang Fahrzeuge mit alternativen Kraftstoffen als emissionsfrei angerechnet werden dürfen. Litauen übernimmt im Januar den EU-Ratsvorsitz und damit auch die Vermittlung in den Verhandlungen."
+      ],
+      "sentence": "Nach Angaben aus Justizkreisen leitete Ermittlungsrichter Tarek Bitar ein Verfahren gegen Ex-Präsident Michel Aoun ein und erließ Haftbefehle gegen Ex-Regierungschef Hassan Diab sowie weitere frühere Amtsträger.",
+      "sentence_meta": {
+        "paragraph_index": 4,
+        "word_count": 26,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Nach",
+          "lemma": "nach",
+          "pos": "介词（+三格）",
+          "meaning": "根据，依照"
+        },
+        {
+          "word": "Angaben",
+          "lemma": "die Angabe",
+          "pos": "名词（复数）",
+          "meaning": "信息，陈述"
+        },
+        {
+          "word": "aus",
+          "lemma": "aus",
+          "pos": "介词（+三格）",
+          "meaning": "来自"
+        },
+        {
+          "word": "Justizkreisen",
+          "lemma": "der Justizkreis",
+          "pos": "名词（复数）",
+          "meaning": "司法界"
+        },
+        {
+          "word": "leitete",
+          "lemma": "einleiten",
+          "pos": "动词（过去时）",
+          "meaning": "启动，发起"
+        },
+        {
+          "word": "Ermittlungsrichter",
+          "lemma": "der Ermittlungsrichter",
+          "pos": "名词（阳性）",
+          "meaning": "预审法官"
+        },
+        {
+          "word": "Tarek",
+          "lemma": "Tarek",
+          "pos": "专有名词",
+          "meaning": "塔雷克（人名）"
+        },
+        {
+          "word": "Bitar",
+          "lemma": "Bitar",
+          "pos": "专有名词",
+          "meaning": "比塔尔（姓氏）"
+        },
+        {
+          "word": "ein",
+          "lemma": "einleiten",
+          "pos": "动词前缀",
+          "meaning": "（与leitete构成可分动词）"
+        },
+        {
+          "word": "Verfahren",
+          "lemma": "das Verfahren",
+          "pos": "名词（中性）",
+          "meaning": "诉讼程序"
+        },
+        {
+          "word": "gegen",
+          "lemma": "gegen",
+          "pos": "介词（+四格）",
+          "meaning": "针对"
+        },
+        {
+          "word": "Ex-Präsident",
+          "lemma": "der Ex-Präsident",
+          "pos": "名词（阳性）",
+          "meaning": "前总统"
+        },
+        {
+          "word": "Michel",
+          "lemma": "Michel",
+          "pos": "专有名词",
+          "meaning": "米歇尔（人名）"
+        },
+        {
+          "word": "Aoun",
+          "lemma": "Aoun",
+          "pos": "专有名词",
+          "meaning": "奥恩（姓氏）"
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词",
+          "meaning": "和，并"
+        },
+        {
+          "word": "erließ",
+          "lemma": "erlassen",
+          "pos": "动词（过去时）",
+          "meaning": "发布，签发"
+        },
+        {
+          "word": "Haftbefehle",
+          "lemma": "der Haftbefehl",
+          "pos": "名词（复数）",
+          "meaning": "逮捕令"
+        },
+        {
+          "word": "Ex-Regierungschef",
+          "lemma": "der Ex-Regierungschef",
+          "pos": "名词（阳性）",
+          "meaning": "前政府首脑"
+        },
+        {
+          "word": "Hassan",
+          "lemma": "Hassan",
+          "pos": "专有名词",
+          "meaning": "哈桑（人名）"
+        },
+        {
+          "word": "Diab",
+          "lemma": "Diab",
+          "pos": "专有名词",
+          "meaning": "迪亚布（姓氏）"
+        },
+        {
+          "word": "sowie",
+          "lemma": "sowie",
+          "pos": "连词",
+          "meaning": "以及"
+        },
+        {
+          "word": "weitere",
+          "lemma": "weit",
+          "pos": "形容词",
+          "meaning": "其他的"
+        },
+        {
+          "word": "frühere",
+          "lemma": "früh",
+          "pos": "形容词",
+          "meaning": "早先的，前任的"
+        },
+        {
+          "word": "Amtsträger",
+          "lemma": "der Amtsträger",
+          "pos": "名词（复数）",
+          "meaning": "公职人员"
+        }
+      ],
+      "reference_translation": "根据司法界的消息，预审法官塔雷克·比塔尔对前总统米歇尔·奥恩启动了诉讼程序，并对前政府首脑哈桑·迪亚布及其他前公职人员签发了逮捕令。",
+      "grammar_notes": {
+        "skeleton": "Ermittlungsrichter Tarek Bitar (主语) leitete (变位动词) ein Verfahren (宾语) ein (可分前缀).",
+        "structure": [
+          {
+            "text": "Nach Angaben aus Justizkreisen",
+            "type": "介词短语",
+            "explanation": "位于句首，作状语，表示信息来源，引起倒装。"
+          },
+          {
+            "text": "leitete Ermittlungsrichter Tarek Bitar ein Verfahren gegen Ex-Präsident Michel Aoun ein",
+            "type": "主句（第一部分）",
+            "explanation": "动词第二位原则，主语位于动词后，构成可分动词einleiten的框型结构。"
+          },
+          {
+            "text": "und erließ Haftbefehle gegen Ex-Regierungschef Hassan Diab sowie weitere frühere Amtsträger.",
+            "type": "主句（第二部分）",
+            "explanation": "由und连接的并列句，省略了主语，动词erließ位于第二位。"
+          }
+        ],
+        "points": [
+          {
+            "title": "动词第二位与倒装",
+            "explanation": "当状语“Nach Angaben...”置于句首时，主句动词“leitete”必须紧随其后，主语“Ermittlungsrichter...”被推迟到动词之后。"
+          },
+          {
+            "title": "可分动词的框型结构",
+            "explanation": "动词“einleiten”在过去时中，前缀“ein”被置于句末，与变位动词“leitete”共同构成框架，包裹住宾语“ein Verfahren”。"
+          },
+          {
+            "title": "介词支配（Dativ/Akkusativ）",
+            "explanation": "“nach”和“aus”支配第三格（Dativ），故“Angaben”和“Justizkreisen”使用三格形式；“gegen”支配第四格（Akkusativ），故后接宾语均使用四格。"
+          }
+        ]
+      },
+      "analysis": {
+        "engine": "gemini-3.1-flash-lite",
+        "generated_at": "2026-12-31T23:02:59+08:00"
+      }
+    },
     {
       "id": "2026-12-30",
       "date": "2026-12-30",
