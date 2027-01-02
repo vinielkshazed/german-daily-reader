@@ -1,7 +1,223 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T23:29:28+08:00",
+  "updated_at": "2027-01-02T22:11:22+08:00",
   "items": [
+    {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "fetched_at": "2027-01-02T22:11:22+08:00",
+      "source": {
+        "id": "dw_langsam",
+        "name": "DW · Langsam gesprochene Nachrichten",
+        "level": "Langsam gesprochen (B2)",
+        "homepage": "https://learngerman.dw.com/de/langsam-gesprochene-nachrichten/s-60040332"
+      },
+      "title": "17.12.2026 – Langsam Gesprochene Nachrichten",
+      "url": "https://learngerman.dw.com/de/17-12-2026-langsam-gesprochene-nachrichten/a-80247780?maca=de-DKpodcast_lgn_de-2288-xml-mrss",
+      "published": "Thu, 17 Dec 2026 11:09:00 GMT",
+      "audio": {
+        "url": "https://radiodownloaddw-a.akamaihd.net/Events/podcasts/de/2288_DKpodcast_lgn_de/3C8374AE_2-podcast-2288-80247780.mp3",
+        "mime": "audio/mpeg",
+        "duration": "08:09"
+      },
+      "paragraphs": [
+        "Nach eigenständigen Hacker-Angriffen durch Künstliche Intelligenz (KI) ziehen vier Bundesstaaten in den USA vor Gericht. Sie wollen stärkere Sicherheitsvorkehrungen bei fortgeschrittenen KI-Modellen durchsetzen. Die Klage richtet sich gegen die KI-Schwergewichte OpenAI und Anthropic, die Tech-Riesen Google und Meta, Elon Musks Weltraum- und KI-Firma SpaceX sowie mehrere chinesische Unternehmen. In der Klageschrift werfen die US-Bundesstaaten den Entwicklerfirmen unter anderem vor, sie hätten ohne ausreichenden Schutz der Öffentlichkeit gefährliche KI geschaffen. Die Unternehmen spielten „russisches Roulette“ mit den Leben von Menschen, kritisieren die Staaten New Mexico, Rhode Island, Kentucky und New Hampshire.",
+        "Der dänische Militärnachrichtendienst warnt vor der wachsenden Gefahr einer militärischen Eskalation zwischen Russland und der NATO im Ostseeraum. In der jährlichen Bedrohungsbewertung des Geheimdienstes heißt es, in keiner anderen Region sei das Risiko eines russischen Militäreinsatzes gegen die NATO so hoch. Auch die Gefahr, dass Dänemark direkt in einen Krieg mit Russland hineingezogen werde, sei dort am größten. Weiter schreibt der Dienst, trotz der Belastungen durch den Krieg gegen die Ukraine baue Russland neue Kasernen und Militärdepots. Für 2027 rechnen die Experten mit der Stationierung weiterer russischer Kampfflugzeuge im und um den Ostseeraum. Insbesondere in der russischen Exklave Kaliningrad verstärke Moskau seine militärische Präsenz.",
+        "Vertreter der deutschen Bundesregierung und der Bundeswehr haben erstmals als Beobachter an einer französischen Atomübung teilgenommen. Sie hätten das Manöver „an Bord eines französischen Tankflugzeugs“ verfolgt, sagte ein Sprecher des Bundesverteidigungsministeriums in Berlin. Es sei keine aktive Übungsteilnahme gewesen, sondern ein Expertenaustausch. Vor dem Hintergrund der Abkehr der USA vom Multilateralismus hatte Frankreichs Präsident Emmanuel Macron den europäischen Partnern im März eine verstärkte Zusammenarbeit bei der nuklearen Abschreckung angeboten. Deutschland zählte zu den ersten Staaten, die darauf eingingen. Mittlerweile haben sich zehn Länder der Initiative angeschlossen, die den NATO-Schutzschirm ergänzen soll.",
+        "Der frühere Bundesarbeitsminister Hubertus Heil soll künftig an der Seite von Manuela Schwesig an der Spitze der Sozialdemokratischen Partei Deutschlands (SPD) stehen. SPD-Präsidium und -Vorstand nominierten den 54-Jährigen einstimmig für die künftige Doppelspitze der Partei. Über die Neuaufstellung entscheidet nun ein Bundesparteitag Mitte Januar in Bremen. Die Neuwahl war durch den Rücktritt der Co-Vorsitzenden und damaligen Arbeitsministerin Bärbel Bas im Oktober ausgelöst worden. Schwesig, die Ministerpräsidentin im ostdeutschen Bundesland Mecklenburg-Vorpommern ist, erklärte in sozialen Netzwerken, sie wolle mit Heil für Freiheit, Gerechtigkeit und Solidarität kämpfen.",
+        "Der spanische Ökonom Pablo Hernández de Cos wird neuer Präsident der Europäischen Zentralbank (EZB). Die Staats- und Regierungschefs der EU ernannten den 55-Jährigen bei ihrem Treffen in Brüssel offiziell zum Nachfolger der Französin Christine Lagarde, wie der Rat der EU-Länder mitteilte. EU-Ratspräsident António Costa gratulierte Hernández de Cos im Onlinedienst X. Der Euro sei bei dem Spanier „in guten Händen“, schrieb Costa. Lagarde tritt zum 7. Februar vorzeitig von ihrem EZB-Chefposten zurück. Sie wechselt an die Spitze des Weltwirtschaftsforums im schweizerischen Davos.",
+        "Die EU-Kommission hat Indien und Ägypten in eine Gruppe von Ländern aufgenommen, die Altmetall aus der Europäischen Union importieren dürfen. Sie veröffentlichte in Brüssel zudem erstmals eine Liste von 25 Drittländern, in die alle oder bestimmte Arten von Abfall ausgeführt werden können. Die Staaten sind von einem allgemeinen Verbot ausgenommen, das ab Mai 2027 für den Abfall-Export in Länder außerhalb der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) gilt. Indien und Ägypten hatten sich in Brüssel dafür eingesetzt, auch künftig Altmetall aus der EU zu erhalten, welches dann eingeschmolzen und wiederverwendet werden kann."
+      ],
+      "sentence": "Die Staats- und Regierungschefs der EU ernannten den 55-Jährigen bei ihrem Treffen in Brüssel offiziell zum Nachfolger der Französin Christine Lagarde, wie der Rat der EU-Länder mitteilte.",
+      "sentence_meta": {
+        "paragraph_index": 4,
+        "word_count": 28,
+        "meets_min_words": true
+      },
+      "vocab_list": [
+        {
+          "word": "Die",
+          "lemma": "die",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "Staats",
+          "lemma": "Staat",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "und",
+          "lemma": "und",
+          "pos": "连词（并列）",
+          "meaning": ""
+        },
+        {
+          "word": "Regierungschefs",
+          "lemma": "Regierungschef",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "der",
+          "lemma": "der",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "EU",
+          "lemma": "EU",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "ernannten",
+          "lemma": "ernannt",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "den",
+          "lemma": "den",
+          "pos": "冠词",
+          "meaning": ""
+        },
+        {
+          "word": "55",
+          "lemma": "55",
+          "pos": "数词",
+          "meaning": ""
+        },
+        {
+          "word": "Jährigen",
+          "lemma": "Jährige",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "bei",
+          "lemma": "bei",
+          "pos": "介词（+三格）",
+          "meaning": ""
+        },
+        {
+          "word": "ihrem",
+          "lemma": "ihr",
+          "pos": "代词",
+          "meaning": ""
+        },
+        {
+          "word": "Treffen",
+          "lemma": "Treffen",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "in",
+          "lemma": "in",
+          "pos": "介词（+三/四格）",
+          "meaning": ""
+        },
+        {
+          "word": "Brüssel",
+          "lemma": "Brüssel",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "offiziell",
+          "lemma": "offiziell",
+          "pos": "实词（详见词典）",
+          "meaning": ""
+        },
+        {
+          "word": "zum",
+          "lemma": "zu + dem",
+          "pos": "介词+冠词缩合（zu+dem）",
+          "meaning": ""
+        },
+        {
+          "word": "Nachfolger",
+          "lemma": "Nachfolger",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Französin",
+          "lemma": "Französin",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Christine",
+          "lemma": "Christine",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "Lagarde",
+          "lemma": "Lagarde",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "wie",
+          "lemma": "wie",
+          "pos": "连词（从属，动词后置）",
+          "meaning": ""
+        },
+        {
+          "word": "Rat",
+          "lemma": "Rat",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "EU-Länder",
+          "lemma": "EU-Land",
+          "pos": "名词（词性请查词典）",
+          "meaning": ""
+        },
+        {
+          "word": "mitteilte",
+          "lemma": "mitteilen",
+          "pos": "动词（可能）",
+          "meaning": ""
+        }
+      ],
+      "reference_translation": "（暂无自动译文，请点击单词查词典，或使用第三步 AI 批改。）",
+      "grammar_notes": {
+        "skeleton": "（自动规则模式无法可靠识别主干，请参考下方结构拆分，或使用“第三步 AI 深度批改”。）",
+        "structure": [
+          {
+            "text": "Die Staats- und Regierungschefs der EU ernannten den 55-Jährigen bei ihrem Treffen in Brüssel offiziell zum Nachfolger der Französin Christine Lagarde",
+            "type": "主句（或主句开头）",
+            "explanation": "陈述句中变位动词位于第二位。"
+          },
+          {
+            "text": "wie der Rat der EU-Länder mitteilte",
+            "type": "wie 引导的从句",
+            "explanation": "从句中的变位动词通常位于从句末尾。"
+          }
+        ],
+        "points": [
+          {
+            "title": "从句动词后置",
+            "explanation": "dass / weil / wenn 等从属连词及关系代词引导的从句，变位动词位于从句最后。"
+          },
+          {
+            "title": "易读德语（Leichte Sprache）的连字符",
+            "explanation": "长复合词被连字符拆开以便阅读，标准拼写需去掉连字符并把后半部分小写。"
+          }
+        ],
+        "note": "⚠️ 本条解析由规则 + 免费机器翻译自动生成，仅供参考。"
+      },
+      "analysis": {
+        "engine": "fallback",
+        "generated_at": "2027-01-02T22:14:44+08:00"
+      }
+    },
     {
       "id": "2027-01-01",
       "date": "2027-01-01",
